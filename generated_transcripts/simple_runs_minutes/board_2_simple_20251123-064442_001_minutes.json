@@ -1,0 +1,316 @@
+{
+  "source_file": "board_2_simple_20251123-064442_001.json",
+  "board": "board_2",
+  "agenda": [
+    "Quarterly financial performance and efficiency ratio analysis",
+    "Board oversight on emerging operational risks and risk appetite framework",
+    "Integration of ESG considerations into corporate lending policy",
+    "Update on staff digital training completion and engagement feedback",
+    "Regulatory developments affecting regional capital adequacy standards"
+  ],
+  "minutes": [
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris reported Q results: modest revenue growth but operating expenses rose faster, worsening the efficiency ratio by ~180 bps; drivers cited were operations, legacy IT maintenance, and higher provisioning in some commercial portfolios. She requested two concrete deliverables from Finance/Operations/IT: (1) a segmented roll‑up showing contribution margins by business line to pinpoint underperforming revenue vs cost; and (2) a short, discrete list of cost levers with quantified savings and firm timelines specifying which processes to stop, automate, or outsource and when."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan concurred on the need for granularity but urged a longer‑term perspective: distinguish structural cost increases from one‑offs, and capture revenue opportunities from sustainability initiatives (e.g., ESG‑linked lending and advisory) so part of the efficiency programme is tied to revenue enhancement — improving the case for transitional investments to the board."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda advised that any cost optimisation must preserve the control environment and reporting integrity: require a risk assessment and compliance impact statement for outsourcing/automation proposals, account for third‑line oversight and potential regulatory capital effects, and ensure consistent cost allocation methodology so auditors/regulators can follow — no re‑labelling of recurring control costs as one‑offs."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong proposed a bold short‑cycle approach: run a 90‑day automation pilot on three high‑volume back‑office workflows using low‑code orchestration and straight‑through processing; deliver pre/post end‑to‑end cycle time and cost per transaction, a hard ROI estimate, and a deployment roadmap if KPIs are met; reinvest realized savings into digital customer journeys to drive cross‑sell and rationalise branch footprint, with outcomes reported quarterly."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind stressed the people and change management side: require a clear plan led by HR and senior leadership covering transparent communication, reskilling pathways, incentives to drive adoption, and measurable employee‑engagement goals; align tone at the top and pair efficiency targets with development to preserve institutional knowledge while reducing costs responsibly."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested the CFO produce within two weeks a one‑page segmented roll‑up (revenue, direct costs, contribution margin by business line for the last three quarters plus a column of variance drivers) and, in parallel, a discrete list of five concrete cost levers with expected savings, named implementation owners and realistic timelines (30/90/180 days) — specifying the exact process to stop, system to retire or vendor to engage so the board has numbers and accountable owners."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan endorsed Farah’s ask and added that one of the five levers must be revenue‑generating (e.g., an ESG advisory team or sustainability‑linked product pilot); he requested quantified expected incremental fees and 12‑month client‑retention uplift, and that any pilot demonstrating positive NPV within three quarters be ring‑fenced for reinvestment rather than counted purely as headline savings."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda insisted each proposed automation/outsourcing lever include a regulatory impact statement, vendor due‑diligence status, data privacy assessment and a controls‑maintenance outline; she asked for defined compliance checkpoints and named go/no‑go sign‑off authorities and offered to draft a templated compliance addendum for all proposals."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong pushed to avoid over‑planning: he asked that three candidate workflows be named this week, a small cross‑functional team be assigned, and KPIs set now (cost per transaction, error rate, end‑to‑end cycle time); build pilots on low‑code/cloud to shorten procurement, pre‑approve a fast‑track budget if thresholds are met, and include a legacy sunset plan showing FTE/contractor redeployments or removals."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind required a people plan for every automation/outsourcing scenario detailing numbers affected, redeployment roles, a reskilling curriculum and a communication timetable; she set measurable engagement targets (e.g., 75% of impacted staff enrolled in reskilling within 60 days and retention of critical talent at 90 days post‑implementation) and asked for board updates on both cost metrics and employee outcomes at each checkpoint."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris reiterated the deliverables: the CFO must deliver the one‑page segmented roll‑up to her in 10 business days and present it at the next meeting with a short deck reconciling driver variances; she also required a governance table for each proposed lever listing the owner, go/no‑go decision point, metrics at each checkpoint, and authorized signatories for any fast‑track spend — without these artifacts the board will not consider the proposals actionable."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan added specific requirements for the revenue lever: each pilot must include an explicit client‑impact hypothesis (cohort size, expected fee uplift, retention improvement and a 12‑month NPV); for the ESG advisory/product trial he proposed a 50‑client pilot drawn from existing corporates, priced to recover costs within nine months and measured against a control group for cross‑sell — any incremental fees should be ring‑fenced for digital reinvestment if results are positive."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda committed to producing a short compliance template for the regulatory impact statement to be completed for every lever, mandating vendor due‑diligence status, data residency/privacy mapping, replication or enhancement of controls, and a defined escalation path for threshold breaches; she also recommended involving Internal Audit early as an observer in the first sprint to ensure third‑line input."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong moved to operationalise the pilots by nominating three 90‑day workflows today — account onboarding, payments reconciliation, and loan‑servicing exception handling — to be built on low‑code connectors with baseline KPIs set immediately (cost per transaction, error rate, cycle time), a pre‑approved scaling budget contingent on thresholds, a legacy‑process sunset plan, and a real‑time outcomes dashboard for board visibility."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind requested the CRO attend the next agenda section to explain how automation fits the firm’s risk appetite: specify which risk tolerances change, the escalation process for operational incidents, required leadership support to protect staff engagement, and a proposed oversight cadence plus human‑impact metrics to be tracked alongside financial outcomes."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris asked the CRO to commit to three deliverables for the next session: a concise risk‑appetite table (with numeric thresholds where possible), a mapping of each proposed automation/outsourcing lever to those appetite lines, and a proposed exceptions reporting cadence; she requested clarity on who can halt a pilot and the escalation path if thresholds are breached."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda concurred and added that the appetite update must explicitly capture regulatory tolerances (e.g., outsourcing and data‑residency limits) and include a timeline for regulator notifications for reportable incidents; she will draft a short appendix with required checkpoints and suggested signatories for escalation."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong emphasised operationalising appetite by defining a small set of live KPIs mapped to concrete triggers and actions (pause, rollback, convene emergency governance), adding resilience metrics (time to detect/recover) and a pre‑approved contingency fund, and requested a prototype real‑time dashboard to be shown at the next meeting."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan asked for an ESG overlay on the appetite framework — simple vendor/lever ESG scores and thresholds that trigger enhanced due diligence — to capture climate, social and reputational exposures from automation and vendor selection."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind requested the framework include human‑impact tolerances (acceptable redeployment levels, minimum retraining uptake, retention of critical skills) and a governance cadence specifying who reports what and when, plus a monthly heatmap combining incidents, control effectiveness and staff engagement; she asked that the draft be circulated within seven days so the executive team can prepare pilot documentation."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested actionable appetite artifacts: stoplight (green/amber/red) numeric thresholds for each operational KPI, and a short authority matrix specifying who may pause pilots, who must convene the emergency panel, and which signatories can re‑start; she directed the table of tolerances, mapping to automation levers, and the exception‑reporting cadence to be delivered to her five business days before the next board packet and asked the CRO to flag any resource needs immediately."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan committed to a one‑page ESG vendor scorecard for every pilot (labour standards, carbon‑intensity proxy, governance practices, remediation plans) that triggers mitigation outcomes (specific contractual clauses or enhancement plans for low scores) and proposed two reputational stress tests—vendor labour‑audit failure and a data‑breach ESG scenario—to validate the escalation playbook."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong insisted on operationalised, programmable triggers in Ops (per pilot: auto‑pause, auto‑failover to legacy process, immediate incident notification into the governance feed), requested pre‑approval of a contingency envelope equal to three months of run‑rate savings so teams can act without fresh board sign‑off, and asked for a live prototype dashboard demo at the next meeting (not a static slide)."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda will produce a regulator‑notification checklist and a catalog of reportable incident types with statutory timeframes so automated triggers also surface regulatory obligations; she will coordinate with Legal to pre‑clear escalation signatories and have Internal Audit observe the first sprint, and will attach this compliance checklist to James’s vendor scorecard for operational teams."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind required each pilot to have an executive sponsor and a named change lead responsible for staff communications, retraining and retention risk mitigation; she asked for a short communications timetable (townhalls, manager toolkits, weekly pulse checks during the 90‑day sprint) with those pulse metrics included in the monthly heatmap, and directed circulation of the sponsor list and comms plan within ten days so HR can align learning modules and retention incentives."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris required an immutable audit trail for every KPI and threshold change (who/why/when) so Internal Audit and regulators can reconstruct decisions, and established a quarterly review cadence for tolerances comprising an exceptions register, root‑cause summaries and short remediation plans for persistent amber/red items; she asked the CRO to flag any temporary headcount or analytics support as a budget request immediately for next cycle approval."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan proposed operationalising the ESG overlay with two vendor metrics — a labour‑standards proxy (audit findings and remediation history) and an industry‑normalised carbon‑intensity proxy — with score thresholds embedded into the vendor contract playbook (low scores trigger remediation clauses or capped exposure), and recommended publishing an internal heatmap linking vendor ESG scores to reputational and client‑impact zones so relationship managers can adjust exposure or pricing proactively; James to incorporate these proxies into the vendor scorecard and coordinate heatmap publication."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda insisted regulatory reporting and data‑protection be built into automation so Victor’s triggers generate a compliance packet (incident summary, statutory notification list, timelines, and responsible filer) and required consent/data‑processing clauses with vendors to permit real‑time monitoring; she proposed a short pilot where Legal and Compliance run a mock regulatory filing and privacy impact assessment to validate statutory timeframes and evidentiary standards, with Legal to draft required contract clauses."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong supported the mock filing and specified prototype dashboard requirements: live KPI tiles, programmable threshold actions (auto‑pause, failover, notify), immutable audit logs and an API endpoint for vendor status; he committed to a two‑week sprint to a clickable prototype followed by a four‑week pilot with one payments and one lending operations team, and requested board pre‑approval of a small contingency pot equal to three months of expected savings to enable immediate action so the demo target can be met."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind opened the next agenda item to integrate ESG into corporate lending policy, seeking to add sustainability into credit decisioning without halting origination; she proposed scope items (sector exclusions vs engagement, pricing incentives, disclosure requirements), formation of a working group (Risk, Credit, ESG, Legal, RM reps), and deliverables (policy draft, implementation playbook, quarterly impact metrics), asked for volunteers to join the working group and set a target to circulate an initial draft in four weeks."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan endorsed Sheila’s scope and proposed a two‑track market‑facing approach: explicit sector exclusions plus an engagement pathway with time‑bound transition plans; he recommended simple ESG scorecards that feed price adjustments or sustainability‑linked covenants (not binary gates), suggested piloting in manufacturing and mid‑market services, and agreed to join the working group offering the RM network to run client conversations and test borrower playbooks and disclosure language."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda stressed compliance prerequisites: define acceptable ESG evidence, verify third‑party scores and guard against greenwashing; require precise measurables, remedies and data‑provenance clauses in any ESG covenant; she will produce a due‑diligence template and recommended covenant wording, propose a mock legal review during the pilot to surface privacy/reporting obligations early, and confirmed her membership of the working group."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong requested the policy be engine‑ready: ESG scores must be API‑native, updated monthly and wired into pricing/limit logic so RMs only bypass automated decisions via defined exceptions; he specified three programmable outcomes per score band (pricing uplift/discount, remediation plan required, escalation to exception committee) and volunteered to lead the tech subgroup to deliver a clickable ruleset and data‑flow diagram within six weeks and demo at the next board meeting."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris issued two governance cautions: align ESG thresholds with risk appetite by quantifying concentration and migration risk and embedding these into capital and limit frameworks, and ensure every exception is logged with rationale, timebound remediation and a responsible officer; she asked for a small monthly dashboard for the board (exposures by ESG band, vintage migration, covenant breaches and remediation outcomes), noted the CRO office will provide analytics support for the pilot, and asked teams to flag any additional headcount needs now."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind moved to operationalise the work: named the Head of Corporate Credit as executive sponsor and a HR change lead for training/RM engagement, recorded volunteers (James, Nurul, Victor, Farah) and will add two senior RMs plus Legal, kept deliverables (policy draft in four weeks; implementation playbook and training modules in eight weeks; pilot report after the subsequent quarter), and will circulate a short charter and communications timetable by end of day for sign‑off."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Proposed codifying incentive mechanics into a simple matrix linking ESG score bands to pricing deltas and tenor adjustments so RMs have a clear script; proposed two public quarterly KPIs ( % of lending with sustainability covenants; number of clients on transition plans) for transparency and market credibility; committed to work with Investor Relations on client‑facing language and to support pilot borrower conversations in target sectors."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Supported the transparency KPIs but insisted on strict documentation and auditability — every pricing uplift/covenant must carry an evidence trail (score source, timestamps, verification steps and named verifier); asked that ESG obligations be mapped into AML/sanctions checks to avoid exposure; will deliver a compliance checklist and vendor due‑diligence protocol for the working group within 10 days for inclusion in the pilot."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Urged minimising manual intervention by enforcing the ruleset in the credit engine with exceptions routed to an escalation queue and no RM freehand changes without an audit note and committee signoff; required vendor API endpoints and SLAs for data freshness (no monthly PDFs); if the board approves a modest pilot fund now he will stand up a sprint team and deliver a live rules prototype in six weeks to test end‑to‑end flows."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Reiterated governance guardrails — quantify transition and concentration risk from sector engagement and embed into limits and capital planning; requested scenario analysis on downside migration and a monthly board dashboard (exposures by ESG band, covenant adherence, vintage movement, remediation progress); recommended suspending origination in any cohort showing material migration risk until mitigations are in place."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Agreed next steps to operationalise: finalise the charter, nominate Head of Corporate Credit as executive sponsor and an HR change lead for RM training, confirm volunteers (James, Nurul, Victor, Farah) and add two senior RMs plus Legal; will circulate the charter and timeline today, seek pilot envelope approval by written resolution, and schedule a six‑week checkpoint for Victor's prototype demo and review of the draft policy."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Agreed with the approach and proposed selecting 2–3 pilot sectors with clear transition pathways (utilities, transport fleets, food processing); asked that RMs be provided borrower‑conversation scripts, proposed a small set of client‑facing metrics (e.g., borrowers on transition plans; average score improvement) and a short Investor Relations disclosure template, and committed to work with IR and lead a client outreach pilot to test messaging and commercial reaction."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Emphasised iron‑clad traceability—every ESG input must be timestamped, source‑identified and linked to the lending decision file; exceptions must include an auditable rationale and secondary verifier before any pricing/limit override; will deliver a compliance checklist and vendor due‑diligence questionnaire mapped into Legal review and AML/sanctions screening for the pilot."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Reiterated the tech requirements—no PDFs or manual toggles; requested board approval for a modest pilot budget and one cross‑functional sprint team to build a working prototype in six weeks that integrates ESG bands into pricing and auto‑flags exceptions; defined demo success metrics (decision latency, percent auto‑applied actions, exception reduction) and requested access to anonymised credit files and vendor API documentation to begin."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Tied the pilot to risk tolerance—asked for scenario analysis on downside migration (e.g., 1–3 band deterioration over two years) and associated capital and concentration impacts; requested the CRO office produce a monthly board dashboard (exposures by ESG band, migration trends, covenant compliance, remediation status) and to define stop‑loss triggers that pause origination in a cohort if migration or covenant breaches exceed preset thresholds."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Agreed the operational plan and will finalise the working group charter, appoint the Head of Corporate Credit as executive sponsor and an HR change lead for RM training; set milestones (policy draft in 4 weeks, tech prototype demo at 6 weeks, pilot review after the following quarter), will circulate the charter and approvals timeline today and propose a written resolution to secure the pilot envelope so the sprint team can mobilise."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: HR reported the mandatory digital training is live (78% core completion; ~55% advanced/role tracks). Action plan: a two‑week completion drive, manager briefings to schedule team learning time, drop‑in clinics for platform help; Sheila will circulate the full completion report and outstanding names today and set a firm six‑week deadline for 100% mandatory completion."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Recommended embedding micro‑modules into RM workflows and automating enforcement (restrict system access until modules complete; use SSO logs as proof). Victor offered the sprint team will prototype an LMS–access‑control API alongside the ESG six‑week sprint. Proposed success metrics: completion time, per‑module drop‑off rate, and reduction in helpdesk tickets."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Stressed compliance requirements for auditable, non‑repudiable training records (timestamps, user IDs) stored in a tamper‑evident log. Specified that AML/sanctions/data‑protection controls must be gated on completion, recommended quarterly attestations and automated alerts to line managers and compliance for non‑completion, and will provide a vendor/data‑protection checklist for contracts."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Requested that learning metrics be linked to risk outcomes: provide baseline operational error and control exception rates and show post‑training trends. Asked for a concise board dashboard (completion by role, overdue by risk tier, remediation progress, critical non‑compliant functions) and that escalation protocols specify temporary access limits or supervisory reviews for high‑risk cohorts missing the deadline."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Proposed role‑play modules and borrower‑conversation scripts for RMs, capture a post‑training confidence score and track its effect on pilot sector engagement. Suggested soft incentives (town‑hall recognition, linking completion to performance cycles). James will work with IR on a short external note to signal staff upskilling as part of the transition approach."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Require the LMS to emit immutable logs (timestamps, SSO IDs, IP metadata) into the records‑retention system and surface completion on approval workflows for trade, credit and limit changes to prevent bypass; will circulate a one‑page quarterly attestation template and vendor due‑diligence checklist, and can draft compliance paragraphs for the formal resolution if HR needs them."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Proposed a controlled before/after analysis—select two comparable RM cohorts, accelerate completion in one cohort and track processing errors, covenant misses and exception rates over three months; analytics to deliver a baseline report by end of next month and a monthly dashboard thereafter; introduced a stop‑gap rule that any high‑risk function with >10% outstanding completion moves to supervisory approvals for 30 days and asked this be codified now."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Committed to two quick wins—embed 3–5 minute micro‑lessons into the RM CRM as part of loan intake and push LMS status into the SSO token to enable gating; will provide the APIs and a small UI hook in six weeks and will measure active completion rate within workflow, average completion time and number of access denials prevented."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Will operationalise manager accountability by producing a people‑leader toolkit, scheduling weekly learning windows, and providing a communications template for the two‑week completion drive; will include completion in the next talent calibration as a capability metric and, subject to board sign‑off, will brief senior managers next week to ensure time is allocated."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Proposed recognising teams that achieve early compliance (town‑hall mentions and inclusion in the sustainability report) and capturing a post‑training RM confidence metric to correlate with ESG pilot engagement; offered to help draft the comms and the short confidence survey."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Requested two deliverables to proceed to pilot—(1) an actionable dashboard (completion by role, overdue by risk tier, and cohort-level pre/post training control-exception trendlines) with analytics to provide the baseline and first-month comparison to the Executive Committee by end of next month; (2) written escalation thresholds within two weeks specifying who imposes temporary access limits, the >10% outstanding trigger, and the 30-day supervisory approval process so pilot and enforcement can commence."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Agreed to own compliance artifacts and will circulate the one-page attestation template, vendor due-diligence checklist, and a short policy paragraph to make training completion a gating condition for approval workflows; she will confirm retention periods and immutable log requirements with Legal and asked that the LMS technical specification be routed to her team so they can sign off on required metadata fields for reporting and regulator inspection readiness."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Proposed a small pilot (one region, one RM cohort) to validate SSO gating, CRM micro-lessons and API telemetry before full rollout; committed to delivering the integration prototype in six weeks but can prioritise immutable logging first if Compliance requires it sooner, will coordinate with IT to reserve infrastructure and report any resource conflicts within five working days."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Will deploy the people-leader toolkit and convene a senior manager briefing next week to secure scheduled learning time, produce a short COO change video to aid uptake, include completion and remediation status in the monthly talent calibration pack, and propose director-level progress updates at each board meeting until steady state is reached."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Affirmed plan coherence across analytics, compliance, tech and people; asked to ensure the RM confidence metric and a one-line customer impact indicator are captured to link training to client outcomes for the sustainability narrative, then moved the meeting to the next agenda item on regional capital adequacy regulatory developments and requested a lead for that update."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Asked management to deliver within three weeks a concise impact matrix that (a) maps regulator milestones, (b) shows directional sensitivity of CET1, Tier 1 and RWAs to plausible risk‑weight changes, and (c) lists actions to preserve capital under each scenario; each line must include a clear owner and deadline so the board can track progress without full model recalibration."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Reported two regulatory streams (consultation in ~4–6 weeks; final guidance likely Q3) and recommended instructing Legal & Regulatory Affairs to draft a comment letter and set up bilateral meetings once the consultation is published; directed Compliance to update ICAAP/ILAAP narratives and document governance for any temporary management overlays to demonstrate supervisory readiness."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Flagged two follow‑ups: ask Treasury to model investor reaction and the feasibility of green/transition‑linked capital relief to inform pricing and investor strategy; and prepare high‑level communications for investors and rating agencies explaining our capital management approach and contingencies to mitigate reputational risk."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Emphasised data and speed constraints and proposed a focused 6–8 week sprint to stabilise the capital‑metrics data pipeline, build an automated capital‑impact dashboard, and instrument end‑to‑end lineage so model changes are auditable — enabling rapid scenario runs and trusted board snapshots; to be resourced with Data/IT/ModelOps and tracked for delivery."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Proposed formalising interim capital escalation thresholds (e.g., defined bp bands triggering Risk Committee vs full board approval) and embedding them in the delegation schedule; requested a short director briefing after the consultation is final, a pre‑scheduled extraordinary board window in Q3 to approve material model changes, and a concise decision‑rights map for Treasury, Risk and Finance leads."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Directed management to assign a named owner and deadline for the previously requested three‑week impact matrix, and to produce a board‑readable 'stop/go' decision table mapping specific CET1 and RWA sensitivities to temporary actions (e.g., repricing bands, pausing origination) with clear consequenceresponsibility; both deliverables due to her within 15 working days."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Agreed to deliver an IT minimal‑viable capital dashboard (CET1, Tier 1, RWA by major portfolio buckets plus a simple scenario slider) within six weeks if prioritised, or to deliver immutable logging only within two weeks if Compliance requires an audit trail; he will flag resource needs to the COO today and request a priority code to avoid BAU deprioritisation."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Will coordinate Legal & Regulatory Affairs to draft a comment letter within five working days of consultation publication, prepare an ICAAP/ILAAP annex documenting potential temporary overlays and governance, and schedule early bilateral calls with supervisors to manage expectations and buy adjustment time."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Will convert interim escalation thresholds into the delegation schedule, circulate a one‑page decision‑rights map for Treasury, Risk and Finance, organise a short virtual director briefing once the consultation is published, and tentatively reserve an extraordinary Q3 board slot for any material model parameter approvals."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Requested Treasury immediately run pricing and investor‑reaction sensitivities for scenarios where transition‑aligned assets receive differentiated treatment and asked Communications to prepare an investor/rating agency Q&A plus a one‑pager on our capital buffer philosophy; he asked for approval to proceed with these actions today to align market and sustainability narratives."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Requested immediate targeted investor outreach for top 15 bond and equity holders — a one‑page explainer followed by a small roundtable to gather market colour and reduce rumours — and asked Treasury to prepare two narrative tracks (a ‘no‑change’ story and a ‘managed adjustment’ story tied to clear milestones) to preserve capital access and inform pricing decisions."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Will coordinate with Legal and supervisors and deliver this week: (a) a regulatory mapping highlighting transitional relief/grandfathering, (b) a short memo on likely timing for final rules, and (c) a proposed schedule for bilateral calls with the lead regulator; Compliance will define and sign off an auditable change protocol for any rapid dashboard changes, and she will circulate a draft ICAAP/ILAAP annex for Board review within seven working days."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Directed management to assign two named leads with firm deadlines — one for the previously requested three‑week impact matrix and one for the stop/go decision table — and to produce a board‑readable tabular stop/go table showing explicit CET1 and RWA thresholds, triggered actions and authorised approvers, plus a sensitivity snapshot of CET1 impacts for +/-50/100bp risk‑weight shifts on largest portfolios; both documents to be provided as pre‑reads at least 48 hours before any extraordinary meeting."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Committed the tech team to deliver a minimal viable capital dashboard (CET1, Tier 1, RWA by top buckets with a scenario slider) within six weeks if granted a clear priority code and two short‑term contractors to stabilise data feeds; offered to enable immutable logging of parameter changes within two weeks if Compliance signs off scope immediately and will send a resource and cost note to the COO for approval."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Will update the delegation schedule to include interim escalation thresholds, circulate a one‑page decision‑rights map linking Treasury, Risk and Finance owners, tentatively schedule a director briefing two weeks after the consultation is published and reserve an extraordinary Q3 board slot for material model/policy approvals; asked for any objections now so the item can be closed."
+    }
+  ],
+  "generated_at": "2025-11-25T07:57:25.788727Z",
+  "model": "gpt-5-mini",
+  "batch_size": 5
+}

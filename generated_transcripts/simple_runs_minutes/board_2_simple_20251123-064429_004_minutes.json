@@ -1,0 +1,316 @@
+{
+  "source_file": "board_2_simple_20251123-064429_004.json",
+  "board": "board_2",
+  "agenda": [
+    "Strategic review of market expansion and digital partnerships",
+    "Long-term data infrastructure and cybersecurity investment strategy",
+    "Update on AI ethics and model fairness initiatives",
+    "Evaluation of board composition and committee effectiveness",
+    "Sustainability roadmap and external stakeholder communication plan"
+  ],
+  "minutes": [
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested a disciplined market-and-partner selection rubric (target segments, channel unit economics, CAC, time-to-profitability, regulatory friction), asked that digital partners be evaluated on data access, customer-experience control and exit options, and proposed scenario analyses for three priority market types (mature, high-growth underbanked, digital-first) with two partner archetypes per market (distribution and tech-platform); she asked the board to approve a pilot framework with KPIs and hard go/no-go gates at six and twelve months."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan supported Farah’s structured approach and requested an ESG overlay to the rubric — prioritising fintech partners with verifiable green/inclusion credentials, sustainable product features and impact metrics in the KPI set; he recommended co-branded offerings to build trust and mapping partners’ supply chains/community impact to mitigate reputational risk."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda flagged jurisdictional variability as the major operational risk and asked that legal/regulatory constraints be embedded into the rubric and ESG checks, proposing a mandatory legal and regulatory due-diligence checklist for each partner, standardized contract templates with compliance covenants and audit rights, exploration of regulatory sandboxes/advance-approval pathways, and local compliance owners embedded in pilots from day one."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong advocated a technology-first approach: API-first, modular integrations, embedded finance and white-label digital banks to accelerate market entry; he required automatic controls (throttles, fraud detection, a kill-switch) and proposed compressing vendor evaluation to a 90-day proof-of-concept with scale-up only if metrics hold, requesting board sign-off to accept controlled execution risk for faster timelines."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind emphasised people and governance: appoint local market leads, digital product owners and partnership managers; define escalation protocols, decision rights and incentive structures to keep local teams empowered but aligned with group risk appetite; and establish a cross-functional steering committee (risk, compliance, product, commercial, HR) to oversee pilots with quarterly board updates and post-mortems after each pilot phase."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested the board set quantitative go/no‑go thresholds (minimum CLV, acceptable CAC bands by channel, maximum regulatory delay in months, loss‑rate ceiling for credit products), define scenario stress tests (FX shock, sudden AML tightening, two‑month vendor outage), assign owners for each metric, and adopt the reporting cadence: weekly operational KPIs during pilots, monthly strategic reporting to the steering committee, and a mandatory board review at month six."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan asked that ESG impact metrics be pre‑defined alongside financial KPIs (underserved customers onboarded, % of loan proceeds tied to verified green outcomes, community employment impacts), proposed testing blended financing (a small concessional tranche to reward partners meeting early social targets), and instructed preparation of a concise investor narrative and data pack per pilot to seed green‑labelled capital if metrics look promising."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda insisted pilots be compliant‑by‑design with a pre‑populated legal/regulatory matrix for each market (licensing, KYC, data residency, cross‑border payment restrictions, consumer redress), mandatory contract clauses (audit rights, sub‑processor approval, immediate suspension for material breaches), embedding local compliance owners from day one, and budgeting for localized compliance training plus a third‑party compliance audit at the end of month three."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong proposed technology enablers to accelerate and de‑risk pilots: stand up a shared sandbox mirroring the three target markets with synthetic data and mocked regulatory constraints to run integrations and compliance checks in parallel; require API‑first architecture with feature toggles for instant withdrawal; build automated dashboards to detect KPI drift and trigger throttles/kill‑switches; and assign the tech team to deliver sandbox and governance automation to reduce manual bottlenecks."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind reinforced the human and governance elements: appoint a country lead with P&L accountability, a partnership manager for day‑to‑day partner governance, and a product owner empowered to iterate; align compensation/incentives to both financial and ESG KPIs for local teams; clarify escalation lines to the steering committee; and institute monthly retrospectives during pilots plus a documented playbook capturing failures and successes for scaling."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested two deliverables by the next steering-committee meeting: a prioritized pilot matrix (market attractiveness score, regulatory complexity score, expected unit economics and a one-line sequencing justification) and an ownership map assigning a named executive (with explicit decision authority) and fallback escalation path to each go/no-go gate; Farah will circulate the template and lead population for the three target markets within ten business days."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan endorsed Farah’s items and committed to produce a one-page investor/partner-facing summary per pilot linking the financial case to agreed social/environmental impact KPIs to help attract blended capital and set reporting expectations; James will deliver a draft narrative and suggested KPI set within the same ten-day window."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda requested the pilot matrix include a regulatory-risk weight and a mandatory pre-launch implementation checklist (licensing confirmation, KYC thresholds, data-residency mapping and a named local legal counsel), plus a pause-and-review trigger for any material regulatory change or adverse audit finding during the first three months; Nurul will coordinate with legal to standardize templates and training requirements."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong agreed but cautioned against excessive bureaucracy, asking the matrix be actionable for tech/product teams by adding API maturity, integration time estimates and a boolean for feature-toggle availability; Victor will work with engineering to build a lightweight automated template that pulls real-time integration metrics from the sandbox and will schedule a kill-switch dry run in each pilot’s first month."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind will formalize steering-committee membership, cadence and post-mortem expectations (including leadership debriefs and lessons-learned capture) and proposed a new agenda item on long-term data infrastructure and cybersecurity strategy—covering architecture principles (centralized vs. federated), minimum partner security baselines, funding timeline for platform hardening and the board’s residual cyber-risk appetite—asking that objectives be set now so the CIO and CISO have clear directives for their update."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested the CIO and CISO deliver three items by the next board meeting: (a) a prioritized investment plan mapping capability gaps to mitigation, cost, expected risk reduction and time-to-value; (b) measurable security SLAs and tolerance thresholds (e.g., MTTD, MTTC, acceptable data-loss by market); and (c) three scenario stress-tests (localized breach, cross-border data failure, supply-chain compromise) with estimated financial and reputational impact. Farah will draft a template to ensure comparability."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong endorsed the approach and insisted automation be treated as the baseline: require infrastructure-as-code, automated policy enforcement, continuous compliance scans, programmable circuit-breakers, identity/access automation, immutable logging and rapid rollback; run perpetual tabletop simulations instrumented so playbooks become executable automation. Victor will pair engineering with security to prototype the automation runbook in the sandbox."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda emphasized that automation must comply with jurisdictional legal constraints and asked the investment plan to include a catalogue of mandatory controls by market (encryption, consent logging, retention, breach-notification timelines), vendor-assurance standards (minimum certifications, right-to-audit), a DPIA framework for new data flows, and budget for an independent cyber maturity assessment at six months. Nurul will coordinate with legal to standardize templates and training requirements."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan framed cybersecurity as a stakeholder and ESG issue and requested sustainability/social-impact criteria be factored into partner selection (energy-efficient cloud regions, transparent incident reporting, accessible recovery for vulnerable customers). He proposed exploring blended financing or sustainability-linked credit lines to underwrite heavier platform upgrades tied to measurable outcomes (reduced carbon intensity, improved customer protection). James will develop financing proposals linking technical investments to ESG KPIs."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind proposed governance and cadence: the board should own risk appetite and quarterly cyber KPIs; an executive cyber steering group (CIO, CISO, CRO, head of legal) should own delivery with monthly exception reporting; establish funding thresholds for board vs executive approval; run a six-month post-implementation review of culture and training; and require senior-exec participation in incident simulations. Sheila will work with the company secretary to formalize these governance gates."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested a prioritized decision matrix for CIO/CISO trade-offs using business-criticality, exposure (financial + reputational), implementation complexity and residual risk; set an aggregate threshold (proposed >75) to trigger board pre-approval of spend and include expected payback or risk‑reduction per dollar to compare hardening versus capability builds—to be delivered alongside the three previously requested CIO/CISO items so the committee can sign off a stable prioritized roadmap."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong endorsed Farah's approach and required a 90‑day minimum viable hardening for infrastructure (automated identity controls, immutable logging, programmable circuit‑breaker), run as sprint cycles with measurements (baseline MTTR, detection lead time, % incidents auto‑mitigated); Victor will champion a rapid procurement lane for specialist automation tooling and permit managed vendor pilots only if they hand over an ownable automation playbook, keeping bureaucracy light to scale effective automation quickly."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda asked for a discrete legal and regulatory workstream mapped to each prioritized item, with pre‑rollout cross‑border documentation (lawful transfer mechanisms, updated DPAs, jurisdictional retention rules), templated vendor clauses for breach escalation/forensic support and regulator‑aligned timelines, plus a scoped independent audit six months post‑deployment to verify controls and support supervisory dialogue; Nurul will coordinate with legal to standardize templates and the verification schedule."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan requested an ESG appendix to the investment plan capturing baselines, targets and marketable KPIs (e.g., energy per transaction, accessibility of incident support, transparent SLA reporting) to enable sustainability‑linked financing and stronger investor positioning; James will develop the appendix and proposed metrics tying technical investments to measurable ESG outcomes."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind will formalize decision gates and cadence into tiered funding thresholds, board sign‑off triggers and the cyber KPI dashboard schedule; mandate executive participation in at least two full simulated incidents before any material launch and a six‑month post‑implementation culture review; and asked the CIO and CISO to deliver a single packet (prioritisation matrix, annotated timeline and draft governance cadence) two weeks before the next board meeting for committee pre‑review."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested the investment packet include three scenario-based stress tests (regulatory shock, multi-vendor compromise, cloud outage) with estimated costs and residual risk, and asked CIO/CISO to quantify expected risk‑reduction per dollar for the top ten initiatives so the board can compare hardening, automation and capability trades."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong agreed with the scenarios and asked for a concrete migration cadence: a short list of high‑impact automation pilots to reach production within 90 days and a phased roll to cover 60% of critical services within 12 months; he prefers composable, vendor‑neutral automation and will work with procurement to establish a fast‑track lane that requires transfer of runbooks/IP from specialist vendors."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda requested each stress‑test be mapped to the legal obligations it triggers in key markets (notification windows, regulator engagement, consumer remediation), and required DPIAs and vendor‑assurance templates be attached to each pilot; she offered to review the legal mappings before the packet is finalized."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind will draft and circulate the decision gates and KPI cadence with the packet, confirming quarterly board oversight of KPIs with monthly exception reporting from the cyber steering group; she instructed the CIO/CISO to present the prioritisation matrix and scenario results with a two‑week pre‑read and formalized the requirement that senior executives participate in two full incident simulations before any major platform changes."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan asked that the ESG appendix referenced by Farah and Victor be included in the packet to support financing discussions, then moved the meeting to the next agenda item and requested an AI ethics/model‑fairness update starting with current governance, fairness metrics in use, and outstanding model‑risk remediation priorities."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Asked for explicit governance for model fairness — name the governance owner and escalation path; produce a prioritized remediation list for current high‑risk models showing the unfair outcome addressed, expected harm reduction, cost and timeline; include scenario‑based fairness stress tests (e.g., demographic shift, biased new data source, vendor model update) with residual risk after mitigations; commission an independent validation plan for the top five models to provide external verification for supervisors."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Supported Farah and will lead the legal workstream — require for each prioritized model a mapping of jurisdictional regulatory obligations (record‑keeping of model decisions, rights‑to‑explanation, notification triggers, training‑data retention), attach DPIAs and vendor‑assurance templates, and draft contract clauses obliging vendors to support forensic review, remediate discovered bias within defined timeframes and provide evidence for supervisory requests; nothing moves without these controls documented."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Agreed on structure and pushed to operationalize quickly — stand up a continuous monitoring lane (fairness telemetry, drift alerts, automated rollback hooks), select two high‑impact pilots to reach production within 90 days that prove detect→explain→remediate, insist on vendor‑neutral tooling and runbook/IP transfer so fixes are owned internally, and use procurement’s fast‑track lane for partners committing to these deliverables and short SLA windows for bias remediation."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: From governance/culture perspective mandated that no material model goes live without ethics‑committee sign‑off, a documented remediation plan and a named executive sponsor accountable to the board; require mandatory training for model owners, two tabletop exercises annually (legal, risk, product, front‑line ops), and include these rules in the governance packet with monthly exception reporting plus a quarterly board deep‑dive on fairness KPIs and remediation progress."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Requested fairness be captured as an ESG sub‑pillar in the appendix — publish baselines, targets and KPIs, commit to periodic third‑party attestation for top models and a plain‑language public summary of the remediation process to improve transparency and reputational standing, and to support potential sustainability‑linked financing if measurable, verifiable improvements are demonstrated."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested the packet include a prioritized list of models (highest exposure first) with target fairness KPIs and baseline measurements, plus remediation options per model (from input filtering to redesign) showing expected reduction in unfair outcomes, cost bands and milestone timelines; she also asked for a shortlist of independent validators and defined scopes for their attestations so external reviews can be budgeted and scheduled alongside the pilots."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong will establish a small central 'response squad' to own real‑time fairness telemetry and automated rollback/mitigation triggers; for the 90‑day pilots he wants concrete runbooks (detection thresholds, paging/escalation, rollback procedures) and directed procurement to prioritise partners that will hand over runbooks/APIs—goal: demonstrate a live detect→explain→remediate loop on two production models to accelerate broader rollout."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda emphasised compliance requirements: each pilot/model must document audit trails and data provenance (what is logged, retention periods) and map records to supervisory reporting per jurisdiction; contracts must obligate vendors to provide forensic logs on request and meet notification timelines—Nurul will prepare the legal templates and sign‑off criteria for inclusion in the packet."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind stressed culture and accountability: name an executive sponsor for every prioritized model, align senior KPIs to fairness outcomes beyond the model owner, mandate training for model owners and front‑line staff, and run two cross‑functional tabletop exercises per year (operations, legal, customer service); Sheila will draft a proposal to embed these requirements into performance reviews and the governance packet for board approval."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan proposed external transparency and assurance: publish a plain‑language dashboard showing baselines, progress against fairness KPIs and remediation summaries as part of ESG reporting, commit to phased third‑party attestation for top models with defined timing and scope, and produce an investor relations FAQ for bondholders/lenders to support sustainability‑linked financing—James will coordinate IR for this deliverable."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested a decision‑grade risk‑weighted scorecard to replace the current prioritization: include exposure, customer impact, regulatory sensitivity and remediation complexity; for each top model provide baseline fairness metrics, target disparity reductions, expected cost band and a timeline with concrete milestones (instrumentation, initial alerting, mitigation tests, go/no‑go) and define explicit thresholds that will trigger immediate escalation to the board — deliverable intended to enable resource commitments and clear accountability."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong committed to operational ownership of two 90‑day pilots (one credit‑decisioning, one customer‑triage) with a sprint plan: by day 15 baseline and instrument telemetry; day 45 run synthetic drift and explainability tests; day 60 validate rollback and mitigations; day 90 demonstrate live detect→explain→remediate; he requested a small squad, vendor‑neutral tooling and directed procurement to fast‑track contracts that include runbook handover and open APIs."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda agreed the timeline is feasible if legal and audit controls are embedded from day one; she will draft vendor contract clauses requiring forensic logs, retention aligned to the strictest jurisdictions, breach notification timelines, and a model‑to‑regulatory mapping plus an escalation checklist for regulator reporting; she will also require a compliance sign‑off gate in the runbooks and proposed inviting the primary regulator to a briefing after pilot validation."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind said governance and behaviour change are prerequisites: she will formalize the executive sponsor requirement, propose tying a modest portion of senior performance metrics to pilot fairness outcomes, mandate training before pilot go‑live, schedule two cross‑functional tabletop exercises during the 90‑day run to test escalation/communications, and produce an internal change plan to prepare front‑line teams for mitigations and rollbacks."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan proposed external reporting and assurance: commit to a plain‑language dashboard showing baselines, progress and remediation summaries for the pilots, pursue phased third‑party attestation (top 3 models within 12 months), coordinate an investor FAQ and a measured external statement via IR that avoids proprietary detail, and recommended approving the pilot packet and governance changes for presentation at the next board vote."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested management produce a board skills matrix mapping each director to the bank’s top strategic risks (digital, credit, market, cyber, regulatory, ESG), identify gaps, and present options (targeted recruitment, committee recharters, focused upskilling); she specified metrics to track (speed of escalation, meeting attendance, paper quality, decision outcomes) and backed an independent board effectiveness review — if scope is agreed today, staff should issue an RFP to commission the external assessment."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan agreed and urged elevating ESG oversight (either within an existing committee or via a standing ESG/sustainability committee) with clear links to remuneration and risk; he requested committee members with sustainability‑linked financing, stakeholder engagement and disclosure expertise, a public commitment/timeline for closing ESG skills gaps, and annual board deep‑dives on the sustainability roadmap to ensure the committee shapes external reporting and capital strategy."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda advised that committee composition must demonstrate independence and subject‑matter expertise—particularly for audit and risk—and that at least one director per key committee have recent experience in compliance, regulatory reporting or financial crime; she asked charters be tightened to define escalation paths and reporting cadence to the full board and requested the external effectiveness review include a confidential compliance readiness check to evidence proactive governance to regulators."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong argued the board is under‑weighted on tech/product leadership and proposed creating a small Technology & Innovation committee focused on digital transformation, vendor strategy and cyber resilience with output‑oriented briefings (short, decision‑grade documents); he also proposed quarterly 'lived experience' sessions where directors use retail and SME platforms and recommended measuring committee effectiveness with KPIs (time to decision, implementation velocity, customer impact)."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind emphasized succession and onboarding: recommend defined term limits, a staggered refresh plan, and a two‑day bootcamp onboarding for new directors covering capital, compliance, cyber and model risk; committee chairs should document development plans and successors, evaluations should include annual self‑assessments, an external review every three years and short anonymous post‑meeting surveys — if the skills matrix and external review scope are approved today, Sheila will draft the succession and onboarding timeline for sign‑off next month."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris requested three concrete, dated deliverables for staff: 1) produce the board skills matrix and gap analysis, tied to the strategic risk map, within six weeks; 2) deliver an RFP scope for the independent board effectiveness review within eight weeks; and 3) as an interim measure appoint a non‑voting tech/product observer to the board or the new Technology & Innovation committee while recruiting a permanent director—each deliverable must include target metrics (time to decision, escalation speed, attendance thresholds) to measure improvement and enable escalation/accountability."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan supported Farah’s timetable and asked for clarity on ESG placement (risk vs. strategy), preferring a standing oversight function reporting into both; he instructed staff to define the committee remit and candidate profile, run a short investor consultation to validate market expectations, and commit publicly to recruiting one ESG‑experienced director within nine months to bolster market confidence."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda stressed compliance requirements for any governance changes: ensure committee charters and nomination materials explicitly state independence criteria, quorum rules for independent directors, and rights to retain external experts; require candidate bios to show recent regulatory/supervisory engagement; Nurul will coordinate with Legal to draft minimum compliance attestations for committee membership to avoid regulator surprises."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong urged that a Technology & Innovation committee be given real authority rather than bureaucracy: empower it to greenlight vendor pilots up to a defined threshold and to remove procurement roadblocks, recruit a director with hands‑on product/platform experience (not just a tech CV), and formalize quarterly 'lived experience' sessions where directors use the bank’s apps and review short customer journeys to ground decision‑making."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind will draft a governance timetable covering proposed term limits and a staggered board refresh over the next two board cycles, a two‑day onboarding bootcamp and mentor pairing for new directors, an immediate self‑assessment next quarter followed by the external review on a three‑year cadence; if the board approves the review scope today she will prepare nomination and onboarding materials for the next meeting."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Agreed to crystallise three priority deliverables with owners and deadlines before closing: 1) board skills matrix and gap analysis linked to the strategic risk map — owner: Chief of Staff — due in six weeks; 2) RFP scope for the independent board effectiveness review — owner: Governance Committee Chair — due in eight weeks; 3) interim technology observer appointment and shortlist mandate — owner: Nominations Committee — due in four weeks. Each deliverable must include three KPIs (time to decision, escalation lag, attendance) to enable measurement and escalation."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Proposed an investor/stakeholder roundtable once the skills matrix is ready to validate profiles for the ESG director and the tech seat (confidential, not a public recruitment), and requested a two‑page memo within six weeks explaining how ESG oversight will feed into capital allocation and risk appetite with practical examples."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Endorsed timelines and documentation requirements from a regulatory perspective; asked that committee charters and minutes explicitly record independence assessments, conflicts and rationale for any interim observer roles, and committed to producing a candidate due‑diligence checklist (including recent regulatory/supervisory engagement) to be mandatory in any nominee pack prior to endorsement or vote."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Stressed hiring for demonstrable capability rather than CVs — require a short practical assessment (product demo or a vendor decision led by the candidate with trade‑offs explained). Recommended the Technology & Innovation Committee be outcome‑driven, authorised to approve pilots up to a set financial threshold and to escalate stalled procurement directly to the CEO and Chair to speed implementation."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Agreed to convert these decisions into a people plan: draft a two‑day onboarding bootcamp with regulator briefings, live product demos and mentorship pairings with committee chairs; propose staggered term limits and a chair succession timeline aligned to the skills gap work; if approved, she will circulate nomination and onboarding materials and the proposed calendar for board sign‑off ahead of the next meeting."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Requested a clear, phased sustainability roadmap linked to capital allocation — Phase 1 (baseline: financed emissions, sector exposures, top three hotspots) due in 8 weeks; Phase 2 (portfolio targets and credible interventions such as green lending corridors, transition financing, SLL structures) due in 16 weeks — plus an external communications plan (confidential investor roundtables, a public high‑level roadmap with milestones, and a stakeholder engagement calendar); stressed firm dates and metric families so markets can hold the bank accountable."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Agreed to the phased approach and demanded three concrete outputs, owners and KPIs before adjournment: 1) emissions baseline and hotspot heatmap — owner: Chief Risk Officer — due 8 weeks — KPIs: data coverage %, margin of error, executive sign‑off; 2) portfolio targets and capital allocation guidance — owners: CFO & Head of Strategy — due 16 weeks — KPIs: target percentages, budget re‑allocation time, number of products re‑priced; 3) external assurance and communications pack — owner: Head of Communications — due 12 weeks — KPIs: assurance provider engaged, stakeholder engagement count, disclosure completeness; no vague commitments."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: From a compliance perspective, required Legal and Compliance vetting of all public commitments to avoid greenwash — include scope definitions, baseline methodologies and verification statements; investor roundtables must have structured minutes and confidentiality protocols; Nurul will draft a disclosure checklist aligned with supervisory expectations and propose joint Compliance/Legal sign‑off and an escalation protocol for material metric changes before any external release."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Emphasised operational, measurable pilots rather than paper exercises — requested executable pilots proving customer demand and feasibility (example: green mortgage pilot with automated eligibility and sustainability‑linked fee rebate) to be approved by the Technology & Innovation Committee within the next quarter; use digital channels to collect opt‑in impact data and present interactive dashboards for stakeholders; require third‑party technical assurance on emissions calculations before publication and decline to publish untestable claims."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Flagged tone from the top and internal readiness — will prepare an executive brief on culture change covering training modules for relationship managers on green products, incentive adjustments linked to sustainability KPIs, and a leadership communications pack for consistent stakeholder messaging; include a crisis playbook for missed targets and media training for spokespeople to protect credibility and ensure clear accountability."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Proposed two confidential, time‑boxed investor roundtables within ten weeks (one with long‑term lenders; one with sustainability‑focused asset managers) to validate targets and secure transition‑financing commitments; asked for a public high‑level roadmap at T+12 weeks with quarterly progress updates thereafter, and recommended prioritising a sustainability‑linked loan framework and a transitional green‑corridor pilot to create early demand signals and iterate before wider disclosure."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Supported the timelines but required stronger metric governance — assign a single data steward per deliverable, deliver fortnightly data‑confidence reports to the executive sponsor, set explicit tolerances (e.g. acceptable variance on financed emissions) with an escalation matrix, mandate independent spot‑checks of the heatmap and reconciliation between Risk, Finance and Product; insisted owners, KPIs and thresholds be finalised now so Communications can publish confidently."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: From a regulatory/legal perspective mandated a pre‑release compliance checklist for all public statements (scope, methodology, assurance and Legal sign‑off) and stipulated that confidential roundtables be minuted with a log of material advice/commitments; will supply a standard engagement template and nominate a single regulatory liaison in the CEO’s office to handle supervisor/NGO enquiries."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Demanded a data‑first, executable external narrative — deliver an MVP live stakeholder dashboard (aggregated KPIs with investor drilldowns and a simplified public view) within eight weeks aligned to the baseline work, iterate from investor feedback, and ensure product pilots hardwire measurement into the product (metrics not collectible in‑product will be deemed non‑credible); move away from static PDFs to measurable, testable interfaces."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Committed to produce a leadership communications pack and short training series for relationship managers, align incentives with small early rewards for pilot uptake and clear senior‑manager KPIs tied to sustainability outcomes, and schedule a full board review at the 12‑week milestone with a prepared Q&A and crisis playbook so the board can respond consistently if targets are missed or challenged publicly."
+    },
+    {
+      "speaker": "James Tan",
+      "minute": "James Tan: Proposed staging public commitments into short‑term (12 months), medium‑term (3 years) and long‑term (net‑zero) roadmaps with explicit trigger conditions for accelerating or tempering targets; asked to convene the two confidential roundtables he previously proposed (with draft Q&A) and include an independent advisory panel (academic/NGO) for credible feed‑forward into the roadmap; requested a concise investor pack explaining assumptions, sensitivity ranges and contingencies to accompany the roundtables and public roadmap."
+    },
+    {
+      "speaker": "Farah Idris",
+      "minute": "Farah Idris: Agreed to staged roadmaps but required each stage to have a single accountable owner, linked governance gates, and a short financial sensitivity note showing how a 10–20% variance would affect provisioning, capital and pricing; insisted on defined tolerances, a formal change‑control process for baseline/methodology revisions, and fortnightly data‑confidence reports mapped to those financial sensitivities for the executive sponsor and board visibility."
+    },
+    {
+      "speaker": "Victor Ong",
+      "minute": "Victor Ong: Demanded a build‑not‑brief approach with a minimal tech plan (two sprints to an MVP stakeholder dashboard, APIs for third‑party validators and automated audit trails); instructed that any metric not capturable in‑product or via automated feeds be marked ‘development required’ and excluded from public views; required realtime alerts to be routed to Compliance and the designated data steward when thresholds are breached so issues can be addressed proactively."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "minute": "Nurul Huda: Added two compliance requirements: an explicit assurance timetable naming third‑party verifiers with interim/full assurance milestones and contingency plans if assurance flags material issues; and robust privacy controls for opt‑in data (documented consent flows, retention rules and breach protocols); will work with Legal to draft standard public‑claim wording and a pre‑release checklist that includes verifier confirmation and privacy sign‑off."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "minute": "Sheila Govind: Sought to align leadership accountabilities and incentives to staged, verified outcomes (not just activity measures), proposed board‑level review points tied to roadmap stages plus a small standing sustainability committee to triage between meetings, and asked for rehearsed media/stakeholder Q&A for each stage; committed to deliver a consolidated project plan with named owners, resource estimates and key decision points for the 12‑week board review."
+    }
+  ],
+  "generated_at": "2025-11-25T07:57:56.360559Z",
+  "model": "gpt-5-mini",
+  "batch_size": 5
+}

@@ -1,0 +1,1145 @@
+{
+  "board": "board_1",
+  "agenda_index": 0,
+  "agenda_items": [
+    "Quarterly financial performance and efficiency ratio analysis",
+    "Board oversight on emerging operational risks and risk appetite framework",
+    "Integration of ESG considerations into corporate lending policy",
+    "Update on staff digital training completion and engagement feedback",
+    "Regulatory developments affecting regional capital adequacy standards"
+  ],
+  "transcript": [
+    {
+      "speaker": "Victor Ong",
+      "prompt": "Victor provides an incisive assessment of the quarter’s financial deterioration, emphasizing margin compression, rising costs, and the need for a structured variance analysis.",
+      "redundancy": "topic_novel",
+      "focus": "on_topic",
+      "importance": "high",
+      "response_valence_triggered": "popular",
+      "expertise": "domain_expert",
+      "topics_discussed": [
+        "Risk Management"
+      ],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Alright, let me put the numbers on the table so we are all looking at the same picture. For Q2, top-line revenue is down versus plan, net interest margin has compressed by roughly forty basis points, and our cost-to-income ratio has drifted up to about sixty-two percent. That combination is eroding the buffer we thought we had when we signed off the budget. I am less worried about a single quarter and more about the trajectory: costs are proving stickier than we assumed while income is more volatile. What I would like, within the next two weeks, is a clean variance bridge that decomposes NII, fee income, provisions, and true one-offs, plus a concrete corrective plan. Otherwise, we are going to keep having the same conversation with slightly different numbers every quarter."
+    },
+    {
+      "speaker": "Farah Idris",
+      "prompt": "Farah reframes Victor’s financial summary in terms of risk appetite and sustainability, pushing for clarity on how much buffer the board is truly willing to tolerate.",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "high",
+      "response_valence_triggered": "popular",
+      "expertise": "incisive",
+      "topics_discussed": [
+        "Risk Management"
+      ],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Victor, I agree with your reading of the numbers, but I want to translate that into a risk language the board can act on. If margin compression and cost creep continue on this trajectory for another two or three quarters, what does that do to the headroom against the risk appetite we signed off in January? Are we still comfortably within our target bands, or are we essentially consuming next year’s buffer today? I would like Finance and Risk to present that variance bridge alongside an explicit statement on whether the current cost-to-income ratio and NIM trends are still within appetite, or whether we need to revise assumptions on growth, cost saves, or both. Otherwise, we are debating optics rather than the underlying risk to our capital and strategic flexibility."
+    },
+    {
+      "speaker": "James Tan",
+      "prompt": "James connects the financial pressures to staff morale and customer perception, arguing that blunt cost-cutting could undermine longer-term franchise value.",
+      "redundancy": "perspective_novel",
+      "focus": "sidetracked",
+      "importance": "medium",
+      "response_valence_triggered": "popular",
+      "expertise": "reasonable",
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "If I may build on both points, I think we should be very careful about treating this purely as a variance and cost problem. When we talk about taking two or three percentage points off the cost-to-income ratio, the lever that management reaches for first is usually headcount and discretionary spend. That has obvious short-term benefits, but it can degrade service quality, employee engagement, and even our ESG positioning if we are perceived as cutting back on inclusion or development programs. I would like the corrective plan Victor is asking for to include a clear view on which costs are truly structural inefficiencies versus investments in people and franchise health. A blunt across-the-board cut might make the ratio look better, but it can quietly erode the very capabilities we say we want to build."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "prompt": "Nurul raises a compliance-flavored concern but mistakenly conflates the financial efficiency ratio with regulatory liquidity requirements.",
+      "redundancy": "topic_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "response_valence_triggered": "unpopular",
+      "expertise": "mistake",
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "One point from the compliance side: if our cost-to-income ratio is moving up towards the mid-sixties, I am concerned that this might put us in breach of some of the Basel liquidity thresholds that require us to keep operating costs below a certain proportion of income. My understanding is that regulators monitor that ratio quite closely and can ask us to increase our high-quality liquid assets if it deteriorates too far. So beyond the internal risk appetite, I think there is also a direct regulatory consequence if we do not get the efficiency ratio back under control quickly."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "prompt": "Sheila responds to the discussion by emphasizing the need to differentiate structural inefficiencies from necessary people investments, while gently correcting Nurul’s regulatory concern and steering the board back toward a more nuanced view of costs.",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "response_valence_triggered": "neutral",
+      "expertise": "reasonable",
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Just to build on what James and Nurul have said, I think there are two separate conversations we need to keep distinct. First, on Nurul’s point, my recollection is that the Basel liquidity rules focus on funding profiles and liquid assets rather than the cost-to-income ratio per se—though of course, persistent inefficiency will eventually show up in our ability to generate capital. Second, from a people and culture standpoint, if we ask management to take out costs, we should be explicit about which areas are non-negotiable investments. Cutting frontline training or digital upskilling to save a few million this year may look neat in a deck, but it undermines the very transformation we keep talking about. I would like any cost plan to be accompanied by a simple heat map that shows where we are deliberately protecting spend because it supports long-term capability and culture."
+    },
+    
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor corrects Nurul’s interpretation of regulatory rules and refocuses the board on the true implications of the efficiency ratio for capital generation and flexibility.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Nurul, just to be precise on the regulatory angle: Basel does not actually stipulate a hard line on cost-to-income. The binding constraints are in capital and liquidity coverage, not operating efficiency per se. That said, if we allow the ratio to drift up quarter after quarter, it will show up in slower organic capital generation and less room to absorb shocks, which ultimately is what the supervisors care about. So I would frame this as an indirect but very real prudential issue: a structurally inefficient bank has fewer options when the cycle turns. That is why the variance bridge I asked for must distinguish between temporary noise and a trend that eats into our ability to build capital over time."
+  },
+    {
+    "speaker": "Farah Idris",
+    "prompt": "Farah pushes for a concrete management response by tying the financial trends to explicit thresholds that would trigger actions on costs, pricing, or portfolio mix.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Building on what both Victor and James have said, I would like us to move from description to triggers. If NIM stays at this compressed level and the cost-to-income ratio remains above sixty for, say, two consecutive quarters, what are the predefined actions we expect management to take on cost, pricing, or portfolio mix? Right now, it feels as though we are reacting quarter by quarter. I would be more comfortable if we set clear thresholds that, once breached, automatically prompt a cost program, a pricing review, or a rebalancing away from low-yield segments. That way, we are not debating the same chart every meeting; we are testing reality against a set of actions we have already agreed in principle."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James supports Farah’s call for triggers but adds that any threshold-based actions should explicitly protect strategically important ESG and culture investments.",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Talent and Culture"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Farah, I like the idea of predefined triggers. I would only add one condition: when those triggers are hit, the default response should not be to cut everything by the same percentage. We should code into the playbook that certain lines of spend—like climate-risk analytics, staff reskilling, and inclusion programs—are presumptively protected unless there is an overriding reason. Otherwise, each round of cost action slowly hollows out the parts of the franchise that support long-term ESG credibility and culture, and we will find ourselves having to rebuild them at much higher cost later."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul offers a vague, slightly off-base reflection about staff travel costs, adding little to the core efficiency-ratio discussion.",
+    "redundancy": "incremental",
+    "focus": "sidetracked",
+    "importance": "medium",
+    "response_valence_triggered": "unpopular",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Maybe one very simple area we can look at is travel. I remember in my old bank, when things were tight, we just told people to avoid business class and to do more virtual meetings, and that made quite a difference. Staff actually became more creative about how they scheduled things. If we tighten up on allowances here and there, it will send a message that everyone has to do their part, and perhaps the cost-to-income will naturally improve over time."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor proposes using advanced analytics and automation in Finance to structurally improve efficiency, arguing for a digital-first redesign of reporting and planning.",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "mixed_response",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Rather than micro-managing travel or stationery, I think the bigger prize sits in how Finance itself works. Right now, we throw people at the problem: multiple teams reconciling spreadsheets, adjusting numbers in PowerPoint, and debating whose version is correct. That is slow and expensive. We should be looking at an AI-enabled planning stack—standardised data, automated reconciliations, anomaly detection, and scenario modelling that runs overnight instead of over three weeks. If we redesign the reporting and planning process properly, we can cut the cycle time by half and take out a meaningful layer of manual work. That is where you get structural cost saves and better risk visibility, not by banning business class on every route."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila reacts ambivalently to Victor’s AI proposal, welcoming the efficiency benefits but flagging risks to staff morale and change fatigue if automation is poorly managed.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Talent and Culture"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Victor, I agree with you that our current reporting machinery is far too manual and expensive, and I like the idea of using automation to simplify the noise. My concern is how it lands with people. If Finance hears ‘AI-enabled planning stack’ and interprets it as ‘half of you will be redundant in two years’, we will get defensive behaviour and quiet resistance. We have to pair any redesign with a clear narrative: which roles will change, how we will reskill people into more analytical and business-partnering work, and what protections they have during the transition. Otherwise, the technology will be technically brilliant but culturally rejected, and we will end up with parallel shadow processes that cost just as much."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah links Victor’s automation idea back to the bank’s risk appetite and insists on guardrails so digital initiatives do not create opaque black-box decisions.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "If we go down the route Victor is suggesting—and I am broadly supportive—we should treat it as a risk decision as much as a cost one. Automated variance analysis and forecasting can be extremely powerful, but they can also become opaque very quickly. I would like any AI-enabled planning tools to come with clear model governance: who owns the assumptions, how overrides are documented, and how we ensure the outputs stay aligned with the risk appetite we agreed. Otherwise, we just replace manual spreadsheets with automated black boxes and lose line of sight over what is driving the decisions."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James endorses the automation vision while adding an ESG and stakeholder dimension, arguing that the bank should communicate its use of AI in Finance as part of a broader transformation story.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "I am actually quite excited by the picture Victor is painting, provided we do it thoughtfully. From an ESG and stakeholder angle, being able to say that we run a more efficient, data-driven Finance function—with fewer late nights of manual crunching and clearer visibility on where capital is going—fits nicely with our broader transformation narrative. If we are going to invest in this, I would like us to be explicit that the goal is not just to cut heads but to create better-quality jobs and more transparent decisions. That is a story we can tell internally and, at the right time, externally as well."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul offers a small, slightly redundant suggestion about documenting the new AI processes from a compliance perspective.",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Just a quick add from Compliance: if we proceed with an AI-based planning or reporting tool, we should make sure the documentation is very clear. Supervisors are increasingly asking how key decisions are made and what models sit behind them. If we can show, in a simple document, how data flows through the system, what controls are in place, and who signs off on changes, it will make on-site reviews much smoother and reduce the risk of difficult questions later."
+  },
+    {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila closes out the item by asking management to come back with a cost plan that combines structural efficiency, AI-enabled process redesign, and explicit protection for critical people investments.",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "To help us land this, I would propose that management comes back next quarter with a combined plan. First, a structural cost program that goes after process inefficiencies and duplication rather than just headcount lines. Second, a concrete proposal for the kind of AI-enabled reporting and planning Victor has described, including the governance Farah mentioned. And third, an explicit statement of which people and culture investments we are protecting even if the efficiency ratio remains under pressure. If we can see those three elements together, I think the board will be in a much better position to approve a path that is financially disciplined and still aligned with the kind of institution we say we want to be."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah opens the next agenda item by reframing emerging operational risks and asking whether the current risk appetite framework truly captures fast-moving threats like cyber, third-party, and model risk.",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "mixed_response",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "If we turn to the operational risk item, I have a concern that our risk appetite framework is still calibrated for a world that moves slower than the one we are actually in. On paper, our metrics look comfortably green—loss events under threshold, uptime within targets, no major frauds—but when I look across cyber exposures, third-party dependencies, and the way we are embedding models and AI into processes, the risk profile feels much more fragile. My question is simple: does our current appetite statement genuinely capture those emerging threats, or are we essentially relying on historical loss data that tells us very little about the next big incident? I would like us to see a more dynamic view—scenarios, near-miss analytics, and explicit board-level tolerances for things like systemic vendor outages and model failures, not just backward-looking KPIs."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor broadly supports Farah’s call for a more dynamic view of operational risk but warns that the board must avoid turning the framework into an over-engineered dashboard that management cannot realistically own.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "I think you are absolutely right, Farah, that operational risk is no longer just about how many branches had a cash discrepancy last quarter. Cyber, cloud, and models have changed the game. My only caution is that we can easily oversteer. If we ask management for twenty new heat maps and scenario plots for every flavour of emerging risk, we will get a complex dashboard that no one truly owns, and the real risks will still sneak through the gaps. I would rather see three or four ‘hard stops’ the board genuinely cares about—say, a maximum tolerable downtime for core systems, a cap on single-vendor concentration, and a small set of model risk indicators—then insist that management builds simple, machine-readable controls and alerts around those. Otherwise, our framework looks sophisticated but functions like wallpaper."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James connects emerging operational risks to ESG and stakeholder expectations, arguing that the board’s appetite should explicitly consider resilience to climate and social disruptions as operational issues.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "If I may add an ESG lens here, a lot of what we call ‘non-financial risk’ is starting to converge. Climate events that shut down key regions, social unrest that disrupts operations, or reputational crises that force us to suspend digital channels—all of these show up operationally first, even if the root cause sits in E or S. I would like our risk appetite to say something explicitly about resilience to those shocks: for instance, how much geographic and vendor diversification we expect, and what level of disruption to staff or customers we consider intolerable even in a severe but plausible scenario. That forces us to think of ESG as an operational resilience question, not just a disclosure topic."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul voices a compliance-flavoured concern but incorrectly suggests that the regulator requires a fixed numerical cap on operational risk appetite relative to total capital.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "unpopular",
+    "expertise": "mistake",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "From a regulatory point of view, I am worried that we might already be close to the limit on operational risk. If I remember correctly, the guidelines say that the board should not tolerate operational risk losses above, I think, five percent of total capital in any given year. If our appetite statement is too flexible, the supervisors could say we are in breach simply because our internal tolerance band allows more incidents, even if they are not material individually. So I would be cautious about expanding the framework beyond the current metrics; we might inadvertently set ourselves up to be out of line with what the regulator expects numerically."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah corrects Nurul’s misinterpretation of the rules and clarifies the distinction between regulatory expectations and the bank’s own internal risk appetite for operational risk.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Nurul, let me just clarify that point, because it is important we do not conflate two things. The supervisor certainly expects us to have a clearly articulated appetite for operational risk, and they will be uncomfortable if our loss experience consistently exceeds what we said we could tolerate. But there is no hard numerical rule that says ‘five percent of capital and you are in breach.’ What they care about is whether our internal limits are credible, consistently applied, and backed by real controls. Expanding the framework to include emerging risks does not mean we are loosening discipline; it should mean the opposite—that we are being more honest about where the exposures are and how much we are prepared to live with."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila highlights the cultural dimension of operational risk, arguing that the board’s oversight should focus more on front-line ownership and learning from near misses than on additional dashboards.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "If I may bring it back to people for a moment, my experience is that most operational failures start with someone feeling that a control is ‘optional’ or that raising a concern will slow things down. We can refine the appetite statement and add new indicators, but if the front line does not believe that they own operational risk, we are just colouring boxes. I would like to see more emphasis on how near misses are handled—are they treated as learning moments or as blame?—and whether staff feel safe escalating emerging issues. That, to me, is where the board can add real value in oversight, more than by asking for another layer of reporting."
+  },
+    {
+    "speaker": "Victor Ong",
+    "prompt": "Victor draws a connection back to the earlier efficiency discussion, arguing that some ‘operational risks’ are actually symptoms of clunky legacy processes that should be redesigned using digital tools.",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "This may sound like a callback to the first agenda item, but I see a strong link. A lot of what shows up in the operational risk register—processing errors, manual overrides, breaks between systems—are really symptoms of bad process design and legacy technology. We treat them as discrete risks to be monitored, when in reality they are telling us that the underlying workflow needs to be rebuilt. If we are serious about emerging risk, I would like the board to push management to identify the top ten ‘accident-prone’ processes and redesign them digitally, with embedded controls and automated checks. That will do more for our risk profile than tightening a few thresholds on a dashboard."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James endorses Victor’s reframing and adds that redesigning high-risk processes offers an opportunity to integrate ESG and customer-impact considerations into the risk appetite discussion.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "I strongly agree with that framing, Victor. If we are going to single out the top ten accident-prone processes, we should also ask what happens to customers and communities when those processes fail. For example, if a collections system glitch means vulnerable customers are overcharged or wrongly reported to bureaus, that is not just an operational incident; it becomes a social and reputational issue very quickly. So when we approve the appetite and the remediation plan, I would like to see a simple mapping of which processes carry outsized ESG and customer-impact risk, and how the redesign addresses that."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul offers a soft, somewhat repetitive suggestion that the risk appetite document should simply repeat existing policy language on operational controls, adding little new substance.",
+    "redundancy": "redundant",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Regulatory Compliance"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Perhaps one small thing we can do is to make sure that the appetite statement clearly restates what we already have in the operational policies—things like four-eye checks, maker-checker controls, and the requirement to follow procedures. If staff see the same language in the policy and in the appetite document, it will reinforce the message that these controls are not optional. It might not solve the whole problem, but it could help make the framework feel more consistent."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila proposes that management bring back a streamlined risk appetite pack that highlights a handful of critical operational risk limits, key cultural indicators, and concrete process-redesign priorities.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "To bring this together, could I suggest that management comes back with a more focused package for the next cycle? What I would like to see is, first, a small set of truly critical operational risk limits that reflect the emerging threats Farah highlighted. Second, two or three culture indicators that tell us whether people feel accountable and safe to speak up about weak controls. And third, a clear list of the high-risk processes Victor and James mentioned, with a timetable for redesign and the enabling technology. If we can see those three elements side by side, I think the board will have a much clearer line of sight over whether our appetite, our behaviour, and our actual operations are aligned."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah endorses Sheila’s proposal and tightens it into a specific ask for management, linking critical limits, culture indicators, and process redesign to clearer board accountability.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "I support that direction, Sheila. To make it operational, I would like the next iteration of the risk appetite pack to be anchored on those three elements you outlined. For each critical limit, I want a named executive owner and a clear escalation path when we breach or near breach. For the culture indicators, I would like to see trends, not just point-in-time scores—are people actually reporting near misses, or have we just trained them to answer surveys the right way? And on the high-risk processes, I would expect a forward-looking view: which ones are in redesign now, which will be tackled next year, and what digital tools we are using to de-risk them. If we can see that in one coherent narrative, the board’s oversight will be much more than ticking boxes on an annual statement."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor briefly digresses into frustration about the formatting and length of risk reports, adding little substance to the appetite discussion.",
+    "redundancy": "redundant",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "One small plea, while we are on this topic: whatever we decide, can we please avoid ending up with another eighty-page deck where the key messages are buried on slide seventy-nine? Half the time, I feel like we are scrolling through traffic-light charts that all say ‘amber’ without telling us what actually keeps anyone awake at night. If we can compress the whole appetite story into ten pages with real headlines and only then attach the detailed annexes, it will make these discussions much more productive."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James explicitly supports Farah and Sheila’s framing, reiterating the need to highlight ESG-relevant processes within the high-risk list.",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "I am very much in favour of the structure Farah just described, and Sheila’s three pillars. I would add only that, when management identifies those high-risk processes, they should flag which ones have a disproportionate ESG or customer impact so that we pay closer attention. A payments outage that hits migrant workers on payday, or an error in how we treat clients in financial difficulty, carries a very different external risk profile from, say, a minor reconciliation delay. If we can see that distinction clearly in the pack, it will help the board prioritise where we want to lean in."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul again misstates a regulatory expectation, this time claiming that the regulator requires a fixed minimum number of key risk indicators for each operational risk category.",
+    "redundancy": "perspective_novel",
+    "focus": "sidetracked",
+    "importance": "medium",
+    "response_valence_triggered": "unpopular",
+    "expertise": "mistake",
+    "topics_discussed": [
+      "Regulatory Compliance"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Just one caution from my side: we have to remember that the supervisor expects a minimum set of key risk indicators for each operational risk category. I recall seeing somewhere that they want at least five KRIs per category to consider the framework robust. If we narrow the pack too much and only show a handful of limits and processes, they might feel that we are under-reporting and not taking a comprehensive view, which could become an issue in the next thematic review."
+  },
+    {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila gently corrects Nurul, clarifying that regulators care about quality rather than sheer quantity of indicators, and closes the item by confirming the board’s expectations for the redesigned appetite framework.",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management",
+      "Talent and Culture"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Nurul, my understanding is that regulators want evidence we are taking a structured, risk-based view, but they are not in the business of prescribing a magic number of KRIs. In past engagements, what they have pushed us on is whether the indicators we choose are actually linked to real controls and behaviours, and whether the board engages meaningfully with them. So I would not worry if we move from, say, fifteen generic KRIs to a smaller set of sharper ones—as long as we can explain why they matter and how we act when they flash red. If we are aligned on that, then I suggest we close this item with a clear ask: management to return with a streamlined operational risk appetite pack that sets out the critical limits, the culture indicators, and the top process-redesign priorities we have discussed. That will give us a solid basis for the next review."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James opens the ESG lending agenda item by arguing that the bank’s lending policy should clearly favour clients with credible transition plans rather than simply excluding high-emitting sectors.",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "mixed_response",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "On the ESG lending agenda, I want to push us slightly beyond the current draft policy. At the moment, it reads very much like a list of exclusions and red lines—no this, limited that, subject to enhanced due diligence for the other. That is necessary, but not sufficient. The real question for me is how we differentiate between clients in hard-to-abate sectors who have credible transition plans and those who do not. If we apply a blunt exclusion lens, we may starve the former of capital they genuinely need to decarbonise, while having very little influence on the latter. I would like the policy to say explicitly that we are prepared to support higher-emitting clients where there is a realistic, time-bound transition trajectory—and that we will progressively exit where there is none."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah responds by stressing the need to quantify the risk impact of transition-friendly lending, warning against letting ESG rhetoric mask deteriorating credit quality.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "mixed_response",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "James, I agree with the principle, but we need to be very disciplined about how it hits our risk profile. It is easy to tell ourselves a transition story and forget that we are still underwriting real credit risk. If we are going to tilt towards clients with credible plans, I want to see, for each segment, what that means in terms of probability of default, loss-given default, and capital consumption relative to a business-as-usual book. Otherwise, ‘transition’ becomes a label we use to justify marginal credits. My suggestion is that the policy requires a quantitative assessment of transition risk for materially exposed portfolios, and that we set an explicit risk appetite for how much of our book we are willing to allocate to those higher-volatility, higher-impact exposures."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor proposes using data and AI to better differentiate clients on ESG performance, but his remarks stray into technical deployment details only loosely connected to the policy discussion.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "One way to make this less subjective is to stop relying purely on nicely worded transition plans and glossy sustainability reports. We should be pulling hard data: emissions intensity trends, energy mix, board-level targets, even satellite data and alternative data feeds where that makes sense. There are already AI tools that can scrape disclosures, classify them, and score clients on how credible their transition paths look compared to peers. If we plug that into our credit workflows, the relationship managers will not have to become climate scientists overnight—they will see a risk-adjusted view that bakes ESG performance into pricing and limits. I appreciate this is partly an implementation detail, but without better data and analytics, the policy risks becoming a set of aspirational statements rather than something we can actually operationalise."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul offers a somewhat redundant compliance-focused comment, emphasising that any ESG lending criteria must be documented in policy manuals.",
+    "redundancy": "redundant",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "From a compliance standpoint, I just want to make sure that whatever we decide here is properly reflected in the credit manuals and procedures. If we say we will support clients with credible transition plans or apply certain ESG criteria, it needs to be written down clearly so that auditors and regulators can see that we are following our own rules. Otherwise, they might question whether our ESG statements are actually backed up by consistent practice."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila brings a people and culture perspective, warning that frontline bankers may see ESG rules as box-ticking unless incentives and training are aligned with the new lending policy.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "What I worry about, listening to this, is how it feels at the coalface. If we simply add more ESG criteria into the lending policy without changing incentives and skills, our relationship managers will experience it as another checklist that slows deals down. They will either look for ways around it or treat it as a formality. If we are serious, we need to adjust scorecards, training, and even the narrative around what ‘good’ looks like in corporate lending. Are we rewarding bankers who structure robust transition-linked facilities and walk away from clients who will not move, or are we still primarily rewarding volume and yield? The answer to that question will determine whether our ESG policy lives on paper or in day-to-day behaviour."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor responds to the ESG lending discussion by insisting that the policy translate into clear, usable rules for frontline bankers, not abstract aspirations.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Listening to all of this, my main worry is that we end up with a beautifully worded policy that relationship managers can’t actually use. If you are trying to close a deal, you do not have time to decode three pages of ESG principles and guess how they translate into pricing or limits. We need to distil this into a small set of decision rules: if the client sits in this transition bucket with these metrics, here is the indicative risk appetite range and price corridor. If not, here is when you escalate or walk away. Whether we get there with AI scoring, better data, or just tighter credit standards is secondary; what matters is that the answers are unambiguous at the coalface."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James acknowledges Farah’s call for quantitative discipline but cautions against using transition risk metrics as a pretext to shut down all higher-emitting clients.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Farah, I completely agree that we need numbers, not just narratives. At the same time, I want to avoid a scenario where transition risk metrics become a convenient excuse to say ‘too hard’ and exit whole segments. The reality is that some of the biggest decarbonisation wins sit with clients who, on a point-in-time basis, look quite risky—high emissions, legacy assets, messy governance. If our risk appetite framework is too blunt, we will take the safest path from a RWA standpoint but fail our stated ambition to be a transition partner. So as we quantify these risks, I would like us to reserve some carefully governed capacity for higher-risk, higher-impact transition deals where the plan is credible and the governance is improving, even if the short-term volatility is uncomfortable."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah clarifies that her push for quantification is meant to enable deliberate, bounded transition risk-taking rather than to shut it down, proposing explicit guardrails for such exposures.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "That is exactly the trade-off I want us to make consciously, James. When I talk about PDs, LGDs, and capital, it is not because I want to avoid transition exposures altogether; it is because I want us to know, in plain numbers, how much of that risk we are choosing to carry. My suggestion would be that we define a specific ‘transition risk pocket’ within the corporate book with its own limits, hurdle rates, and governance. Within that pocket, we can deliberately support higher-emitting clients who have robust, time-bound plans and are willing to be transparent with us. Outside that pocket, we hold the line more firmly. That way the policy supports the strategy, but we are not kidding ourselves about the risk we are taking on."
+  },
+
+
+ {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul incorrectly suggests that supervising authorities offer automatic capital relief for all labelled green loans, reflecting a misunderstanding of regulatory capital rules.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "unpopular",
+    "expertise": "mistake",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "One thing that might ease the concern is that green and transition loans are, in many cases, already treated more favourably by the regulators. My understanding is that as long as a facility is labelled green and linked to an ESG framework, the risk weights are automatically lower than for a standard corporate exposure. So even if the client’s current profile looks a bit risky, the capital impact should be lighter, which gives us more room in the appetite to support them."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James corrects Nurul’s misunderstanding, explaining that there is no blanket capital discount for all green loans and that risk weights still depend on underlying credit quality.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Nurul, just to be precise, I do not think we should assume that a green label automatically translates into lower capital requirements. In most regimes, risk weights are still driven by the borrower’s credit quality and collateral, not the colour of the loan. There are some pilot schemes and preferential treatments at the margin, but they tend to be very specific and conditional. From a policy standpoint, we should assume that green and transition loans carry the same capital treatment as comparable exposures, and then decide whether the impact and strategic value justify the risk. If we later benefit from regulatory incentives, that is upside, not the starting assumption."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila returns to the human element, urging that the new policy be backed by targeted training and coaching so bankers can have credible ESG conversations with clients.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "If we are going to have ‘transition pockets’ and more nuanced rules, we need to be honest about the capability gap. Many of our relationship managers still feel uncomfortable talking about science-based targets, emissions pathways, or even basic ESG data with their clients. They nod along, tick the boxes, and then default to the usual credit comfort factors. I would like to see a very practical training and coaching programme alongside the policy—case studies, role-plays, and support from sector specialists—so that bankers can have confident, honest conversations about what a credible transition looks like and when we will say no."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor endorses Sheila’s point and argues that tools and data must be embedded into frontline workflows so ESG analysis becomes part of how bankers work, not an extra chore.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Talent and Culture",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "I fully support that, Sheila, and I would pair the training with better tools. If we expect bankers to factor ESG into every deal, we cannot bury the analysis in a separate system or a fifty-page policy. We should embed simple ESG scores, key metrics, and transition flags directly into the deal screens they already use, so that when they structure a facility they immediately see how the client stacks up and what the policy implies. If the framework lives where the work happens, people will adopt it. If it lives in a PDF on the intranet, it will be ignored except during audits."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah links the ESG lending policy back to the broader risk appetite, emphasising that the board needs regular reporting on how much transition risk is actually being taken within the agreed pocket.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Just to close the loop with our earlier discussion on appetite, if we do establish a transition risk pocket, I would like the board to see regular, simple reporting on how it is being used. How much exposure sits in that bucket, how it is performing versus expectations, and how concentrated it is in particular sectors or counterparties. That will allow us to test, over time, whether our thesis about risk-adjusted returns and impact is actually playing out, and to tighten or loosen the limits if the evidence points one way or the other."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul makes a slightly repetitive suggestion that all ESG lending decisions should be double-checked by Compliance, without adding new substance to the policy debate.",
+    "redundancy": "redundant",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Regulatory Compliance"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Perhaps one simple safeguard is to require that all ESG-related lending decisions, especially in the transition pocket, are reviewed by Compliance before approval. That way we can make sure the right disclosures are made and that we can show regulators our decisions were properly checked."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James summarises the board’s expectations for the revised ESG lending policy, highlighting differentiated treatment for transition clients, quantitative risk limits, and frontline enablement.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management",
+      "Talent and Culture"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "To give management a clear steer, let me try to synthesise where we have landed. First, the policy should explicitly distinguish between clients with credible transition plans and those without, and make clear that we will support the former, within limits, and progressively exit the latter. Second, we will define a specific transition risk pocket with quantitative limits and reporting so that the board can see how much risk and impact we are taking on. Third, we expect ESG analysis and data to be embedded into frontline workflows, supported by training and adjusted incentives, so that this is not just a box-ticking exercise. If the next draft of the policy reflects those elements, I think we will be on much firmer ground both strategically and from a risk perspective."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila opens the digital training agenda by highlighting strong completion rates but questioning whether they translate into real behaviour change and engagement.",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "On the staff digital training item, the headline numbers look impressive: we are told that over 90 percent of staff have completed the core modules, and engagement scores on the last pulse survey are up a few points. What I would like to understand is whether this represents real learning and behaviour change or just successful nudging to click through e-modules. Are we seeing different ways of working on the ground—simpler processes, better use of digital tools, fewer hand-offs—or are we mainly celebrating completion statistics? If this is genuinely moving the culture, we should be able to point to concrete examples in branches and business units, not just charts."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor argues that current e-learning is too superficial and suggests more hands-on, project-based digital training tied to real process improvements.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "To be blunt, I am not impressed by 90 percent completion if most of that consists of people half-listening to a video while answering emails. In the tech world, you only know a skill has landed when someone can use it to ship something—automate a report, streamline a workflow, or prototype a new idea. Could we pivot part of this programme away from generic modules and towards hands-on projects? For example, every branch or function commits to one concrete digital improvement a quarter, supported by coaching. That would tell me far more about capability than another multiple-choice quiz at the end of an e-learning module."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James connects digital training to employee purpose and inclusion, arguing that the programme should help staff feel part of the bank’s transformation rather than threatened by it.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "I agree with both of you, and I would add an ESG and culture lens. For many staff, ‘digital transformation’ feels like something that is done to them, not with them. Training can either reinforce that fear—another compliance task—or it can make people feel they have a future in the bank. I would like to see whether the design of these programmes helps frontline colleagues see how they fit into the next chapter: are we giving them tools that genuinely make their day easier, and are we recognising and celebrating those who use digital skills to serve customers better? If we get that right, completion rates become a proxy for inclusion and shared purpose, not just a box-ticking exercise."
+  },
+    {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul mistakenly claims that regulators require 100% completion of all digital training modules for every employee, overstating the formal rules.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "unpopular",
+    "expertise": "mistake",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "From a compliance point of view, I am actually quite worried that we are not already at 100 percent completion. My recollection is that the regulator expects every employee to complete all mandatory digital training modules, including those on tools and data usage, otherwise we could face findings in an inspection. So while I understand the focus on quality and behaviour change, I think we must first close the gap to full completion across the board, or we risk being seen as non-compliant."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah corrects Nurul’s interpretation and clarifies that while certain modules are mandatory, regulators do not require blanket completion of every digital course for all staff.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Nurul, it is important we are precise here. Supervisors do expect full coverage for clearly defined mandatory modules—cyber awareness, conduct, data privacy, for example—and we must be uncompromising on those. But I am not aware of any requirement that every single digital skills course be completed by every employee. Beyond the core set, it is for us to decide which programmes are mandatory for which roles and how we measure effectiveness. If we treat everything as compulsory for everyone, we will overwhelm staff and dilute the impact of the modules that actually manage risk."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila briefly digresses into minor complaints she has heard about the learning platform’s user interface, adding little to the strategic discussion.",
+    "redundancy": "topic_novel",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "One small, perhaps more tactical point I have heard from staff is that the learning platform itself is a bit clunky—the font is small, some screens do not render well on older laptops, and people get timed out if they pause to take a call. It sounds trivial, but it can be quite demotivating. If we are asking people to engage seriously, we should at least make sure the environment is user-friendly and accessible."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor links the training discussion back to earlier operational risk concerns, arguing that digital upskilling should be targeted at the processes most prone to error and fraud.",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Just to connect this to the operational risk discussion we had earlier: if we know there are ten ‘accident-prone’ processes in the bank, a good portion of our digital training effort should be aimed squarely at the teams that run those processes. Teaching generic collaboration tools is fine, but teaching the specific people who handle, say, trade processing or collections how to use automation, data checks, and workflow tools to reduce errors would give us a double benefit—better engagement and lower risk. I would like to see the curriculum mapped explicitly to those high-risk areas, not just rolled out uniformly."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James questions whether engagement scores are masking fatigue, suggesting that the board needs more granular insight into how different staff groups are experiencing digital change.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "On the engagement data, I would be cautious about averages. It is quite possible that head-office professionals are genuinely enthusiastic about the digital agenda while certain frontline or operations teams are exhausted by constant system changes and new modules. If we only see a single composite score, we may miss pockets of quiet resistance or burnout. Could we get a more segmented view—by role, tenure, and location—and perhaps some qualitative feedback as well? Comments like ‘I finally feel I can solve problems myself’ or ‘I am just doing this for the certificate’ will tell us far more than a two-point swing on a scale."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah reinforces James’s point and proposes that management report a small set of outcome metrics that link digital training to business performance and risk outcomes.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "neutral",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "I would like us to go one step further and ask for a few hard outcome metrics alongside completion and engagement. For example, in units with high digital training uptake, are we seeing fewer manual errors, faster turnaround times, higher straight-through processing, or better customer satisfaction? If the answer is yes, it strengthens the case for investing more. If the answer is no, then either the training content is off or we are not giving people the tools and authority to apply what they have learned. A simple dashboard that links training to operational and customer outcomes would give the board a much clearer view of whether this is capability-building or just compliance theatre."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul makes a mildly redundant suggestion that staff sign an annual declaration confirming they completed all assigned digital training modules.",
+    "redundancy": "redundant",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Regulatory Compliance"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Perhaps one small control we could add is an annual declaration where staff confirm that they have completed all the digital training assigned to them and that they understand the importance of using the tools correctly. It would give us another piece of documentation if regulators or auditors ask how we ensure coverage."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila steers the discussion back to behaviour change, asking for concrete examples where digital training has materially improved how teams work.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "To bring this back to basics, I would like the next update to be anchored in real stories, not just statistics. Show us three or four concrete examples where teams have used what they learned to change how they work: a branch that has simplified its sales process, an operations cell that has cut error rates, a credit team that has built a simple dashboard for themselves. If we cannot point to those kinds of shifts, then we are not yet doing capability-building—we are doing compliance training with a digital label. That distinction matters enormously for culture."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor suggests gamifying parts of the digital programme with leaderboards and challenges, drifting somewhat into implementation detail.",
+    "redundancy": "perspective_novel",
+    "focus": "sidetracked",
+    "importance": "medium",
+    "response_valence_triggered": "mixed_response",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "One idea—slightly tactical, but potentially powerful—is to inject a bit more gamification into this. In some of my portfolio companies, we saw a big shift when we introduced simple leaderboards and challenges: which team can automate the most irritating manual task this quarter, who can redesign a form, who can cut a process from ten steps to five. People started to compete to show off practical digital wins rather than just racing to finish modules. I am not saying we turn the bank into a video game, but a thoughtfully designed set of challenges, with recognition attached, could make this feel a lot more alive than another round of e-learning reminders."
+  },
+    {
+    "speaker": "James Tan",
+    "prompt": "James reacts ambivalently to Victor’s gamification idea, welcoming the energy but warning that superficial targets could distort behaviour.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "mixed_response",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Victor, I like the spirit of what you are suggesting—anything that makes this feel less like homework and more like shared problem-solving is positive. My only concern is that if we are not careful, people will optimise for the game rather than the outcome. We could end up with a flurry of tiny ‘automations’ that look good on a leaderboard but do very little for customers or risk. If we go down this route, I would want the challenges to be anchored in real business or operational improvements, with some light governance to make sure we are celebrating substance, not just clever ways of ticking the box."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah links the digital training back to operational risk and proposes that management identify a small set of critical roles where upskilling is non-negotiable.",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "From a risk perspective, I would like us to be more deliberate about where digital capability really matters. There are certain roles—model owners, data stewards, supervisors of high-risk processes—where not understanding the tools is itself a risk. For those roles, I would expect a deeper, non-negotiable curriculum and some form of proficiency assessment, not just attendance. For the rest of the population, I am comfortable with a lighter, more flexible approach. If the next update could map the training agenda onto critical roles and show us where we still have gaps, that would give the board a clearer line of sight over whether we are managing risk or just raising awareness."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila closes the digital training item by asking management to reframe the next update around outcomes, segmentation, and critical roles rather than raw completion rates.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "To summarise the board’s expectations on this item: for the next cycle, we would like to see less emphasis on aggregate completion numbers and more on three things. First, concrete examples of behaviour and process change that can be traced to the training. Second, a segmented view of engagement and sentiment so we can see where the pain points and bright spots really are. And third, a clear map of critical roles where digital proficiency is essential for risk and performance, with a plan to close any gaps. If we can have that, I think we will be in a much better position to judge whether this programme is building the workforce we need for the future."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah opens the capital standards agenda item by outlining recent regional changes to capital floors and buffers, and asking how they affect the bank’s strategic flexibility.",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Turning to the capital adequacy item, the landscape has shifted quite a bit in the last eighteen months. We now have the regional implementation of the output floor coming into view, more conservative risk-weight treatments in a few portfolios, and the supervisor signalling a tougher stance on the usability of buffers in stress. On paper, we still look comfortably above minimums, but my concern is about headroom and flexibility. Once these changes fully land, how much room will we actually have to support growth, invest in transformation, and absorb shocks without triggering uncomfortable conversations with the regulator? I would like a clear, forward-looking view of our capital stack under the new rules, not just a backward-looking chart of current ratios."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James adds that capital planning should explicitly account for the bank’s transition lending ambitions and potential climate shocks.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Building on that, I would like our capital planning to speak more explicitly to the themes we discussed earlier on transition finance and ESG. If we are serious about allocating a pocket of the book to higher-volatility, higher-impact transition exposures, then that should be reflected in our capital scenarios. Likewise, climate stress tests that the supervisors are running will not just be academic exercises; they will influence how much capital they expect us to hold. I would be more comfortable if our view of ‘comfortable headroom’ already embeds those potential shocks rather than treating them as add-ons."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul misstates the new rules by claiming that any use of capital buffers automatically triggers regulatory sanctions, overstating the rigidity of the framework.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "unpopular",
+    "expertise": "mistake",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "My reading of the recent circular is that the regulators are now effectively banning the use of capital buffers. If we ever dip into the conservation buffer or come close to the new floors, I believe they are required to impose restrictions and possibly even penalties straight away. That makes me think we should treat the buffer as untouchable capital, which in practice means we need to operate significantly above the published thresholds at all times."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah explains that buffers are still usable but now come with stronger expectations around recovery planning and supervisory dialogue.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Nurul, I would frame it slightly differently. The intent of the new guidance is not to make buffers ceremonial; it is to ensure that if we use them, we do so consciously and with a credible plan. The supervisors are signalling that dipping into buffers should be accompanied by clear recovery actions, tighter distribution constraints, and early engagement—not that it is forbidden. For our purposes, that means we should still regard buffers as there to be used in stress, but we should be very clear in our internal playbook about what happens if we approach those levels and how quickly we expect to rebuild."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor asks whether capital optimisation efforts are sufficiently focused on structural balance-sheet choices rather than cosmetic RWA engineering.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "What I would like to understand, in this new regime, is where our capital optimisation efforts are really going. Are we still spending the bulk of our energy on RWA engineering—fine-tuning models, tweaking collateral haircuts, shifting exposures around the edges—or are we willing to make bolder balance-sheet choices? For example, exiting structurally low-return portfolios, using data and analytics to tighten underwriting standards, or redesigning products so they consume less capital for the same client value. The former will buy us a bit of headroom in the short term; the latter is what will keep us competitive when the floor and buffer rules start to bite in earnest."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila responds to Victor by stressing that capital optimisation decisions have people and community consequences, not just balance-sheet effects.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Victor, I agree that we cannot spend the next three years tweaking models around the edges, but I also want to underline the people and franchise implications of the bolder moves you are describing. Exiting low-return portfolios, tightening standards, or consolidating underperforming branches will show up in communities and in our workforce long before they show up in a capital ratio. When we talk about structural change in response to tighter capital rules, I would like us to see, in the same pack, the impact on customers, staff redeployment, and where we are investing to build new engines of growth. Otherwise, we risk looking well-optimised on paper and hollow on the ground."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah insists that the capital plan clearly distinguish between superficial RWA optimisation and genuine strategic balance-sheet choices, with explicit targets for each.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "For me, the key is transparency in the capital plan. I would like management to show us, in hard numbers, how much headroom we expect to generate from genuine strategic choices versus technical optimisation. Put in one column the impact of things like portfolio reshaping, product redesign, and disciplined exits; in another, the impact of model refinements, collateral policies, and other optimisation tools. Both have their place, but they are not substitutes for each other. Under the new floors and buffer expectations, the board needs to be very clear about which levers we are relying on and over what time horizon."
+  },
+    {
+    "speaker": "James Tan",
+    "prompt": "James brings in the perspective of investors and rating agencies, supporting Farah’s push for clarity but warning that excessive conservatism could constrain growth and strategic credibility.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "From an external stakeholder standpoint, I think we have to walk a fine line. Investors and rating agencies will welcome a clear, disciplined response to the new rules, especially if we can show exactly what Farah is asking for: which levers we are pulling and why. But they will also question a story that is all defence and no offence. If we push capital ratios so far above peers that our growth, transition ambitions, and dividend capacity all look constrained, we may end up being seen as cautious to a fault. I would like the capital plan to articulate not just how we stay ahead of the regulatory curve, but also how we preserve strategic flexibility to invest in the areas we claim are our future."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "prompt": "Nurul offers an off-base suggestion that cutting staff bonuses is the primary way to strengthen capital, adding little to the board’s strategic discussion.",
+    "redundancy": "topic_novel",
+    "focus": "tangent",
+    "importance": "ignored",
+    "response_valence_triggered": "neutral",
+    "expertise": "vague",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Perhaps this is a simpler view, but I have always felt that if we are worried about capital, the first thing we should do is be much stricter on bonuses. If we cut variable pay across the board in a tougher year, the savings will add up and over time that should naturally strengthen our capital position without needing so many complicated changes."
+  },
+  {
+    "speaker": "Victor Ong",
+    "prompt": "Victor proposes using advanced analytics and automation in capital forecasting so management can see the impact of strategic choices on ratios in near real-time.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "One practical point: given how tight and interdependent all of this is becoming, I do not think we can rely on static spreadsheets and annual ICAAP cycles to steer the balance sheet. We should be moving towards a more automated capital cockpit where, when management considers exiting a portfolio, changing underwriting criteria, or accelerating transition lending, they can see the impact on key ratios and buffers almost in real time. That is not science fiction anymore; it is essentially data plumbing and analytics. If we invest there, the debate at this table can move from generic comfort levels to very specific trade-offs backed by live numbers."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah welcomes Victor’s analytics idea but stresses that any automated capital tools must sit within a robust governance and scenario-planning framework.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "domain_expert",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "I like that direction, Victor, provided we treat it as an enhancement to governance, not a substitute for it. An automated cockpit that lets us run scenarios at the push of a button would be extremely valuable, especially as the output floor and climate stresses come into play. But I would want to see clear ownership of the assumptions, a disciplined scenario set aligned with our risk appetite, and regular validation so we do not drift into false precision. If we can get that right, the capital plan can become a living tool rather than a thick document we revisit once a year."
+  },
+  {
+    "speaker": "James Tan",
+    "prompt": "James supports the idea of a living capital plan and suggests that key capital scenarios be translated into a simple narrative for staff and external stakeholders.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Risk Management",
+      "Talent and Culture"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "If we do move towards a more dynamic capital view, I would also like us to think about the story we tell around it. Staff and investors do not need to see every scenario, but they do need to understand the broad contours: here is how much headroom we have, here are the kinds of shocks we have planned for, and here is how that supports our ability to lend, invest, and reward shareholders responsibly. A clear narrative around those scenarios will help people understand why, for example, we are more disciplined on certain portfolios or dividends at particular times, rather than experiencing it as arbitrary tightening."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila summarises the board’s expectations for the revised capital plan under the new standards, emphasising clarity on headroom, levers, and management actions in stress.",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "response_valence_triggered": "popular",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Let me try to crystallise what we are asking for on this item. First, a forward-looking view of our capital stack under the new floors and buffer expectations, showing clearly how much genuine headroom we have once we factor in growth, transition ambitions, and plausible shocks. Second, a breakdown of the levers we are relying on, distinguishing strategic balance-sheet choices from technical optimisation. Third, a simple, pre-agreed playbook for what happens if we approach the buffers: what actions management will take, how quickly, and how the board will be engaged. If the revised capital plan can give us that level of clarity, I think we will be much better placed to navigate the new regime without lurching from comfort to crisis."
+  },
+  {
+    "speaker": "Farah Idris",
+    "prompt": "Farah offers an overall reflection that links the day’s discussions on efficiency, operational risk, ESG, digital skills, and capital into a coherent risk appetite narrative.",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "high",
+    "response_valence_triggered": "neutral",
+    "expertise": "incisive",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation",
+      "Sustainability and ESG",
+      "Talent and Culture",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Before we close, I just want to note that there is a clear thread running through all five items today. On efficiency, we said we want structural cost discipline without hollowing out future capability. On operational risk, we pushed for a sharper, simpler appetite that focuses on the processes and behaviours that really matter. On ESG lending, we agreed to be a deliberate transition partner within defined risk limits. On digital skills, we asked for real behaviour change, targeted at critical roles, not just completion metrics. And on capital, we are asking for a living plan that reconciles a tougher regulatory environment with our growth and transformation ambitions. If we can hold those strands together in a coherent risk appetite, we will give management a much clearer mandate than five separate sets of instructions."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "prompt": "Sheila formally closes the meeting, reiterating the key follow-ups for management and thanking the board for a challenging but constructive discussion.",
+    "redundancy": "incremental",
+    "focus": "callback",
+    "importance": "medium",
+    "response_valence_triggered": "neutral",
+    "expertise": "reasonable",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Thank you, Farah, and thank you everyone. We have been demanding today, but I hope management hears the consistency in what we are asking for: fewer generic dashboards, more clarity on real trade-offs, and a stronger link between our appetite, our people, and our capital. We have agreed specific follow-ups on the variance bridge and cost plan, the streamlined operational risk appetite pack, the revised ESG lending policy, the re-framed digital training update, and the enhanced capital plan under the new standards. Unless there are any final comments, we will consider today’s agenda closed. Thank you all for the candour and the constructive challenge."
+  }
+  ]
+}

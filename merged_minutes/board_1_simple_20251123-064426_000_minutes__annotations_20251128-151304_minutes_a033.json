@@ -1,0 +1,545 @@
+{
+  "source_file": "board_1_simple_20251123-064426_000.json",
+  "board": "board_1",
+  "agenda": [
+    "Assessment of new digital credit platform performance and client adoption",
+    "Review of cybersecurity readiness and incident response improvements",
+    "Evaluation of AI-driven fraud detection pilot results",
+    "Discussion on aligning sustainability disclosures with global frameworks",
+    "Review of leadership succession and executive development plans"
+  ],
+  "minutes": [
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman reported Q1 post-launch operational KPIs: 22% month-on-month active user growth, approval turnaround improved from ~48 hours to under 6, and cost per originated loan down ~18%; portfolio performance remains stable with only a slight increase in early delinquency. He asked the team to confirm operational sustainability and to propose leading indicators to monitor credit quality as volume scales (action: operations/analytics to recommend indicators).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 0
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong noted strong platform reliability (≈0.3% downtime) and low API latency but identified onboarding drop-offs at identity verification and income-document submission. She recommended prioritizing smarter document extraction and clearer UX messaging, and flagged adaptive decisioning for the roadmap—conditional on establishing data governance and model explainability first (follow-up: tech/analytics to prioritize friction fixes and produce governance/model explainability plan).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 1
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee emphasized preserving customer trust and simplicity despite growth. He proposed implementing a formal customer feedback loop — a brief pulse immediately after onboarding and another at 30 days — to keep product changes customer‑focused (decision/follow-up: product to define and launch the two-stage feedback pulse).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 2
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez raised compliance requirements: validate that alternative KYC/verification methods meet regulatory standards across jurisdictions; implement documented audit trails and periodic fairness checks for credit decisioning; and map data retention and cross-border flows including third-party processors. She requested a remediation plan addressing any gaps to be delivered before the next board meeting (action: compliance/legal to deliver remediation plan by next board meeting).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 3
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair highlighted variability in frontline explanations affecting adoption and rising support volumes. He proposed creating a standardized digital-sales playbook and microlearning refreshers for verification and exception handling, and deploying a tiered support model with chatbot triage to manage costs. He asked for engagement metrics to be tied to these initiatives to monitor adoption (action: sales/operations and customer support to develop playbook, training, support model, and metric dashboard).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 4
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman proposed codifying a short set of leading indicators with green/amber/red alert bands and predefined actions — metrics to track include verification failure rate (e.g., >5% triggers a UX/ops blitz), time-to-approval distribution, vintage 30/60-day delinquencies by cohort, share of manual exceptions, fraud-flag rate, support queue length/average handle time, and system capacity headroom; operational changes requested: weekly ops huddle, a monthly steering dashboard for the board, and stress-testing scenarios to validate staffing and automation plans (action: operations/analytics to define thresholds, alerts and playbooks).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 5
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong recommended starting with rapid experiments to reduce onboarding friction — replace brittle document flows with AI-assisted OCR and confidence scoring, implement progressive profiling, add real-time verification partners for high-friction segments — and to run adaptive decisioning in shadow for one quarter with explainability hooks and a rollback plan, tuning on lift versus risk; she stressed strengthening lineage, access controls and immutable audit logs before production and offered to scope a 12-week roadmap with pilots, monitoring dashboards and a model governance checklist for the next meeting (action: tech/analytics to execute pilots and implement governance controls; Melissa to deliver roadmap).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 6
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez set specific compliance deliverables: produce a data-flow map within six weeks listing storage locations, processors and cross-border transfers and flag processors lacking supervisory certification; document legal basis/equivalence for alternative KYC methods by jurisdiction and require compliance sign-off before any rollout; mandate periodic fairness/bias audits of decisioning models with independent validators and a remediation timeline; and produce a risk register with owners and a remediation plan (including timelines and residual risk) for the next board meeting (action: compliance/legal to deliver map, KYC/legal assessments, audit plan, risk register and remediation plan).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 7
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair committed to leading a people-focused enablement program: a 6–8 week rollout of microlearning modules, a concise digital-sales playbook, and live role-play for edge cases; he will measure adoption by completion rates, conversion uplift and first-contact resolution and implement a tiered support model (chatbot triage, empowered agents for exceptions, and a small surge squad for launches); he proposed incentivizing adoption with recognition metrics tied to conversion and customer satisfaction (action: Rajesh to deliver training curriculum, playbook and support model and to define associated metrics).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 8
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee endorsed a practical, balanced approach and proposed formalizing a cross-functional steering committee (product, compliance, ops, tech, frontline sales) meeting weekly during the scale period; he expanded the customer pulse to three checkpoints — immediate onboarding feedback, 30-day satisfaction and a 90-day product-fit check — to feed product prioritization and the board dashboard, and emphasized keeping customer and staff communications simple to preserve trust (decision/follow-up: form committee, product to implement the three-stage pulse and integrate results into the board dashboard).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 9
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman requested three concrete deliverables within six weeks: (1) a named owner for each key KPI, (2) a concise escalation ladder with clear trigger thresholds, and (3) a short stress scenario modelling staffing and capacity for a 30% onboarding surge; he specified that any metric entering amber must have pre‑agreed mitigations (operational and underwriting levers) and asked these be presented as a one‑page dashboard for the board.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 10
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong accepted ownership of the technical roadmap and will incorporate Amir’s requirements into a 12‑week phased plan that includes shadow‑mode adaptive decisioning, targeted pilots for high‑friction cohorts, a vendor security/OCR checklist, and upfront data‑lineage and access‑control requirements to ensure every decision is auditable; she will deliver a short visual roadmap and a dependency list showing potential rollout delays.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 11
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested enforcement milestones be added to Melissa’s roadmap and asked for a risk heatmap (regulatory gaps, vendor certifications, data‑residency exposures, model fairness issues) with owners and remediation dates; she mandated no broad rollouts without compliance sign‑off, required independent model validation and periodic re‑checks, and asked that these dates be surfaced in the dashboard to track completion.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 12
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair will run the people enablement program aligned to rollout milestones, delivering quick reference guides, microlearning modules, role‑play clinics for exception handling, a small surge team for launches, and a short security‑awareness brief for frontline staff; he will report monthly on adoption rates, training completion and first‑contact‑resolution so the board can monitor the human side of performance.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 13
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee moved the agenda to cybersecurity readiness and incident response: he requested a concise briefing on current posture, recent remediation work, tabletop exercise outcomes and outstanding vendor security concerns, asked who will lead that briefing, and asked the update to focus on readiness gaps that could impact platform rollout timelines.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 14
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong to lead the cybersecurity briefing: confirmed baseline controls (MFA, endpoint hygiene, centralized logs, routed incident playbook) but flagged two rollout risks — slow containment across vendor-to-bank handovers and one identity vendor awaiting SOC2 Type II — and described interim mitigations (tighter onboarding flows, added vendor-endpoint monitoring) plus a four-week prioritized action plan; she will deliver a concise readiness scorecard and a one‑page vendor-issues register with named owners and delivery dates.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 15
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested specific compliance attachments to Melissa's work: provide vendor certification evidence and SOC2 timeline; produce jurisdiction-by-jurisdiction legal notification obligations and escalation thresholds for cross-border incidents; deliver incident-log retention policies and immutability attestations; commission an independent observer for the next tabletop; and supply a legally signed incident playbook with measurable SLAs for detection, containment and notification to quantify regulatory exposure.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 16
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman asked for operational clarity and business-friendly KPIs: assign named owners for each remediation item; define three operational KPIs (suggested: detection-to-escalation, containment time, restoration time) with amber/red triggers feeding an escalation ladder; produce a short stress scenario (coordinated phishing campaign plus vendor outage) showing staffing and underwriting levers; and deliver a one‑page heatmap of residual risk and mitigations within six weeks.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 17
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair committed to the people and communications response: run a two‑week security refresher for frontline staff, simulated phishing waves, and tabletop participation targets for ops and vendor liaisons; prepare concise incident-communication scripts for staff and customers and a surge roster of trained responders; and measure/report drill completion, simulated time-to-escalate and staff confidence scores alongside the technical KPIs.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 18
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee directed formation of a cyber readiness working group (CISO, head of legal, head of vendor risk, product, ops, frontline rep) to meet weekly until high-risk items are closed and set deliverable integration: Melissa to produce readiness scorecard and vendor register; Anita to fold compliance checklist into that scorecard; Amir to supply the heatmap and scenario on the one‑pager; schedule the next full tabletop with an independent observer and present the consolidated deliverables at the next board meeting to close oversight gaps.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 19
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee requested a concise, four‑week impact note on how the digital onboarding push will affect the branch network and financial‑inclusion obligations; the note should cover branch access and cash logistics, assisted‑service/digital support plans, accommodations for customers without smartphones or ID, and likely PR/regulatory scenarios with mitigations, and must include named owners so it can be slotted alongside the cyber‑readiness deliverables and working‑group oversight.",
+      "index": 20,
+      "source_file": "annotations_20251128-151304_minutes.json",
+      "type": "target",
+      "original_index": 33,
+      "redundancy": "topic_novel",
+      "focus": "tangent",
+      "entries": 1
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez instructed that the draft must contain enforceable milestones (not just target dates): each vendor item must include the certification artefact, owner sign‑off, an escalation trigger if delivery slips more than seven days, and jurisdictional regulator‑notification actions. For the independent observer include audit remit and conflict‑of‑interest declaration, and add sample immutable‑log attestations and a schedule for independent model‑validation sign‑offs to close compliance before any broad rollout.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 21
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman reiterated practical requirements: the scorecard must set three KPIs (detection‑to‑escalation, containment duration, mean time to restoration) with amber/red thresholds tied to specific actions (e.g., amber = incident commander call; red = executive and regulator briefings). The stress scenario should specify temporary staffing, underwriting pauses and customer‑protection steps to show operational levers. Deliver a one‑page residual risk heatmap linking each high risk to mitigation and owner within six weeks.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 22
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair will align people enablement to these timelines and KPIs: run the two‑week refresher and simulated phishing waves timed before live platform windows, set tabletop participation targets for operations and vendor liaisons, publish concise incident scripts for staff and customers, produce a surge roster and a role‑responsibility checklist. He requested confirmed tabletop dates to release staff and will report monthly on drill completion, observed time‑to‑escalate and staff confidence scores.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 23
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee confirmed continuation of the weekly working‑group cadence until high‑risk items are closed and directed Melissa, Anita and Amir to ensure the board receives the consolidated scorecard, heatmap and independent‑observer selection at least seven days before the next meeting. He asked Rajesh to include communication templates in his training pack and requested succinct ongoing updates to enable removal of rollout blockers.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 24
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong confirmed she will finalise and circulate the readiness scorecard within 10 business days, including named owners, target completion dates and the three operational KPIs; she will add the cross‑border notification matrix, propose two independent observers with remits and COI statements, and propose two tabletop dates (primary in three weeks and a one‑week backup), locking observers once the board confirms availability and circulating a short agenda and expected artefacts one week prior.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 25
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez accepted the timeline but reiterated enforceable checkpoints: each vendor item must include owner sign‑off, evidence artefacts and automatic escalation rules to legal and regulators; she requested pre‑release review of incident‑communication scripts, immutable‑log attestations, the model‑validation schedule, and a one‑page regulatory impact note to accompany the scorecard.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 26
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman provided concrete KPI thresholds for the scorecard (detection‑to‑escalation target <15 min, amber 15–60, red >60; containment target <4 hrs, amber 4–12, red >12; restoration target <24 hrs, amber 24–72, red >72), asked for an incident commander named per shift with deputy vendor owners, and required the stress scenario to include surge headcount estimates, underwriting‑pause options and customer protections, plus the one‑page residual risk heatmap within six weeks.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 27
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair will align training and drills to the KPI thresholds and proposed tabletop dates, publish the two‑week refresher schedule and simulated‑phishing cadence, issue the surge roster with role descriptions and contactability SLAs, prepare staff/customer communication templates with a legal/compliance sign‑off loop, and requested confirmation of the preferred tabletop date so he can release frontline and vendor liaisons; he will report drill completion and confidence metrics monthly.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 28
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee thanked the group, confirmed continuation of the weekly working‑group cadence and the requirement to deliver the consolidated scorecard, heatmap and observer details seven days before the next meeting, and moved to the next agenda item—assigning Melissa to lead a ten‑minute briefing on the AI‑driven fraud detection pilot covering scope, sample size, key outcomes and a roll‑out recommendation.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 29
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong reported the eight‑week pilot across cards and small‑business channels (~120,000 transactions, 3,400 flagged alerts): the AI layer increased true positives by ~40%, reduced false positives at escalation by ~25%, shortened average analyst review time by one working day, and ran at sub‑second latency with feature attributions and an audit trail; she recommended a phased roll‑out—onboard retail cards first with a 90‑day human‑in‑loop, calibrate thresholds on cross‑border flows, and run parallel live back‑testing for the corporate channel before full release.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 30
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested an independent model validation covering training‑data provenance, fairness checks across demographics, adversarial robustness tests and at least six months of back‑testing; she also required documented governance for threshold changes, escalation procedures for systemic false positives or consumer harm, pre‑drafted consumer remediation protocols, immutable/SOX‑compatible audit logs, and a one‑page regulatory impact note tied to the phased roll‑out.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 31
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman asked the team to translate outcomes into three measurable KPIs for the fraud scorecard (detection latency target <5 minutes, confirmed detection rate uplift vs baseline, and analyst throughput cases/FTE), define amber/red thresholds that trigger staffing surges, temporary rule reversion and regulator briefings, and for stress scenarios (model drift, coordinated attacks) to include surge reviewer headcount estimates, a short list of underwriting/transaction pause options and named owners; he requested a residual risk heatmap linking risks to owners within four weeks.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 32
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair confirmed people‑side actions: reskill analysts via a two‑week immersion and live shadowing to compare human decisions with model suggestions, prepare capacity forecasts for the expected change in review volumes, issue a 90‑day human‑in‑loop surge roster with role descriptions, propose a small rewards program to encourage timely accurate adjudications, and include staff confidence and error‑awareness metrics in the monthly readout.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 33
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee directed Melissa to consolidate the pilot report, independent validation candidates and phased roll‑out milestones into one packet for the board, with Anita's regulatory artefacts and Amir's operational deliverables included; the board must receive the materials seven days before the next meeting and, if commitments are met, will decide on the controlled roll‑out at that session.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 34
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong will compile a consolidated packet including pilot metrics, a phased roll‑out timeline, a three‑vendor/academic independent‑validation shortlist with model‑risk credentials, a calibration playbook for cross‑border flows, and a short operational controls note (incident‑commander rosters per shift, deputy vendor owners, automated drift alerts); she will circulate the draft packet to the board seven days before the next meeting and issue the validation RFP with a two‑week vendor response window thereafter.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 35
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez accepted the deadline and instructed the validator shortlist to include at least one payments audit‑experienced firm and one academic capable of adversarial testing; she requested tiered consumer remediation templates (notification, reversal, compensation), a clear escalation ladder that mandates rapid regulator notification thresholds, and a sample SOX‑mapped log export for audit review.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 36
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman required the three KPIs (detection latency, confirmed detection uplift, analyst throughput) to be actionable on day one with explicit amber/red thresholds and automated triggers (staff surge, rule rollback, regulator brief); he also requested preliminary surge headcount estimates for the 90‑day human‑in‑loop and a worst‑case surge scenario within two weeks to enable pre‑approval of contingent staffing and vendor overtime budgets.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 37
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair committed to align reskilling and surge sourcing to the established thresholds and, once Melissa confirms expected case volumes and surge duration, to publish the 90‑day immersion schedule, role descriptions and a surge roster with contact SLAs; he requested confirmation of preferred tabletop dates to lock release time for frontline, fraud ops and vendor liaisons and will include wellbeing rotations to mitigate burnout during sustained surges.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 38
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee agreed with the plan, reiterated adherence to the seven‑day packet deadline and the two‑week window for surge estimates so the board can review validation and remediation materials, asked teams to flag any anticipated slippage early, and stated the board will reconvene on the item only if needed but otherwise expects to decide on the controlled roll‑out at the next full meeting.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 39
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong will add A/B performance comparisons, false‑positive trend analysis and sample dashboards tied to Amir’s three KPIs to the consolidated packet; the validation RFP will require adversarial testing and regulatory‑audit experience, with initial vendor responses due in two weeks and a shortlist in four, and she will include a one‑page go/no‑go decision checklist for each roll‑out gate (pilot, phased, full).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 40
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested the packet to contain consumer communication templates and a remediation timetable mapped to severity tiers, a recommended discretionary compensation cap for minor systemic errors, a clear threshold that triggers immediate regulator notification, and a draft Q&A for external stakeholders to enable rapid communications responses.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 41
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman asked that every deliverable in Melissa’s packet bear a one‑line owner and target date, reiterated the need for the residual risk heatmap within four weeks, and requested a simplified decision matrix linking metric breaches to the three automatic actions (staff surge, rule rollback, regulator briefing) for unambiguous executive response.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 42
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair will prepare the training plan and surge roster after Melissa confirms expected volumes and timelines; he recommends three tabletop rehearsals before any controlled roll‑out (including HR and vendor relations), and will finalize the adjudication incentive scheme and a wellbeing rotation plan for review alongside the packet.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 43
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee closed the item and moved to the next: he asked the team to propose which sustainability frameworks to prioritise (e.g., ISSB, TCFD, local regulators), nominate a lead director to oversee the mapping exercise, and submit a concise timeline and deliverables to the board 30 days before the next meeting.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 44
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman prioritised starting with ISSB and the local regulator baseline then mapping TCFD and investor requests onto that backbone; he asked for measurable KPIs (financed emissions, transition milestones, governance oversight) with amber/red triggers and defined remediation steps, and requested that within 30 days the team deliver a framework‑mapping table, a short list of material KPIs, an assurance gap assessment and a named executive owner for each deliverable, plus the residual risk heatmap for sustainability exposures to allow rapid board trade‑off decisions.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 45
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez supported regulator alignment and requested a legal assessment of domestic disclosure obligations and foreseeable cross‑border reporting risks, a clear specification of the level and timing of external assurance (limited vs reasonable), a remediation protocol tied to severity bands with escalation timelines for materially misstated disclosures, and a short note on potential supervisory penalties and reputational impacts to help the board judge acceptable residual risk.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 46
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong will include data and systems detail in the 30‑day packet: data readiness (sources, owners, quality gaps and lineage per KPI), a minimal tech roadmap for automating collection and validation (ETL and reconciled master tables), a prototype dashboard mapping each KPI to disclosure sections for visual review, and a highlight of quick automation wins to reduce measurement latency.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 47
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair emphasised the people and change management element: the packet should contain a change plan with roles/responsibilities, training for finance and risk, investor and staff communications, proposed incentive adjustments for sustainability KPIs, and a cross‑functional delivery team with named leads plus a calendar of workshops to maintain momentum and avoid finger‑pointing.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 48
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee agreed and instructed the team to nominate a lead director in the 30‑day deliverable to oversee the mapping exercise, receive the interim heatmap and convene an urgent board briefing if material issues emerge; he reiterated the expected deliverables (prioritised frameworks, mapped KPIs, data readiness assessment, assurance recommendation, remediation/escalation protocol, and a people‑and‑governance plan) and asked teams to flag any resource constraints or timing slippage immediately so the board can allocate support.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 49
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman: Agreed scope control—start with corporate lending and the top 50 obligors by exposure to keep materiality high but data manageable; establish firm KPI‑deterioration trigger thresholds that automatically require executive remediation within defined windows (no open‑ended reviews); 30‑day packet must include the baseline cohort, proposed measurement scope, and three named senior owners who can commit resources immediately (inputs to the residual risk heatmap/decision matrix).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 50
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez: Requested a procurement timeline for independent assurance covering the selected KPIs and identification of jurisdictions that require prior regulator notification; require a legal sign‑off process before any public release and present mitigation options for cross‑border reporting conflicts (consent models, local‑only disclosures, phased roll‑outs); expect a named compliance lead for each mitigation path.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 51
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong: Recommended a two‑track approach—an immediate pilot to automate collection for the baseline cohort using existing feeds and a medium‑term plan to scale to full scope; include a minimal data contract template for source owners and a proposed reconciliation cadence; she will attach a one‑page mock dashboard illustrating KPI provenance, confidence scores and last reconciliation date to show data and residual uncertainty.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 52
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair: Stressed a realistic people plan—propose six‑month secondments from credit analytics and operations for the pilot cohort and create a small central sustainability analytics cell to maintain dashboards and reporting; include role‑specific training (interpretation for decision‑makers; lineage and reconciliation for data handlers) and a short investor engagement script for consistent external messaging; incorporate these into the 30‑day packet.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 53
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee: Approved the approach and asked the team to nominate a board lead—prefer an independent director with climate expertise or, if none, propose an external advisory chair and name them in the packet; the 30‑day deliverable must include pilot scope, named owners, assurance and procurement plans, resource requests and explicitly flag any items requiring immediate board approval so the board can act between meetings.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 54
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested the 30‑day packet include a procurement timetable with decision gates, sample assurance contract clauses (scope, materiality, confidentiality), and a jurisdictional regulator‑notification checklist; she also asked for a pre‑release legal sign‑off template showing approvers and timings, and to flag the preferred legal mechanism and timeline for any cross‑border data transfers (consent, SCCs, local hosting).",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 55
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman asked that each KPI be accompanied by quantified materiality bands, escalation triggers and a one‑page remediation playbook (roles, actions, maximum time‑to‑resolution), plus a high‑level resource estimate (staff and vendor spend) and a scenario showing how sustained KPI deterioration would impact lending limits or provisioning assumptions for board decisioning.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 56
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong asked the team to add a minimal data dictionary and API contract per source, a target automation metric for the pilot (proposed 70% automated ingestion with daily reconciliation), confidence scores and documented fallback manual processes per KPI, and to run a two‑week prototype sprint to validate dashboard visuals and lineage for board sign‑off on format.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 57
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee proposed appointing the independent director with climate expertise as board lead (or naming an external advisory chair in the 30‑day deliverable if none suitable) and instructed the packet to include an executive summary with explicit decision points and any interim approval requests; he also asked the team to set a date for an urgent briefing should any red flags arise so the board can act between meetings.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 58
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair requested succession planning be included in the package: map critical roles and bench strength, outline targeted development plans and timelines for readiness, identify external assessment needs and retention risks for high‑potential leaders, propose leadership rotations/stretch assignments, and include diversity and wellbeing indicators to measure leadership resilience.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 59
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested upfront governance deliverables: a formal succession policy defining ‘key function holders’ and required fitness‑and‑probity checks, timelines for external hires where internal readiness is insufficient; a compliance checklist for regulator notifications/approvals for statutory officer replacements; documented conflict‑of‑interest and post‑employment cooling‑off rules for successors; and evidence of ongoing suitability (training logs, PIPs) plus a table quantifying residual regulatory risk if a successor fails to meet expectations within the stated timeframe.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 60
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman asked for measurable operational readiness criteria: a readiness scorecard per critical role (months to full readiness, technical/leadership skill gaps, 12‑month retention probability), three contingency tiers (internal interim, short‑term contractor, permanent hire) with cost/time estimates, and two illustrative scenarios (single CEO succession; simultaneous loss of CFO and head of credit) showing how lending limits, delegated authorities and provisioning assumptions would be adjusted to trigger emergency actions.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 61
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee endorsed the approach and asked the board to nominate a lead director to oversee the role‑mapping and review scorecards; requested a concise one‑page heat map of critical roles (incumbents, named successors, readiness timelines) and set delivery expectations — detailed mapping and recommended actions within 60–90 days with an interim 45‑day briefing to flag urgent retention or regulatory issues.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 62
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong requested explicit inclusion of digital leadership competencies in the mapping (data governance, AI risk, vendor ecosystems, cyber incident playbooks) and proposed a digital leadership accelerator (short immersive rotations with tech/data/cyber teams plus a six‑month mentorship with a chief product/CDO), with success measures such as approved data contracts, signed incident runbooks and a digital literacy score incorporated into readiness assessments.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 63
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair expanded the people plan: for each successor provide a two‑year development pathway (stretch assignments, formal programmes, leadership coaching, external assessment points), specify retention levers (targeted compensation, career pledges, mobility options), quantify required investment (headcount for rotations, budget for assessments/coaching, HR resources for secondments), and commit to quarterly board updates tracking readiness percentage, retention risk rating and completed development milestones.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 64
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez requested additional practical governance controls to augment the earlier succession package: each candidate table must state regulator notification requirements, approval lead times and when the regulator would be informed for an interim appointment; provide a clear executive/board/external counsel sign‑off matrix for interim and permanent appointments; include independent validation of fitness‑and‑probity evidence for each shortlisted successor; and supply a documented communications plan for stakeholders and auditors.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 65
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman concurred with Anita and asked the readiness scorecards be binary/actionable (green >80%, amber 50–80% with mitigations, red <50% requiring immediate escalation), each showing months to full readiness, 12‑month retention probability and cost/time estimates for the three contingency tiers; he also requested two short scenarios (single CEO loss and concurrent CFO/head of credit loss) that model delegated authority changes, covenant impacts and contingency costs for board visibility.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 66
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong asked for a prescriptive digital leadership accelerator with three measurable milestones (signed data contract, completed tabletop incident exercise, reviewed vendor due diligence pack), tracked by tangible artifacts (approval emails, runbook endorsements, short reflective logs); pilot the accelerator with three high‑potential leaders over eight weeks and feed the resulting maturity scores into the readiness scorecards.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 67
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair will translate the above into a people plan: a 24‑month development pathway with checkpoints at 6/12/18 months, targeted rotations across business/risk/tech, costed coaching/external assessments/secondments, and proposed retention levers (milestone bonuses, career pledges, mobility offers); deliver quarterly dashboards to the board showing readiness %, retention risk score, completed milestones and a short list of successors for each critical role.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 68
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee proposed the board nominate the independent director with climate expertise as lead for the mapping (or appoint an external advisory chair within 30 days if unsuitable), and set timelines: an interim briefing in 45 days and full mapping with recommended actions in 90 days; he asked for a one‑page heat map and the interim scorecards to be delivered so the board can act rapidly on any red flags.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 69
+    },
+    {
+      "speaker": "Anita Fernandez",
+      "minute": "Anita Fernandez supported the proposed timelines and nomination but insisted on two governance preconditions: the appointed lead director must receive an upfront briefing on regulatory notification thresholds and sign‑off obligations, and the 45‑day interim pack must include a red/amber/green list of any successors with regulatory or conduct flags plus recommended mitigations; any expected regulator approval delays beyond the 90‑day window must be flagged immediately so the board can consider interim appointments.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 70
+    },
+    {
+      "speaker": "Dato' Amir Rahman",
+      "minute": "Dato' Amir Rahman asked the mapping to drive actionable decisions (not just profiles): each critical role must show months to full readiness, residual control gaps, estimated one‑time and recurring contingency costs and a probability‑weighted cost of leadership disruption; two short financial scenarios (CEO exit; simultaneous CFO and Head of Credit exit) modelling covenant impacts and liquidity consequences must be prepared and included with the 45‑day interim briefing.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 71
+    },
+    {
+      "speaker": "Dr. Melissa Chong",
+      "minute": "Dr. Melissa Chong volunteered to design and own the digital leadership accelerator pilot: she will propose a three‑candidate cohort with eight‑week rotations, the three agreed milestones (signed data contract, tabletop incident exercise, vendor due‑diligence sign‑off), and a digital literacy scorecard that feeds into readiness; she will circulate a short proposal and sample assessment templates within two weeks for HR costing.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 72
+    },
+    {
+      "speaker": "Rajesh Nair",
+      "minute": "Rajesh Nair will operationalise the people pathway and costs: produce 24‑month development templates with 6/12/18‑month checkpoints, cost the accelerator and external assessments, propose milestone‑linked retention levers, identify HR owners for secondments, compile a shortlist of successors for the heat map, and deliver costing plus a draft quarterly dashboard for the interim 45‑day briefing.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 73
+    },
+    {
+      "speaker": "Tan Sri Raymond Lee",
+      "minute": "Tan Sri Raymond Lee confirmed the board will nominate the independent director with climate expertise as lead (or appoint an external advisory chair within 30 days if unsuitable), instructed the Secretariat to record the interim briefing in 45 days and the full mapping pack in 90 days, and moved the meeting on to the next agenda item: review of cybersecurity readiness and incident response improvements.",
+      "source_file": "board_1_simple_20251123-064426_000_minutes.json",
+      "type": "base",
+      "index": 74
+    }
+  ],
+  "generated_at": "2025-11-25T07:57:10.617633Z",
+  "model": "gpt-5-mini",
+  "batch_size": 5
+}

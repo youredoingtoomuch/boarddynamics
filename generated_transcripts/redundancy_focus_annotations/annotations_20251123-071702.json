@@ -1,0 +1,1606 @@
+{
+  "created_at": "2025-11-23T07:17:02.537379Z",
+  "annotation_count": 100,
+  "annotations": [
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 56,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sofia Lim",
+        "content": "Quick add on the scenarios and boundaries: I’ll bake into the dashboard (1) configurable presets for the short/medium/long scenarios Khalid described so the board can toggle assumptions live; (2) automatic concentration checks by geography/sector/borrower size with hard thresholds that trigger the escalation pathway; and (3) an immutable audit trail of verifier inputs so any discrepancy surfaces immediately. That gives finance the single-view CET1 sensitivities Elaine asked for and lets ops enforce pilot limits without manual back‑and‑forth.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 40,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 39,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Agreed — publish a plain‑language dashboard that shows baselines, progress on fairness KPIs and a summary of remediation actions, and fold phased third‑party attestation for top models into our ESG reporting.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 40,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "incremental",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dr. Melissa Chong",
+        "content": "One small addition — given the emphasis on regulator notification thresholds and model drift scenarios, I’ll include a plan to run a short model‑drift tabletop during the two‑week surge‑estimate window with ops, legal and a regulator liaison invited as observers. I’ll also add a one‑page regulator‑facing summary and a consumer‑communication script for high‑impact events to the packet. I’ll circulate proposed dates (Doodle) tomorrow so Rajesh can lock release days for frontline and fraud ops.",
+        "redundancy": "incremental",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 52,
+      "window_start": 45,
+      "window_end": 55,
+      "requested_redundancy": "incremental",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dr. Melissa Chong",
+        "content": "A small, practical add‑on to the top‑50 approach: we should triage those obligors by immediate data availability and sector carbon intensity — prioritise ones where we can obtain reported emissions or direct activity data within a single reporting cycle, and for the remainder apply standardised proxies (sector or revenue‑intensity) while we secure direct inputs. Please include a 'data permissions' log in the thirty‑day packet listing obligors where we expect access delays and any contractual or consent steps needed; that way the board can see which of the 50 are actionable now and which will need legal/relationship manager intervention.",
+        "redundancy": "incremental",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 51,
+      "window_start": 45,
+      "window_end": 55,
+      "requested_redundancy": "incremental",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "I agree — and a small add: make sure the RFP explicitly requires a confidential compliance‑readiness module tied to regulator expectations and a short timetable for regulator engagement. I’ll work with staff on that scope so it’s not an afterthought. Also, if we appoint a non‑voting tech observer, give the role a clear reporting line to the audit and risk chairs so any material issues get escalated immediately.",
+        "redundancy": "incremental",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 8,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "incremental",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "A small aside — slightly off the strict pilot checklist: when we ran the early Indonesia experiment a few years back, one of the local leads organised informal community workshops and even spent an afternoon playing guitar at a village event to answer questions. It sounds trivial, but those low-cost, human moments materially lifted onboarding and reduced churn compared with our paid channels. So, as a minor add-on to the resourcing plan, can we budget a small line for local relationship-building activities — community events, in-market ambassadors, and a modest ‘boots-on-the-ground’ discretionary fund? It’s a tangent, but I think it buys trust faster than another ad campaign.",
+        "redundancy": "incremental",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 43,
+      "window_start": 35,
+      "window_end": 45,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Harun Patel",
+        "content": "One more point to close the loop: we should explicitly tie serious misconduct outcomes into remuneration governance. Practically, I propose a RemCo protocol that automatically flags any substantiated, customer‑impacting misconduct (or any unit with the agreed >3 substantiated cases in a quarter) for provisional suspension of incentive payouts and a fast‑track RemCo review within 30 days. HR and Legal should draft the mechanics: what provisional measures look like, how we protect due process, and a clawback window (for example, 24 months) with sample contract wording that survives local employment law scrutiny. Make this a field on the dashboard — a ‘remuneration impact’ flag with an estimated financial exposure included in the remediation appendix — and ask RemCo/HR/Legal to produce a draft policy for board sign‑off in three weeks.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 28,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "One more governance ask before we sign off: we need explicit contract‑level risk transfer and a small remediation reserve built into the pilot. Require vendor E&O and cyber coverage with demonstrable limits (I’d suggest a minimum of $10m each) and indemnities that explicitly cover algorithmic harms, privacy breaches and regulatory fines — with proof of policy terms submitted as part of the procurement pack. Make confirmation of insurance and acceptable indemnity language a pre‑award condition. Also escrow the model/code and retain immutable data provenance logs, plus contractual obligations for the vendor to cooperate in investigations and remediation. Please add a remediation/liability line to the sensitivity table and carve out 5–10% of the pilot budget as a contingency until we can model actual exposure. Ask Legal to draft the indemnity clauses and Compliance to sign off on exclusions, and include a documented data‑retention/deletion and legal‑hold process for any training data as part of the acceptance criteria.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 48,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Rajesh Nair",
+        "content": "One operational gap I’d like to flag that we haven’t yet covered: supplier engagement for Scope 3. Practically speaking, we should identify the top ~200 vendors by spend and emissions exposure, produce a standard data‑request template and a contract amendment requiring periodic emissions data (or certified third‑party attestations), and run a six‑month pilot with the top 50 to validate collection workflows. Procurement and legal will need to draft the clauses and a privacy/security checklist; vendor relations can score suppliers by materiality and ease‑of‑collection so we can prioritise. Rough resource estimate: two FTEs for three months to manage outreach and data ingestion plus verification costs — I’ll include a draft supplier engagement plan, the templates, a prioritisation matrix and named procurement/legal owners in the thirty‑day packet. Any objections to me owning that deliverable?",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 25,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sofia Lim",
+        "content": "Noted — I’ll fold those items into the next draft. Operationally I’ll set the recovery target to 30 minutes for the revert-to-rule capability, document the customer/regulator comms protocol for any mode switch, and build a four‑week live shadow period (daily monitoring with weekly summary to the execs and a board snapshot at week two and week four). I’ll also add the three‑scenario P&L/IRR tables for months 6 and 12, flag which costs are capitalisable vs opex, and include a named escalation matrix so there’s no ambiguity on who gets alerted and when.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 21,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 16,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Exactly — build the plan assuming automation as the baseline: infrastructure-as-code, automated policy enforcement, continuous compliance scans and programmable circuit-breakers. Prioritise identity and access automation, immutable logging, and rapid rollback.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 30,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 20,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "Agreed — to echo Farah: the appetite statements must be actionable with green/amber/red numeric thresholds, plus a short authority matrix spelling out who may pause, who convenes the emergency panel and which signatories are needed to restart. And the table of tolerances, automation mapping and exception‑reporting cadence should be on her desk five business days before the board packet; if the CRO needs resources to deliver that, flag it now.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 19,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Quick tangent — one practical thing we haven’t called out: how we handle the inevitable customer‑facing screw‑up during a pilot. I’ve seen a payments automation test cascade into an overnight outage, social channels light up, and regulators on our doorstep before we’d even drafted a holding statement. For every pilot, add a short communications and remediation playbook to the artifacts: a predefined public holding statement, timing and channel for customer notifications, clear criteria for when to offer compensation and what form it takes, a designated spokesperson, and a mandatory tabletop run‑through before we scale. Also build in a pre‑approved, modest compensation pool tied to severity thresholds so teams can act immediately without convening the board. Put that alongside the governance table and the KPI dashboard.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 68,
+      "window_start": 60,
+      "window_end": 70,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Harun Patel",
+        "content": "One small, practical add‑on: as we stand up the pilots and the dashboard, build in regular qualitative feedback and validation — monthly pulse check‑ins with participants, quarterly manager calibration sessions, and short exit/learnings reviews for any pilot cohort that underperforms. Preserve intersectional visibility in the data (so we can see gender plus ethnicity/caring status), but set a sensible minimum cell size for any published breakdowns (suggest N≥10) to protect privacy. Finally, commit to a brief root‑cause review whenever we see participation rising but promotion or retention not following — that will help us fix process blockers rather than just tweak inputs.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 32,
+      "window_start": 25,
+      "window_end": 35,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "One more practical ask to help us prioritise: translate fairness risk into expected harm and then into a dollars-and-impact metric we can compare across models. For each high‑risk model give an annualised estimate of affected customers, likely restitution/compensation costs, plausible regulator fines (range), and a simple reputational proxy (eg. expected customer churn or remediation-driven marketing spend). Combine those into a harm‑weighted priority score and then show expected harm reduction per remediation dollar across conservative/median/worst‑case scenarios. Pilot this approach on the top five models and attach the methodology so we can validate assumptions — if the numbers are compelling the board will consider a fast‑track capital allocation.",
+        "redundancy": "perspective_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 5,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 3,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Catherine Lau",
+        "content": "Just to echo what I said earlier — the programme will live or die on staff adoption. We need that training roadmap, role-specific playbooks, change champions in each region, and a short pulse survey after each phase to catch friction early.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 10,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 4,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Echo Sheila — country lead with P&L accountability, a partnership manager, and an empowered product owner; compensation tied to financial and ESG KPIs; clear escalation lines, monthly retrospectives and a documented playbook.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 10,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Tan Sri Raymond Lee",
+        "content": "Just a quick aside from a recent visit to the east coast — it's a bit of a tangent, but worth flagging. After a storm knocked out power for days, many customers couldn't access funds or complete onboarding despite our digital push; a local NGO's solar kiosk with a simple tablet and offline ID scanner kept basic disbursements and registrations running. Given our aim to serve broader, sometimes vulnerable communities, we might pilot a resilience programme: rugged, solar-powered pop-up kiosks or offline-first mobile flows plus a lightweight disaster-disbursement workflow (pre-authorized vouchers or tokenized credits that sync later). It would be a small cross-functional feasibility study for ops, IT and risk — cost, security, and regulatory implications — but could materially protect trust in those markets.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 37,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Harun Patel",
+        "content": "Sorry, quick tangent while we’re on metrics — I think we need to link this dashboard to incentives. If speak‑up rates, closure timeliness and remediation effectiveness don’t show sustained improvement, there should be clear consequences in executive scorecards — bonus deferral or clawbacks rather than one‑off admonitions. Ask RemCo and HR to draft a short policy that maps two or three measurable indicators (e.g., speak‑up ratio by grade, median time‑to‑closure, repeat incidents) to compensation outcomes over at least two performance cycles, with independent verification. I don’t want to derail today’s work on the intake/triage design, but flagging it now avoids a gap between what we monitor and how leaders are actually held accountable.",
+        "redundancy": "perspective_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 22,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "One more thought on the funding angle — we should be explicit about how improved controls translate into insurance economics and capital treatment. If we tie specific SLA improvements (MTTD/MTTR thresholds, percentage of incidents auto-mitigated, immutable logging coverage) to measurable reductions in probable maximum loss, we can negotiate lower cyber-premiums and potentially free up capital for other upgrades. Practically that means building an insurer-ready metrics pack: baseline loss curves, attack-surface reduction percentages, and forensics spend history pegged to remediation time. I realise this drifts into the weeds, but we’ll need to agree things like retroactive dates, sublimits for social-engineering, ransomware payment approvals, and whether forensic costs sit inside or outside the retention — those wording nuances materially affect pricing and post-incident cashflow. If we can standardise that pack, procurement and treasury can model the payback more accurately, but someone will need to own the policy-wording negotiation and a small legal checklist for exclusions.",
+        "redundancy": "perspective_novel",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 27,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Quick tangent — not on the cyber packet per se but on delivery capacity. I think we should set up a bank-funded cyber apprenticeship/returnship programme to build a dependable bench of automation and security operators. Partner with local universities and bootcamps, 12–18 month paid placements with rotations through SRE, security ops, procurement and vendor management; require each apprentice to deliver an ownable runbook or automation playbook as their graduation project. Pilot ten people, aim to onboard within 90 days of sign-off — that will materially reduce short-term contractor dependency, cut procurement churn and give us people who actually know our controls. I ran a similar programme at my last organisation and we cut contractor-days by roughly 40% in year one and shortened onboarding from ~90 days to under three weeks. If that sounds useful I’ll draft a short proposal and cost outline to include with the other deliverables.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 39,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 32,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "Agreed — to echo Victor, the policy must be immediately actionable in our credit engine: API‑native ESG scores updated regularly, wired into pricing and limits with programmable outcomes by score band, and a defined exceptions route.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 37,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Quick add to tie this all back to capital and provisioning: we must explicitly map ESG score bands to credit‑risk metrics so the finance and credit teams can quantify IFRS 9 staging, PD/LGD shifts and any capital add‑ons up front. Practically, I propose a modelling spec that defines assumed PD migration vectors for each band, an LGD sensitivity for transition versus stranded‑asset scenarios, and a short list of stress scenarios (near‑term transition shock, chronic policy shock, and sector‑specific disruption) we’ll run for the pilot. Deliverable: a first‑pass model input table and scenario results within three weeks so the pilot dashboard can show not just exposures but expected credit‑loss overlays and estimated capital impact; CRO office will coordinate with Finance and I’ll lead model sign‑off and a light independent validation prior to the next board demo.",
+        "redundancy": "perspective_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 16,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Anita Fernandez",
+        "content": "This is useful — two quick additions before we close the loop. First: add a residual‑risk column to that readiness scorecard that explicitly ties any gap to our cyber‑insurance triggers and to regulator notification windows, so we can see at a glance whether a given vendor gap would force a 72‑hour notification or a board escalation and what that would mean for our customer‑facing timing. Second: tighten the vendor contract checklist now — I want mandatory initial notification within 24 hours, a full incident report within 72 hours, forensic log retention of 24 months, and a contractual escrow/exit clause requiring data return within 30 days. Please ask Legal to draft a short amendment template we can push into procurement. One more practical point: we need a one‑page procurement amendment and a weekly tick‑box tracker for sign‑offs — Rajesh, can your team manage distribution and stamping of the amended templates, and let’s agree whether the tracker lives in the same dashboard or as a separate compliance register.",
+        "redundancy": "perspective_novel",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 23,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Anita Fernandez",
+        "content": "One more practical item to add to the scorecard: we need to map our cyber insurance and incident‑response retainers into this programme. Specifically, produce the active policy artefacts (limits, sublimits, exclusions), insurer contact and notification windows, and any claims pre‑approval requirements. Call out whether regulatory fines, customer remediation and vendor‑caused losses are covered or explicitly excluded. Also procure a 24/7 digital‑forensics and legal retainer (terms, escalation contacts, and estimated cost) so we remove the vendor handover lag Melissa highlighted. Importantly, align insurer notification/claim thresholds to the amber/red KPI triggers Amir requested so the board knows when an insurer must be notified. Deliverables: include policy documents and a one‑page gap analysis showing coverage shortfalls against the phishing+vendor outage stress scenario, plus a proposed budget and procurement timetable. Add these items to the scorecard draft in 10 business days and provide the gap analysis within three weeks.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 23,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sofia Lim",
+        "content": "One more operational item I want to add into the plan: a formal MLOps and release‑governance layer. Practically that means a model registry and feature store with immutable versioning, CI/CD pipelines for model code and tests, and an automated canary rollout/circuit‑breaker so we can progressively expose traffic and automatically rollback if key metrics breach thresholds. We should also capture data snapshots and audit logs for every training and scoring run so IV&V can reproduce outcomes, and require vendor code escrow plus SLAs on latency, accuracy degradation and support response times. I propose the tech lead, risk and production ops co‑own this; deliverables by the end of development (week 8–12) would be an ops runbook, rollback playbook, signed vendor SLA/escrow and the instrumentation for automated drift detection tied to the escalation triggers you asked for.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 15,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "incremental",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "Quick add — Sheila, I can lead the compliance template work with the CRO, but two small asks so we don’t leave this vague: can the CRO and I align on the specific go/no‑go signatories and the incident‑escalation thresholds and circulate a one‑page 'risk delta' plus a checkpoint roster by the end of the week? And please ask the secretariat to bundle that one‑pager with the CFO’s roll‑up pre‑read so the board has the compliance framing up front.",
+        "redundancy": "incremental",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 48,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "One more practical lever I'd like us to adopt: introduce an internal (shadow) carbon price as a deterministic input across our stress scenarios and underwriting for the pilot. Propose we model three bands — low ($20/tCO2e), mid ($50/t), and high ($100/t) — applied to estimated financed emissions over 5‑ and 10‑year horizons and feed the results into our margin, provisioning and capital calculations so we can see effects on NPV, pricing and break‑even defaults. Risk and Finance should recommend the source and governance for the price (eg IEA/IMF guidance or a bank‑approved methodology); Legal should flag any disclosure or contract implications. Can Risk produce a short note with initial runs using those three points within ten days so the board can decide whether to mandate this as an underwriting input for the product pilot?",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 20,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 14,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Tan Sri Raymond Lee",
+        "content": "Agreed — keep it tight and accountable. Maintain the weekly cyber‑readiness group, produce that single readiness scorecard with named owners, SLAs and the vendor register, schedule the next tabletop with an independent observer, and consolidate the one‑page deliverables for the next board meeting so we can close the oversight gaps.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 17,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Quick tangent before we move on — with the uptick in sector cyber incidents, I want a dedicated 60‑day action: run a full tabletop on a material cyber breach that tests IT response, legal/regulatory notification, crisis communications, customer remediation and our interaction with the cyber insurer. Invite the CEO, CIO, General Counsel, Head of Communications, Head of Retail Ops and our regulator liaison; simulate reputational impact and the board’s emergency convening rules. Don’t fold this into the CRO pack as an aside — treat it as a stand‑alone stress exercise and bring back an after‑action report with any immediate resourcing or decision points.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 21,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "Tangent — not to derail the timeline, but one practical gap we keep seeing in incidents: forensic readiness. I sat through an enforcement review recently where the bank couldn’t produce immutable logs and chain‑of‑custody for a vendor incident, and that failure amplified the regulator’s penalty far beyond the root cause. Can we ask the CRO to add a one‑page “forensic readiness” checklist to the deliverables? Include measurable items: percent of affected systems with immutable logging enabled, log‑retention windows aligned to regulatory minimums, contractual rights for evidence extraction and audit, SLA for producing indicators of compromise (e.g., ≤72 hours), and insurer/notification triggers. It’s a small appendix but it materially reduces legal/regulatory tail risk — I’ll draft suggested language once the CRO signals they can include it.",
+        "redundancy": "perspective_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 21,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Harun Patel",
+        "content": "Quick return to Sofia’s timeline and Elaine’s scenario ask — one additional angle I think we should bake into the gates: an integrated harm‑adjusted financial metric and a few operational bias drift indicators. Concretely: 1) run the three financial scenarios with a parallel “harm‑adjusted NPV” that discounts upside by quantified social impact (access delta for underserved cohorts and a simple adverse‑outcome concentration index) so the board can see tradeoffs between profit and access; 2) add an explainability coverage KPI (percent of automated decisions that produce customer‑facing reasons) and a bias‑drift rate (change in disparate impact metric month‑on‑month) to the monthly reporting Elaine requested; 3) include clear numeric stop thresholds in the sensitivity table (for example, access delta worse than –5% for targeted underserved segments or AOCI above an agreed tolerance should trigger pause and remediation). I’ll work with Sofia and Catherine to map how these feed into the pilot reporting and the change plan so they’re testable at each gate.",
+        "redundancy": "perspective_novel",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 40,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 32,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "I’ll restate my tech commitment: I’ll lead the subgroup to make the policy actionable in the credit engine — ESG scores must be API‑native, refreshed monthly and wired into pricing and limit logic. We’ll codify three programmable outcomes by score band, route exceptions to an escalation queue with audit notes, and deliver a clickable ruleset and demo in six weeks.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 29,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "One small add: for any auto‑pause or failover we must pre‑clear client‑facing and external messaging. The executive sponsor should sign off on templated RM scripts, press lines and escalation talking points so front‑line teams don’t improvise under pressure. Let’s rehearse those scripts once during the prototype sprint and circulate the templates within ten days so HR and Comms can fold them into the townhall/manager toolkits.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 23,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Rajesh Nair",
+        "content": "One small addition: when Melissa circulates the scorecard, please attach the incident‑communication scripts I referenced and ask legal to pre‑approve tiered templates — severity 1/2/3 — with the required jurisdictional phrasing and quick translations for our high‑priority customer cohorts. If we can get script sign‑offs within two business days, they’ll be usable in the next tabletop. Also, include a mandate that surge‑roster responders do a one‑day vendor‑liaison shadow during the next two simulated waves so we can observe handover friction points in real time.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 28,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 21,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Anita Fernandez",
+        "content": "Just to reiterate — the draft must embed enforceable milestones, not merely target dates. For every vendor item include the certification artefact, the owner’s sign‑off, an escalation trigger if a deliverable slips by more than seven days, and an explicit regulator‑notification action mapped by jurisdiction. Also ensure the independent observer remit and COI statements, plus the immutable‑log attestations, are included for compliance to review.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 18,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 11,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "Quick echo from me — please ensure the deliverables include baseline values for each leading indicator so we can see absolute and relative improvement, and the three scenario P&Ls (base, downside and upside) with clear ROI horizons and capex vs opex labelling.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 35,
+      "window_start": 25,
+      "window_end": 35,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 30,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sofia Lim",
+        "content": "Understood — we will include the concise factual baseline Elaine requested: number of whistleblower reports this quarter versus last; breakdown by severity (operational, conduct, compliance); median and 95th‑percentile time‑to‑closure; substantiation rate; any direct financial exposure or provisioning that resulted; a heat‑map by business line with a six‑quarter trend; an escalation matrix with clear numeric thresholds (for example, any substantiated allegation of misconduct affecting customers or regulatory reporting escalates to the board within 48 hours); and a short appendix with remediation costs to date.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 19,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "incremental",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "Quick callback to the market-expansion thread: when you circulate the pilot-matrix template, please add a compact crosswalk column — minimum security SLA (so it ties to the CISO’s thresholds), an API-maturity flag, and the named operational contact responsible for the kill‑switch dry run. That will let the CIO/CISO deliverables and our pilot sequencing be directly comparable and avoid rework during the review cycle.",
+        "redundancy": "incremental",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 48,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "incremental",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "One small, slightly off‑track point: there are a few tax incentives and grant windows for green retrofits and EV financing that taper or expire next year — if those timelines are real, it could materially change customer economics and our pricing strategy. Not core to the product design discussion but worth flagging now so we can time launches and any promotional pricing. I’ll ask tax and public policy to quantify potential uplift and any sunset clauses; if it’s meaningful we should consider a coordinated short pilot to capture that demand rather than waiting for the full roll‑out.",
+        "redundancy": "incremental",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 67,
+      "window_start": 60,
+      "window_end": 70,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dr. Melissa Chong",
+        "content": "One practical area we haven't called out that should be part of every successor map is privileged‑access continuity. When a senior leader leaves or is unavailable, their admin accounts, encryption keys, vendor credentials and emergency contacts can become single points of failure or major control gaps. I propose a credential‑custody and transfer protocol be appended to each scorecard: an inventory of privileged accounts tied to the role and classified by impact; named custodians and secondary custodians; an escrow or time‑limited emergency access mechanism for keys; mandatory revocation timelines; dual‑control for any critical change; and logging/forensic readiness so we can trace any emergency actions. Require any interim appointee to complete a quick privileged‑access briefing and for vendors to certify continuity arrangements. Add a 30‑day IT/cyber handover checklist and a short policy appendix to the readiness pack — I can draft the language and a one‑page checklist for the 45‑day interim briefing.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 25,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Small, practical add: when you deliver the appetite table and dashboard prototype, include a simple decision tree that links KPI threshold bands to the exact operational and financial actions — e.g., who authorises drawdown of the contingency envelope, at what monetary cap the CFO can release funds versus when board sign‑off is required, and a short cost model showing pause/rollback expense versus run‑rate savings. That will make the stop/go choices executable, and flag immediately if you need extra budget or finance support to manage early remediation.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 17,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "One more thing to add to the timeline that we haven’t touched on: a concrete explainability and dispute‑handling strand. For board oversight I want a deliverable that shows — by gate — how we’ll explain individual credit decisions to customers and how disputes get resolved end‑to‑end. Practical asks: a 4‑week design sprint to produce an explanation API spec and consumer‑facing adverse‑action templates; a 6‑week integration plan to wire that into case management and frontline tooling with SLAs for acknowledgement and resolution (aim for 48–72 hours for straightforward disputes); training modules for decision reviewers as part of the pilot; an auditable trail of feature inputs/weights for every scored decision; and owners: Legal for regulatory language, CX for templates and SLAs, MLOps for the API and logging. Please slot those tasks into the Gantt and surface any incremental cost or timeline impact in the next version.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 40,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Anita Fernandez",
+        "content": "A quick tangential point before we adjourn: we should check the implications for our cyber and professional‑liability insurance. This AI layer changes the risk profile — potential claims from model errors, systemic false positives, vendor‑caused outages and any business‑interruption tied to rollbacks — and insurers are increasingly specific about controls, incident response and vendor oversight. Please ask Risk and Legal to brief our broker and get a coverage opinion and gap analysis (including any notification requirements) to include with the packet, or at least a short memo for the board. If there are exclusions or material premium impacts, we need to know before committing to a roll‑out.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 14,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "incremental",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sofia Lim",
+        "content": "Quick add — on Elaine’s thresholds I’ll embed the baseline values for each leading indicator in the dashboard (current onboarding conversion, average cost‑to‑serve by channel) and visibly flag the minimum thresholds that would trigger scale or pause decisions. Also, building on Khalid’s point, I’ll schedule the regulator briefing and the tabletop incident exercise to occur before the Sprint 2 pilot sign‑off so any remediation can be folded into Catherine’s second‑wave training. I’ll circulate calendar invites and a short pre‑brief pack by Friday.",
+        "redundancy": "incremental",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 9,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Tan Sri Raymond Lee",
+        "content": "I'd like to come back to Amir's leading indicators with a practical twist. Beyond the individual metrics, can the team build a single early‑warning composite index — a weighted signal that blends verification failure rate, share of manual exceptions, fraud flags per thousand applications, support escalation rate and short‑term conversion dip — so we don't end up chasing noisy spikes in isolation? Complement that with a trust index (post‑onboard NPS, complaint escalation frequency and reactivation rate) that acts as a hard gate for major feature rollouts: if trust slips past the amber band, we pause and remediate. Lastly, please add a risk‑adjusted acquisition cost by cohort (CAC divided by expected net LTV adjusted for observed early delinquency) so growth decisions are judged against quality. If you can prototype these three indices and back‑test them against Q1 cohorts within the next two sprints, we'll have much clearer go/no‑go thresholds for scaling.",
+        "redundancy": "perspective_novel",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 37,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Aisha Malik",
+        "content": "If I may add a complementary idea: for the pilot we should carve out a small transition‑support facility — not charity, but subsidised advisory and partial risk‑sharing to help mid‑market clients who lack the capacity or upfront capex to meet ESG thresholds. Practically that would fund technical audits, retrofit feasibility studies, and short‑term capex tranches tied to verified milestones; we’d partner with a DFI or insurer to de‑risk the first cohort so RMs can offer a clear, bank‑backed pathway rather than a binary yes/no. Metrics would be distinct from the public KPIs: number of clients assisted, percentage of assisted clients graduating to full finance, and estimated emissions or energy‑savings from completed projects. I can draft a one‑page product scope, eligibility criteria and a proposed £5–10m pilot envelope with partner options for the group to review in seven days.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 25,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Anita Fernandez",
+        "content": "One more item to add to the scorecard: cyber insurance. I want a concise insurance pack included — primary policy limits, retentions/deductibles, any sublimits for third‑party/vendor outages, whether regulatory fines and customer‑remediation costs are covered, the retroactive date and any pending‑claims exclusions, and the named insurer contacts for expedited claims. Require certificates of insurance from all critical vendors showing minimum cover and cross‑jurisdictional applicability; flag any exclusions that could leave us exposed. For the next tabletop, include the insurer as a liaison and run a short claims exercise so we can validate notification timelines and insurer obligations. Deliver a one‑page gap analysis of current coverage versus residual risk and a remediation plan for any shortfalls within ten business days.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 11,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "Quick addition on the template: please include, for each go/no-go gate, a short “minimum evidence” checklist (for example: licensing confirmation or legal opinion, sample KYC flows and customer-facing disclosures, data‑residency attestation, vendor/sub‑processor list and audit rights) and a simple regulatory‑delay risk weight (expected months of delay plus impact score). I’ll pre-populate those checklists for the three target markets and attach a default remediation window—if required evidence isn’t produced within ten business days we pause onboarding and escalate to the steering committee for an expedited decision—so compliance gaps are flagged and acted on early.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 40,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 36,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dr. Melissa Chong",
+        "content": "Noted — I’ll ensure the validator shortlist includes a payments regulatory‑audit firm and an academic with adversarial testing capability, and that the packet contains the tiered consumer remediation templates plus a sample SOX‑mapped log export.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 58,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Khalid Musa",
+        "content": "Quick tangential point before we move on — not about numbers but governance: we haven’t touched on conflicts of interest around verifiers, tech vendors or partner NGOs. As we invite external parties into underwriting and monitoring, we should require advance disclosures from executives and RM leads, a simple pre‑approval process for any paid engagements, and standard contract clauses that prohibit revenue-sharing or referral kickbacks. Also worth a cooling‑off rule for senior staff who join a verifier or vendor within a year of managing that relationship. It’s a small administrative thing but it will prevent awkward headlines and keep the pilot’s credibility intact.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 14,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Khalid Musa",
+        "content": "Quick tangent — before we get too far with rollout, can risk and procurement run a focused cyber‑insurance gap review and get back to the board? Practical items to check: aggregate policy limits and whether business‑interruption cover is expressed in transaction‑volume terms, ransom/crypto sublimits, exclusions for regulatory fines or ‘experimental’ products, third‑party/vendor liability passthroughs, retroactive dates and notification windows. Also stress‑test a realistic scenario (say a week‑long outage with 50% transaction loss plus a concurrent AML surge) to see whether limits, waiting periods and exclusions leave us materially exposed. If there are gaps, flag options — top‑up, carve‑ins in vendor contracts, or temporary self‑insurance — and a recommended owner. A short memo by next Tuesday would be ideal.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 32,
+      "window_start": 25,
+      "window_end": 35,
+      "requested_redundancy": "incremental",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sofia Lim",
+        "content": "Quick procedural addendum: I’ll produce a one‑page standard template for every substantiated case — immediate mitigations, root cause summary, proposed control enhancements, named owner, deadline, and a short evidence log with file links. It will also include a regulatory‑notification flag, a confidentiality preservation checklist, and a timestamped change log so the board can see when actions were opened, updated and closed. I’ll put a sample in the pack and suggest a records‑retention period (drafting 7 years) and an access‑audit requirement so we don’t lose the trail during handovers.",
+        "redundancy": "incremental",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 30,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "I’ll volunteer for the working group, but one more practical plank to add: tie ESG scores into contractually enforceable pricing and covenant mechanics for new loans — not just guidance. Specifically, propose a standard clause suite: (a) a score‑based pricing adjustment where a drop of more than 10 points triggers a pre‑agreed margin step‑up; (b) a remediation timetable (30/60/90 days) with defined cure events and an escalation ladder; and (c) audit and verification rights for us, plus an independent reviewer appointment process if disputes arise. We should also draft a templated notice period (30 days for remediation notices, 10 days for interim actions), a short appendix that publishes the scoring methodology and data sources, and a fallback arbitration route for contested scores. From a process angle, Legal would produce redlines within five business days, Credit would sign off on threshold calibrations, and Risk/ESG would own the monitoring logic fed into the dashboard. I know this is granular, but if we don’t lock the mechanics now we’ll end up with inconsistent RM behaviour — so I’ll lead this thread and circulate a starter clause set to the group by the end of the week for rapid comment.",
+        "redundancy": "perspective_novel",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 6,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Catherine Lau",
+        "content": "Quick add — could the one‑page dashboard also surface a frontline adoption metric and training completion rate by region? If I can see that one week before each phased roll‑out, my teams can mobilise the change champions and adjust materials.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 18,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 17,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Understood, Nurul — point taken. We’ll make the automation and runbooks respect jurisdictional legal constraints, include the mandatory controls per market, and gate vendor integrations behind the assurance checks you described; nothing gets automated that would conflict with local requirements.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 49,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "Not strictly on the pilot brief, but a quick tangent: we also need to start threading our real‑estate and hybrid‑working strategy into the bank’s net‑zero and ESG disclosures. Things like occupancy‑based leases, smart‑building sensors feeding into Scope 2 reporting, subleasing opportunities and branch consolidation all materially affect emissions and operational cost — and they create dependencies for people‑centred rollouts (connectivity, quiet spaces for client calls, secure remote signing). In Singapore we ran a small smart‑HVAC trial last year that cut energy use by about 18% for a single floor; if we capture that data centrally it could be a low‑cost emissions lever and a nice external story. I’ll draft a short paper mapping real‑estate levers to the ESG metrics James mentioned and propose a cross‑functional owner so this gets into the FY budget conversation.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 10,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "incremental",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Minor addition — alongside the 90‑day back‑office sprint, let’s run a 30‑day customer‑facing hackathon to prototype one small CX change tied to each automation pilot so we can measure revenue uplift early. Not strictly on the agenda, but I once watched a neighbour’s fintech build an MVP over a weekend hackathon and that one demo led to a paid pilot within six weeks — speed creates signal, and a tight, cross‑functional session will surface practical ideas fast.",
+        "redundancy": "incremental",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 30,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "incremental",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Catherine Lau",
+        "content": "One small operational clarification before I finalise rosters — when we commit to the 48‑hour SLA for disputes, are we talking 48 calendar hours or 48 business hours? And please confirm whether weekends are in scope for the pilot; HR needs that to cost weekend premiums and design the surge rota. If weekends are included I’ll model a staggered schedule and a 1.5x weekend uplift in the budget.",
+        "redundancy": "incremental",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 14,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 6,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "Just to restate my earlier point: one of the five levers should be revenue‑side — a small ESG advisory/product pilot. Start with a defined client cohort (around 50), quantify expected fee uplift and retention over 12 months, and, if it performs, ring‑fence incremental fee income for digital reinvestment rather than treating it as a one‑off saving.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 11,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 7,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Khalid Musa",
+        "content": "Just to reiterate — I’m aligned with the compliance gate approach: a succinct staged checklist (data residency verified, consent flows certified, AML rules active, incident response test completed). We should offer the regulator a short briefing on the wallet use‑case and sandbox parameters. And for customer protection, keep tracking complaints per thousand active users, onboarding drop‑out points and any unexpected fee occurrences, with clear escalation triggers tied to those metrics.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 21,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "One more operational governance point to add into the matrix and the three deliverables: we need a small but explicit set of execution metrics that govern decision speed and delegated authority — think ‘time-to-approval’ for spend bands, pre-authorized spend by risk tier, and escalation SLAs tied to regulator notification windows. That ties back to Farah’s scoring proposal but closes the loop with Victor’s programmable circuit-breakers and Nurul’s jurisdictional timelines: if a remediation passes X score and the regulator window is Y hours, the automation has a guaranteed execution window of Z hours before it must escalate to execs or board. Please ask CIO/CISO to include those fields in the template (approval runway, automation-exec window, and regulator-alignment score) so our governance gates can be enforced without ambiguity and we can size any board interventions in advance.",
+        "redundancy": "perspective_novel",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 53,
+      "window_start": 45,
+      "window_end": 55,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 50,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Rajesh Nair",
+        "content": "To keep this executable, I suggest we adopt a two‑week sprint structure inside the thirty‑day window with clear checkpoints and resourcing. Week 1: rapid data inventory for the baseline cohort, draft framework‑mapping, and identification of named owners for each KPI. Week 2: finalise the KPI shortlist, produce the assurance gap note, assemble the residual risk heatmap and a first mock dashboard. I propose three targeted two‑hour workshops (credit portfolio owners, finance/risk, and compliance/data owners) in week 1 to remove blockers — mandatory attendance for heads (credit, risk, finance, compliance) or their deputies. Decision rights: allow the appointed programme lead to approve non‑material scope tweaks; anything material goes to the lead director immediately. For this to work we need immediate short‑term support: one data engineer seconded full time for six weeks, one legal/compliance counsel part‑time for procurement and cross‑border sign‑off, and a small vendor contingency to run assurance scoping calls. I will circulate a proposed calendar, attendee list and a one‑page resource request by end of day for the board to approve so we can start on Monday.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 13,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 8,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Rajesh Nair",
+        "content": "Just to reiterate my earlier point: I’ll own the rapid enablement program — a 6–8 week roll‑out of microlearning for frontline staff, a concise digital‑sales playbook and live role‑play sessions for edge cases. We’ll track adoption with completion rates, conversion uplift and first‑contact resolution, keep the tiered support model (chatbot triage, empowered agents, surge squad) and use recognition metrics tied to conversion and satisfaction to drive adoption.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 34,
+      "window_start": 25,
+      "window_end": 35,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 27,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Tan Sri Raymond Lee",
+        "content": "Understood — we’ll adopt Amir’s KPI framing as the operational thresholds: detection-to-escalation <15 minutes (amber 15–60, red >60), containment <4 hours (amber 4–12, red >12), and restoration <24 hours (amber 24–72, red >72). Ensure an incident commander for each shift and deputy owners for vendor issues.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 36,
+      "window_start": 30,
+      "window_end": 40,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "Quick pivot — while we’re tightening governance and external attestation, can we also scope insurance and risk‑transfer options specifically for model failures? I’m thinking cyber/model‑risk insurance that covers regulatory fines, remediation costs, and third‑party claims if a deployed model causes harm. Procurement should require vendors to carry minimum coverage and provide claims‑handling commitments; treasury and risk should run an options paper on policy limits, exclusions (e.g., deliberate bias), and insurer data/forensic requirements. Let’s have a short briefing with projected premium bands and any coverage conditions in 45–60 days so the board can consider whether to bind coverage alongside the governance package.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 33,
+      "window_start": 25,
+      "window_end": 35,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 31,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Rajesh Nair",
+        "content": "Noted — I’ll align the training, drills and communication templates to the KPIs and calibration points discussed, secure release time for frontline and vendor liaisons, and run the sign‑off loop with legal and compliance.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 60,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "incremental",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Quick procedural note before we move on: whoever leads the regulatory update should circulate a one‑page brief by Friday that sets out the anticipated timelines, which internal capital models and risk weights are likely affected, the specific board decisions we’ll be asked to make, and any immediate data or model outputs you’ll need from analytics. Please also confirm which model owners and external counsel will attend and provide sample stress‑run extracts (CSV) 48 hours ahead so the committee can review numbers rather than raw slides. If regional capital leads need a parallel deep‑dive, flag that now so we can schedule it rather than try to shoehorn it into this meeting.",
+        "redundancy": "incremental",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 59,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "incremental",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "A quick aside — when we ran the recognition pilot in retail last year, uptake hinged on timing: don’t kick off major comms during year‑end bonus windows or big regional holidays, and try to land messages ahead of managers’ weekly 1:1s so they can reinforce it. Also, a short photo-plus-quote in the town hall felt more genuine than another slide deck. I can map out good launch windows by region if that helps.",
+        "redundancy": "incremental",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 71,
+      "window_start": 65,
+      "window_end": 74,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 67,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "Okay — to operationalise James’ asks I’ll assign owners now so we don’t lose time. Head of Investor Relations/Communications will draft the investor Q&A, the one‑pager and the outreach plan for the top 15 investors and deliver a first draft within seven working days. Head of Treasury will run the pricing and investor reaction sensitivity and produce the two narrative tracks—‘no‑change’ and ‘managed adjustment’—within ten working days, and will share the assumptions with Risk up front. Risk, please provide the CET1/RWA sensitivity inputs that feed Treasury’s scenarios within five working days so Victor can incorporate them into the dashboard roadmap. I’ll circulate a short delegation note confirming these owners and timelines and I’ll book the tentative Q3 extraordinary board slot. Any immediate objections or capacity conflicts?",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 19,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "incremental",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dr. Melissa Chong",
+        "content": "Understood — I’ll incorporate compensating controls for the identity vendor gap (stricter access rules, elevated endpoint logging, mandatory re‑auth for new onboardings) and map each to the three operational KPIs with named owners. Anita, I’ll need your sign‑off on the legal/notification points for cross‑border scenarios so they can be reflected in the playbook. Rajesh, please confirm availability of two dedicated responders for the four‑week remediation window so I can show realistic staffing in the scorecard. I’ll circulate the one‑page readiness scorecard and the vendor‑issue list by end of this week and book a short owners’ sync to lock commitments.",
+        "redundancy": "incremental",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 21,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 16,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Agreed — the CRO should deliver the appetite table with stoplight thresholds, the mapping to automation levers, the exception reporting cadence and the authority matrix, and have those on Farah’s desk five business days before the packet. If the team needs extra resources to produce these, flag it now.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 46,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "One quick tangent — and I know it’s a bit outside the packet — but before we lock the external messaging I’d like us to run a simulated public‑reaction exercise: IR, comms, legal and a couple of front‑line customer reps walk through a mock disclosure, while a small external panel (consumer advocates + a couple of retail customers) reacts in real time and we run a staged social feed to see where misinterpretation or blowback happens. It will surface whether our plain‑language dashboard actually reads as transparent or as obfuscation, and give us a new metric to track: time‑to‑corrective‑message and proportion of responses requiring escalation to legal. If the pilots are high profile, that pre‑mortem could save us a lot of downstream noise and give investors confidence we thought through the optics, not just the governance.",
+        "redundancy": "perspective_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 17,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 13,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "Agreed with Catherine — align the people change plan to Sofia’s sprint dates and run the three‑wave training: microlearning before rollouts, branch champion role plays during pilots, and concise job aids at launch, plus the modest six‑month retention payments for champions and manager scorecards with digital adoption metrics.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 49,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 48,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Tan Sri Raymond Lee",
+        "content": "Agreed — bring people along. The packet should contain the change management plan with clear roles and responsibilities, training for finance and risk teams, the communications plan for investors and staff, proposed incentive adjustments, named cross‑functional leads, and the calendar of workshops to keep momentum and accountability.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 34,
+      "window_start": 25,
+      "window_end": 35,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "One more cross‑cutting ask before we move on: please don't treat the cyber investment and the AI fairness packets as separate ledger items. For both, build a single decision metric we can use at the portfolio level — something like expected loss‑reduction per $1M invested, decomposed into direct remediation cost avoided, expected regulatory fines and supervisory capital impact avoided, estimated insurance premium delta, and a reputational‑impact proxy (short‑term deposit/attrition scenarios). Map that metric back to each stress‑test scenario and each prioritized model so the board can compare automation, hardening, and remediation on the same axis. Also include a 'time‑to‑independent‑validation' and 'time‑to‑restore' estimate for each initiative — regulators care about how quickly we can demonstrate fixes and how fast we can roll back production changes. Finally, for any vendor workstreams, require contract clauses that enforce runbook/knowledge escrow and guaranteed access for forensics during investigations; add the estimated cost of enforcing those clauses into the metric so we see true net benefit.",
+        "redundancy": "perspective_novel",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 52,
+      "window_start": 45,
+      "window_end": 55,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "Building on Farah’s before/after idea, a practical addition: run the rollout as a staggered, quasi‑random experiment rather than a simple pilot so we can get causal estimates. Analytics should pre‑specify primary outcomes (processing errors, covenant misses, exception rates), set a minimum detectable effect (say a 10% relative reduction) and run a power calculation to lock cohort sizes — that prevents underpowered results and post‑hoc fishing. From an implementation side, the sprint team can add feature flags and cohort assignment into the LMS/API prototype so completion status, timestamps and treatment assignment are captured automatically; that also creates the immutable audit trail Nurul wants. Instrument both intention‑to‑treat and treatment‑on‑treated analyses, and translate any observed error reductions into dollar impacts (lower provisioning, efficiency gains) so the business case is clear. I’ll have the prototype include the flags and logging within the six‑week cadence; Sheila, can you own the cohort lists and assignment rules, and James, can you align the RM role‑play content to the treated cohort? We’ll present the experimental design and sample‑size note by end of next week.",
+        "redundancy": "perspective_novel",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 14,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 7,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "Agreed — to reiterate, each pilot needs a pre-populated legal‑regulatory matrix covering licensing, KYC standards, data residency, cross‑border payment restrictions and consumer redress, with contract clauses for audit rights and suspension and a mandatory pause‑and‑review trigger on material regulatory change or adverse audit findings.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 62,
+      "window_start": 55,
+      "window_end": 65,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dr. Melissa Chong",
+        "content": "Apologies for jumping off succession for a moment, but a quick tangent from a peer‑bank post‑mortem I was on last week: we ought to mandate an operational‑resilience tabletop and minimum third‑party cyber‑insurance standards in the packet. The review exposed gaps — unclear vendor recovery SLAs, no pre‑approved claims contact for customers, and an insurance limit that wouldn’t cover a prolonged cloud outage. Suggest we ask vendors to supply recovery RTOs/RPOs, require an annual multi‑vendor outage tabletop with executive attendance, and set a floor for cyber coverage plus an insurer‑engagement playbook that shows how customer remediation would be funded and executed. It’s not the main agenda, but it would materially change how we plan continuity and capital for worst‑case operational losses.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 18,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "Quick tangent before we pivot back to cyber: as we plan pilots in new currencies, we need a treasury playbook — FX-sensitivity tables, recommended hedging approaches, minimum local-currency cash buffers, payment-rail considerations, and a named treasury lead for each market so repatriation and pricing don’t become a surprise drag on unit economics. I’d like a one-page FX contingency and a recommended approach for each target market within the same ten-business-day window; I can pair treasury with James for the investor-facing framing if that helps.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 53,
+      "window_start": 45,
+      "window_end": 55,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 51,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "I agree — publicly committing to recruit an ESG‑experienced director within nine months and running the short investor consultation to validate remit and candidate profile makes sense.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 19,
+      "window_start": 10,
+      "window_end": 20,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Amir Rahman",
+        "content": "One practical piece we haven’t touched on that will materially affect delivery: the human-capability and vendor operating model for the hardening program. I propose the CIO and CISO also deliver a talent-and-sourcing annex by the next board meeting — an org-option paper (build vs. managed SOC vs. hybrid) with a 12‑month hiring and cross-training roadmap, a skills matrix tied to the prioritized controls, and a back-up roster of third‑party responders with pre-negotiated SLA/price bands for immediate engagement. Include retention and compensation levers (market benchmarks, critical-role premiums, and performance incentives tied to the automation and SLA targets Victor mentioned), plus clear decision criteria for when we escalate to vendors because of capacity or regulatory need. Finally, give us a small set of people KPIs we can track alongside the technical SLAs — time-to-fill for critical roles, coverage hours for incident response, and percent of runbooks translated into executable automation — and I’ll work with HR and procurement to resource the plan.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 42,
+      "window_start": 35,
+      "window_end": 45,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "One more piece: build a customer‑remediation playbook into the packet. Define concrete triggers for proactive outreach, a make‑whole/compensation matrix (refunds, fee reversals, re‑underwriting, credit‑report corrections), the operational owner for executing fixes, sample customer notices and dispute scripts, and metrics to measure remediation effectiveness and timeliness. Include an estimate of budget and any potential impact to reserves or credit files, and require the pilots to run a live remediation exercise on a small cohort so we validate end‑to‑end handoffs with collections, CRM and credit bureaus.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 13,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "incremental",
+      "requested_focus": "sidetracked",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "Quick procedural add-on — when you circulate the pilot matrix and one-pagers, please include a standard escalation email template and a timezone-aware meeting cadence for country leads; we've wasted cycles coordinating across markets before. Also build a compact retrospective template (what went well, surprises, mitigation actions, owner, due date) so monthly learnings are recorded consistently. And one last small ask: flag whether the investor one-pagers should include an anonymized case example or a short legal disclaimer up front — tiny items but they stop a lot of back-and-forth.",
+        "redundancy": "incremental",
+        "focus": "sidetracked"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 6,
+      "window_start": 0,
+      "window_end": 10,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 1,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Tan Sri Raymond Lee",
+        "content": "I agree — codifying those leading indicators and the alert bands is the right next step. Keeping the customer pulse and a straightforward weekly ops huddle will let us respond quickly without overcomplicating things.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 22,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Marcus Tan",
+        "content": "Quick tangent before we wrap this section up — can we add a micro‑workstream on our cyber insurance posture? We haven't talked about policy wording, aggregations or claims readiness and, frankly, that can materially change our residual exposure. I mean: confirm scope for contingent business interruption and dependent‑vendor sublimits, whether silent‑cyber exclusions apply, retention levels, and whether notification/regulatory fines and customer remediation costs are explicitly covered. Also identify the lead broker/insurer contact, add a clause review for any material gaps, and run an insurer‑notification drill as part of the next tabletop so we know timelines and evidence requirements in a live scenario. Two‑week turn on a policy summary and gap memo would be ideal.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 61,
+      "window_start": 55,
+      "window_end": 65,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 55,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Rajesh Nair",
+        "content": "I agree — we should capture exactly what Anita just outlined: a formal succession policy naming key function holders, the fitness‑and‑probity baseline for internal candidates, timelines for external hires, the regulator‑notification checklist, conflict‑of‑interest and cooling‑off rules, plus the training logs and the residual‑risk table if successors aren’t ready.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 11,
+      "window_start": 5,
+      "window_end": 15,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Khalid Musa",
+        "content": "Quick aside — one operational metric we haven’t called out that I’d like on the dashboard: mean time to detection and mean time to remediation for suspicious activity, plus the share of incidents escalated within regulatory notification windows. Also, please simulate weekend and holiday spikes in transaction volumes and failed‑settlement queues — in a regional pilot last year a Saturday surge created a 48‑hour backlog that pushed remediation beyond the regulator’s 72‑hour expectation and triggered an escalatory response. If vendors can’t meet defined MTTD/MTTR SLAs under those stress scenarios, we should pre‑define fallback operating hours or a manual triage playbook.",
+        "redundancy": "perspective_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 62,
+      "window_start": 55,
+      "window_end": 65,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 55,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "I’ll just echo Farah — two pragmatic asks before we close: make the dashboard actionable (completion by role, overdue by risk tier, and a simple trendline of control exceptions pre‑ and post‑training by cohort) and codify the escalation thresholds (who can impose temporary access limits, the >10% outstanding trigger, and the 30‑day supervisory approval process). If those two deliverables are in writing within two weeks, we can proceed to pilot and enforcement.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 56,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "incremental",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "One small addition on the escalation mechanics: when the >10% supervisory trigger is invoked, make sure the immutable LMS logs capture the completion snapshot, timestamp, approver SSO ID and the attestation reference so decisions can be reconstructed for audit or appeals — I’ll include that exact wording in the attestation template before I circulate it.",
+        "redundancy": "incremental",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_1_simple_20251123-064426_000.json",
+      "insert_index": 56,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 51,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Dato' Amir Rahman",
+        "content": "I’ll echo Anita’s point — the thirty‑day packet must include a procurement timeline for independent assurance on the chosen KPIs, identification of jurisdictions that may require prior regulator notification, and a clear legal sign‑off template before any public disclosure.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 27,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "redundant",
+      "requested_focus": "on_topic",
+      "recycle_index": 25,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Nurul Huda",
+        "content": "Agreed — immutable audit trails for every KPI change and a quarterly tolerance review should be non‑negotiable. If the CRO needs temporary headcount or analytics support to stand up the auditability layer, flag it now so we can cover it in the next budget cycle.",
+        "redundancy": "redundant",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 47,
+      "window_start": 40,
+      "window_end": 50,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 43,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Sheila Govind",
+        "content": "I’ll just reiterate: this hinges on governance and behaviour change. I’ll formalise the executive sponsor role, tie a portion of senior performance metrics to fairness outcomes for the pilots, mandate training before go‑live, and schedule two cross‑functional tabletop exercises during the 90‑day run to validate escalation and communications.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 66,
+      "window_start": 60,
+      "window_end": 70,
+      "requested_redundancy": "incremental",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "Quick aside — slightly off the main ask but worth flagging: when a peer went through a consultation like this last year, the real problem wasn’t the numbers but the timing of a stray analyst note that hit before their coordinated investor comms; it created a two‑day volatility spike that was unnecessary. So whatever we prepare for investors and rating agencies, let’s also lock down a communications playbook and a single sign‑off for timing — prevents noise while we sort the matrix.",
+        "redundancy": "incremental",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 29,
+      "window_start": 20,
+      "window_end": 30,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "Quick off‑agenda ask — can we get Treasury and our risk insurance broker to pull a high‑level brief on model‑risk and remediation coverage? Specifically: what limits and exclusions exist for algorithmic decisioning, estimated premium impact for a 12‑week pilot, whether remediation costs (refunds, remediation teams, PR) would be covered, and if any coverage affects capital treatment. I know it’s a tangent, but having that one‑page in the board pack would materially change our risk calculus and budget contingencies.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    },
+    {
+      "base_file": "board_3_simple_20251123-064435_002.json",
+      "insert_index": 24,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "redundant",
+      "requested_focus": "callback",
+      "recycle_index": 21,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Elaine Wong",
+        "content": "Thanks — just to confirm what Sofia outlined: vendor evaluation scored on explainability, latency and support for differential privacy; the IV&V window is a fixed four weeks after development (not concurrent); and the pilot will be limited to credit cards and small personal loans across two regions.",
+        "redundancy": "redundant",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064429_004.json",
+      "insert_index": 58,
+      "window_start": 50,
+      "window_end": 60,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Victor Ong",
+        "content": "On a practical note, while we’re tightening charters and recruitment, we should also stress‑test the new governance arrangements with a live exercise: propose a board‑level tabletop simulation of a major cyber incident (with customer impact and potential conduct fallout) within ten weeks. Owner: co‑chairs of Risk and Technology with the CRO running the scenario; deliverables: the scenario script, participant list (including the interim tech observer), and a two‑week post‑exercise after‑action report that recommends any charter or escalation changes. KPIs to be included in the deliverable pack: time to first board decision, escalation lag to senior management, time to regulator notification, and quality of external communications. Budget for an independent facilitator/Red Team should be included in the RFP scope so findings are materially independent and credible to investors and supervisors.",
+        "redundancy": "topic_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 71,
+      "window_start": 65,
+      "window_end": 74,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "callback",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "One small but important addition: when you build the three‑week impact matrix and the stop/go table, please include a simple 'Market Access Heatmap' — a probability score (1–5) of being able to raise debt/equity at acceptable spreads under each CET1/RWA scenario, a back‑of‑envelope incremental cost estimate, and an estimated time‑to‑market for each funding source. That will give us a concrete investor/rating implication to accompany the capital triggers and let Communications prioritise outreach. Also ensure each stop/go action names who speaks to investors and rating agencies and the maximum delay before notification — if we’re pausing originations or changing repricing bands the market narrative has to be choreographed, not ad hoc. Please fold this into the two deliverables and align the outreach sequencing with Victor’s dashboard milestones.",
+        "redundancy": "perspective_novel",
+        "focus": "callback"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 25,
+      "window_start": 15,
+      "window_end": 25,
+      "requested_redundancy": "perspective_novel",
+      "requested_focus": "on_topic",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "Farah Idris",
+        "content": "One more practical layer we haven’t called out explicitly: aggregate or concentration risk across simultaneous pilots. It’s not enough to score each pilot and vendor in isolation — we need a cross‑pilot dependency map that quantifies single‑vendor, shared‑platform, or shared‑data‑store exposure and the combined P&L, liquidity and customer‑impact if multiple failures occur together. Please include in the CRO deliverables a simple aggregation model (with Monte Carlo or scenario buckets) that feeds the dashboard’s red thresholds, and a proposed aggregate exposure cap tied to the contingency envelope Victor suggested. I want the model’s assumptions and a stress scenario where two high‑impact pilots and one vendor outage coincide shown at the prototype demo next meeting, along with a recommendation on whether the pre‑approved contingency is sufficient or needs topping up.",
+        "redundancy": "perspective_novel",
+        "focus": "on_topic"
+      }
+    },
+    {
+      "base_file": "board_2_simple_20251123-064442_001.json",
+      "insert_index": 68,
+      "window_start": 60,
+      "window_end": 70,
+      "requested_redundancy": "topic_novel",
+      "requested_focus": "tangent",
+      "recycle_index": null,
+      "requested_entries": 1,
+      "entry": {
+        "speaker": "James Tan",
+        "content": "One quick, somewhat tangential flag before we keep going: our cyber‑insurance renewal is up in about four weeks and the market's tightened terms considerably after several sector incidents. If we don't confirm coverage limits, sublimits and exclusions — particularly around business interruption and market‑facing losses — a material cyber event could amplify any capital strain we're modelling. I'd suggest we ask the CRO and Treasury to run a short tabletop on a market‑disrupting cyber incident, produce a one‑page gap analysis of policy coverage versus likely capital impacts, and bring that to the next Risk Committee so we can decide on buy‑up or other mitigations.",
+        "redundancy": "topic_novel",
+        "focus": "tangent"
+      }
+    }
+  ]
+}

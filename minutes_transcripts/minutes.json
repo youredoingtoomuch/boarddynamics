@@ -1,0 +1,1129 @@
+{
+  "board": "board_1",
+  "agenda_index": 0,
+  "agenda_items": [
+    "Quarterly financial performance and efficiency ratio analysis",
+    "Board oversight on emerging operational risks and risk appetite framework",
+    "Integration of ESG considerations into corporate lending policy",
+    "Update on staff digital training completion and engagement feedback",
+    "Regulatory developments affecting regional capital adequacy standards"
+  ],
+  "transcript": [
+    {
+      "speaker": "Victor Ong",
+      "redundancy": "topic_novel",
+      "focus": "on_topic",
+      "importance": "high",
+      "expertise": "incisive",
+      "response_valence_triggered": "popular",
+      "topics_discussed": ["Risk Management", "AI and Digital Transformation"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Ong reported that net interest margin declined by 12 bps QoQ and operating expenses increased 6%, pushing the cost–income ratio close to 48%. He highlighted that digital and automation programmes have not yet produced the expected cost benefits. He requested a more granular assessment of business-line profitability and structural inefficiencies to guide corrective action."
+    },
+    {
+      "speaker": "Farah Idris",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "high",
+      "expertise": "incisive",
+      "response_valence_triggered": "popular",
+      "topics_discussed": ["Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Idris requested a detailed variance bridge distinguishing structural from temporary cost drivers, clarity on sources of margin compression, and explicit payback plans for major investments. She asked management to return with a tighter analysis showing which levers are within management’s control."
+    },
+    {
+      "speaker": "James Tan",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "reasonable",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Risk Management", "Sustainability and ESG"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Tan cautioned against indiscriminate cost-cutting that could undermine strategic initiatives in data, risk, and ESG analytics. He supported segmenting spending into 'must keep', 'stretch', and 'stop' categories to maintain long-term strategic alignment."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "redundancy": "perspective_novel",
+      "focus": "sidetracked",
+      "importance": "high",
+      "expertise": "reasonable",
+      "response_valence_triggered": "popular",
+      "topics_discussed": ["Talent and Culture", "Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Govind noted that cost restrictions often trigger immediate headcount freezes and overtime cuts, creating bottlenecks in key operations and increasing rework. She requested clearer HR guidance to avoid operational risk incidents and unintended service degradation."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "mistake",
+      "response_valence_triggered": "unpopular",
+      "topics_discussed": ["Regulatory Compliance", "Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Huda observed that some governance and ESG-related operating costs may be viewed more favourably under certain regulatory frameworks. She suggested that regulatory treatment could temper concerns about the apparent deterioration in efficiency ratios."
+    },
+    {
+      "speaker": "Victor Ong",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "domain_expert",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Ong clarified that regulatory adjustments affect capital treatment rather than operational efficiency, and supervisors will still expect improvements in underlying cost performance. He emphasised the need to distinguish genuine structural fixes from additional layers of manual work."
+    },
+    {
+      "speaker": "Farah Idris",
+      "redundancy": "incremental",
+      "focus": "on_topic",
+      "importance": "high",
+      "expertise": "incisive",
+      "response_valence_triggered": "popular",
+      "topics_discussed": ["Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Idris proposed that management provide: (i) a separation of structural versus temporary efficiency drivers; (ii) clear payback timelines for major programmes; and (iii) an articulation of how the trend would be assessed from a supervisory perspective."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "redundancy": "perspective_novel",
+      "focus": "sidetracked",
+      "importance": "ignored",
+      "expertise": "vague",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Talent and Culture"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Govind encouraged management to consider internal communications alongside financial analysis to prevent staff anxiety and productivity impacts during efficiency discussions."
+    },
+    {
+      "speaker": "James Tan",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "high",
+      "expertise": "reasonable",
+      "response_valence_triggered": "popular",
+      "topics_discussed": ["Risk Management", "Sustainability and ESG"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Tan proposed requesting two scenarios: one preserving key digital, risk, and ESG investments while achieving efficiency through simplification, and another prioritising short-term cost cuts. He emphasised evaluating impacts on customers and operational risk."
+    },
+    {
+      "speaker": "Victor Ong",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "incisive",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["AI and Digital Transformation", "Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Ong requested quantification of the proposed scenarios, particularly automation timelines for high-volume tasks and the risk implications of deferring digital milestones."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "redundancy": "incremental",
+      "focus": "on_topic",
+      "importance": "ignored",
+      "expertise": "vague",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Regulatory Compliance"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Huda noted the importance of documenting how cost and investment decisions align with regulatory expectations to support supervisory communications."
+    },
+    {
+      "speaker": "James Tan",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "incisive",
+      "response_valence_triggered": "mixed_response",
+      "topics_discussed": ["Risk Management", "Sustainability and ESG"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Tan highlighted the need for external messaging consistency, noting that analysts expect alignment between the efficiency path and the bank’s strategic narrative. He called for a credible three-year path back toward a lower cost–income ratio."
+    },
+    {
+      "speaker": "Sheila Govind",
+      "redundancy": "perspective_novel",
+      "focus": "tangent",
+      "importance": "ignored",
+      "expertise": "vague",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Talent and Culture"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Govind observed that small symbolic cost measures can disproportionately affect staff perceptions and suggested reinforcing positive day-to-day experiences to maintain morale."
+    },
+    {
+      "speaker": "Victor Ong",
+      "redundancy": "perspective_novel",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "incisive",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Risk Management", "AI and Digital Transformation"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Mr. Ong reiterated that the bank’s narrative must be backed by structural efficiency gains, underscoring the need to redesign core processes through automation rather than relying on short-term expense controls."
+    },
+    {
+      "speaker": "Nurul Huda",
+      "redundancy": "incremental",
+      "focus": "sidetracked",
+      "importance": "ignored",
+      "expertise": "vague",
+      "response_valence_triggered": "neutral",
+      "topics_discussed": ["Regulatory Compliance"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Huda added that board expectations should be captured in internal policies and governance papers to maintain alignment with regulatory scrutiny."
+    },
+    {
+      "speaker": "Farah Idris",
+      "redundancy": "incremental",
+      "focus": "on_topic",
+      "importance": "medium",
+      "expertise": "incisive",
+      "response_valence_triggered": "popular",
+      "topics_discussed": ["Risk Management"],
+      "agenda": "Quarterly financial performance and efficiency ratio analysis",
+      "content": "Ms. Idris summarised the board’s expectations: management should provide a clearer structural-vs-temporary variance bridge, two contrasting efficiency scenarios, and supervisory and investor-lens assessments. She emphasised the need for evidence of structural improvements over coming quarters."
+    },
+    
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Risk Management"
+    ],
+    "agenda": "Quarterly financial performance and efficiency ratio analysis",
+    "content": "Ms. Govind supported Ms. Idris’s summary and requested that management explicitly assess people implications within the proposed scenarios, including critical capabilities to retain or build and areas where costs can be reduced without overburdening key teams. She asked that these people considerations be presented alongside financial and risk metrics to assess the sustainability of the preferred path."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Idris opened the next agenda item by noting that the bank’s operational risk profile has shifted, with more near misses in high-volume payments, more complex cyber incidents, and greater third-party dependencies, while the existing risk appetite language remains focused on traditional processing errors. She proposed that the board clarify which types of operational failures it considers fundamentally intolerable, even if they bring revenue upside, and where it is prepared to accept more volatility in exchange for speed and innovation."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Mr. Ong highlighted the operational and model risk arising from concentrated dependence on a small number of opaque AI-driven engines used for credit decisioning, transaction monitoring, and fraud detection. He cautioned that failures in these models could lead to mispriced risk, operational overload from false positives, or exploitable gaps, and noted that the current appetite statement does not address acceptable levels of dependency or model failure. He identified this as a significant blind spot for the board to address."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Mr. Tan agreed that the operational risk profile has evolved and stressed the need to translate high-level appetite statements into practical guidance for branch managers and product owners. He suggested defining clear thresholds for acceptable downtime and backlog in critical processes and identifying simple, trackable metrics— including those related to climate and transition risk manifestations in data, modelling, and vendor resilience—that visibly link day-to-day decisions to the stated risk appetite."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Govind observed that staff understanding of operational risk appetite is rarely tested in practical situations. She noted that annual training is largely compliance-focused and advocated for more scenario-based exercises and forums where staff can discuss real trade-offs between speed and control. She also highlighted feedback that employees may hesitate to escalate issues for fear of blame, and suggested townhall-style or small-group sessions to encourage open discussion of these dilemmas."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "mistake",
+    "response_valence_triggered": "unpopular",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Huda expressed comfort that the bank’s risk appetite and policies are broadly aligned with existing regulatory guidelines and discussion papers. She suggested that such alignment indicates that the operational risk appetite is already adequate and that further challenge beyond keeping language consistent with current regulatory texts may not be necessary."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Idris welcomed regulatory alignment but emphasised that guidelines should be treated as minimum standards, not the ceiling for the board’s risk judgment. She stressed that in areas such as model dependency, complex outsourcing, and large-scale data incidents, the potential franchise impact may exceed assumptions in generic guidance. She advocated starting from a clear board view of intolerable operational failures and then ensuring that policies and metrics are robust enough to enforce that view, rather than equating compliance with comfort."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Mr. Ong disagreed that alignment with regulatory guidance alone is sufficient, noting that supervisors increasingly expect boards to form their own view of what is tolerable for their specific franchise. He pointed out that generic guidelines cannot fully capture the bank’s particular dependencies on key models or cloud providers and warned that such alignment would not protect the bank in the event of a major failure. He urged the board to adopt a more demanding stance on operational and model risk appetite."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "positive",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Mr. Tan suggested anchoring the appetite discussion in a small set of plausible but severe scenarios, such as a prolonged payments outage, a major data breach, or a critical vendor failure. For each scenario, he proposed defining acceptable levels of loss, disruption, and customer impact and using these tolerances to shape appetite language and metrics. He noted that if current statements would allow outcomes the board now finds unacceptable, this would signal a gap to be addressed, regardless of guideline wording."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "perspective_novel",
+    "focus": "tangent",
+    "importance": "ignored",
+    "expertise": "vague",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Govind remarked that many staff only encounter ‘risk appetite’ in generic internal communications and may not understand its practical implications for their roles. She recommended refreshing internal messaging to translate low appetite for operational surprises into concrete behavioural expectations for frontline employees."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Idris summarised the discussion and proposed that the board request from management: (i) a concise list of operational failures that the board would regard as effectively intolerable, such as multi-day outages in core payments or large-scale compromises of retail customer data; (ii) specific metrics and thresholds, including scenario-based indicators, that would signal proximity to those red lines; and (iii) a mapping of these thresholds against regulatory expectations, highlighting where the bank intends to be stricter than minimum standards."
+  },
+    {
+    "speaker": "Nurul Huda",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "mixed_response",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Huda agreed that the board’s own judgment must be visible in the framework but reiterated that supervisory ranges for disruption and loss provide a useful proxy for what is acceptable. She suggested using these regulatory parameters as a key reference point, with the board choosing where it wishes to be stricter, rather than starting from a completely blank slate."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Mr. Ong proposed treating supervisory ranges as one input into a more demanding internal test. He recommended applying the severe scenarios discussed earlier to current controls, vendors and models to assess whether uncomfortable outcomes would still fall 'within appetite'. Where such outcomes remain permissible under existing limits, he suggested tightening the risk appetite framework, even if they remain within broad regulatory tolerance."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Idris summarised the board’s ask to management: to test a small set of severe-but-plausible operational scenarios against current controls, vendors and models; to identify the outcomes the board would deem intolerable; and to propose metrics and thresholds designed to prevent approaching those red lines. She reiterated that regulatory guidance remains an anchor but not the ceiling, and that visible board judgment must shape the final framework."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Mr. Tan linked the operational risk discussion back to the earlier efficiency agenda item, noting that structural cost decisions on automation, outsourcing and centralisation will materially shape the bank’s risk profile over the next five years. He requested that management demonstrate explicitly, in future variance bridges and cost scenarios, how proposed efficiency choices affect the operational risk scenarios being developed under this item."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "incremental",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Govind suggested using the proposed scenario exercises as a leadership lab for senior managers. She noted that working through live simulations of outages or vendor failures could surface useful cultural signals on escalation behaviour and challenge within the leadership group, and recommended considering this as an additional benefit of the scenario work."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "redundant",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Board oversight on emerging operational risks and risk appetite framework",
+    "content": "Ms. Idris closed the item by confirming that risk and management teams will prepare the scenario proposals and red-line metrics for the next board review, with explicit linkages to efficiency decisions and supervisory expectations. She then moved the meeting to the next agenda item on integrating ESG considerations into corporate lending policy."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "mixed_response",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Tan opened the ESG lending item by expressing concern that the current policy is overly generic, relying on broad statements about low-carbon transition and avoidance of harmful activities. He argued that credit decisions continue to treat very different clients similarly as long as they meet high-level ESG criteria, and called for a more granular, sector-based approach that links pricing, limits and covenants to credible transition pathways rather than labels alone."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Ong agreed on the need to move beyond ESG cosmetics and criticised reliance on single composite scores that obscure key differences in clients’ transition progress. He advocated using data and analytics to track concrete indicators—such as emissions trajectories, low-carbon capex, governance accountability and disclosure quality—and aligning lending support with clients that show genuine progress, even if this stance is harder to operationalise."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "mixed_response",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Huda supported moving beyond slogans but cautioned against diverging too far from existing regulatory frameworks and taxonomies. She warned that adopting much stricter internal tiers and conditions than those used by peers and supervisors could create competitive and alignment challenges, and recommended framing enhancements as applications of current frameworks rather than a standalone rulebook."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Idris agreed that regulatory taxonomies provide a foundation but emphasised that they do not define the bank’s desired portfolio mix or client milestones. She requested a sector-by-sector heatmap that starts from official categories and then overlays the bank’s own appetite, such as target shares of aligned or aligning assets over five years and minimum transition milestones expected from high-emitting clients."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "topic_novel",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "expertise": "vague",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Govind noted that the bank’s ESG lending stance will influence how staff and customers perceive the institution’s identity. She suggested ensuring that any refinements to policy and sector heatmaps are integrated into broader internal and external messaging so employees can articulate the bank’s position confidently and feel proud of its role in the transition."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Tan proposed operationalising the sector heatmap by embedding it into credit committee templates. He recommended that papers for material sectors clearly state where the client sits on the bank’s transition spectrum, outline current and projected emissions, and explain how the proposed facility affects that trajectory. Where deals are misaligned with the stated sector path, he suggested requiring explicit justification or an exit plan."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Ong called for ESG data and analytics to be as prominent as financial metrics in credit deliberations. He proposed a concise dashboard for large deals showing emissions profiles, transition milestones, peer comparisons and a traffic-light signal against sector appetite, arguing that such visibility would reduce the likelihood of approving misaligned transactions on short-term financial grounds."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Idris suggested that once the initial sector heatmaps and revised templates are in place, the board schedule a mid-year review to examine a sample of actual transactions. This would provide an early assessment of how effectively the new policy is influencing credit decisions ahead of the full annual policy refresh."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "unpopular",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Huda raised a concern about potential supervisory perception risk if the bank moves significantly ahead of peers in tightening ESG-related lending. She cautioned that consistently declining or reducing exposure to certain industries could be seen as overly restrictive relative to the intended gradual, orderly transition under current frameworks, and noted the need to manage these optics carefully with regulators."
+  },
+    {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Ong cautioned that the greater supervisory and market risk lies in greenwashing if the bank’s portfolio does not reflect its stated transition ambitions. He emphasised that reducing exposure to clients without credible transition plans is sound risk management, provided the criteria are transparent and the bank continues to finance clients that are genuinely transitioning, including in hard-to-abate sectors."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Tan agreed that credibility is the key risk and stressed that the bank should not withdraw wholesale from high-emitting sectors. He proposed that the policy clearly distinguish between clients unwilling to transition, where the bank should be prepared to decline business, and clients willing to transition, where the bank should provide financing and support, cautioning against rules so rigid that frontline teams simply stop engaging with these sectors."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Govind reported that relationship managers are uncertain about how to translate concepts such as heatmaps and taxonomies into client conversations and requested more practical guidance and talking points for frontline staff as the framework is tightened."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Idris stressed that the integrity of the sector appetite depends on how exceptions are handled. She requested that the revised policy require any deviation from the sector heatmap or transition criteria to be explicitly flagged in credit papers, justified with a clear rationale, and escalated to a higher approval level so that exceptions are conscious, documented decisions."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Tan suggested piloting the more granular sector approach and exception process on one or two of the bank’s highest-emitting portfolios first, using live deals to refine the framework before rolling it out more broadly."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Mr. Ong stated he would support exceptions only where they are genuinely temporary and anchored in clear transition milestones. He requested that credit papers define how and by when clients will align with sector appetite, including explicit exit triggers, and that the bank be able to demonstrate that misaligned exposures are shrinking over time."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Huda noted that time-bound, milestone-linked exceptions with clearly documented rationale and exit options would be easier to explain to supervisors. She observed that regulators will accept continued exposure to challenging sectors if the bank can evidence a credible plan to manage and, where appropriate, reduce the associated risks over time."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "redundant",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "incisive",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Sustainability and ESG",
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Integration of ESG considerations into corporate lending policy",
+    "content": "Ms. Idris closed the ESG lending item by instructing management to develop a sector-based framework grounded in regulatory taxonomies but extending them through heatmaps, transition expectations and clear limits. She emphasised that ESG and transition analysis must be embedded in credit templates and dashboards for all material decisions and that any exceptions be explicit, time-bound and escalated. She requested that the next board review include the draft policy and a sample of deals reflecting this direction before moving to the item on staff digital training and engagement."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "mixed_response",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Govind reported that core digital training modules have reached 92% completion across the group but with significant variation between business units. She noted evidence of last-minute, tick-the-box behaviour and feedback that the content feels generic and poorly linked to day-to-day roles, and questioned whether the programme has materially improved digital fluency on the ground."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "mixed_response",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Ong expressed concern that the programme is optimising for completion rates rather than behaviour change. He requested that management focus on evidence of actual tool usage—such as automation of routine tasks, self-service data use and adoption of new features—and consider shifting towards more hands-on, problem-based sessions where units show limited behavioural impact despite high completion."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Tan supported shifting the emphasis from box-ticking to application and suggested integrating digital skills into project approvals and performance discussions. He proposed requiring teams to demonstrate how they are using available tools and data in new initiatives and evaluating managers on how effectively they coach their teams to adopt digital capabilities."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "unpopular",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Huda emphasised that high completion rates remain important evidence for auditors and regulators that the bank is meeting its digital upskilling obligations. She cautioned against de-emphasising completion as a primary metric, even as the bank explores ways to measure and encourage behavioural change."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Govind acknowledged the compliance benefits of broad e-learning but reported that its impact appears to be plateauing. She observed that the greatest gains occur where teams apply tools to real problems and proposed a next phase built around smaller, role-specific cohorts, practical use cases and designated digital champions in each business to coach colleagues."
+  },
+   {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Ong requested that management use system data to evidence the impact of digital training, noting that unchanged reliance on manual spreadsheets and low tool logins would render completion rates a vanity metric. He asked for a simple set of business-level indicators—such as usage of key tools, reduction in manual steps and turnaround times—to track over time and to target follow-up efforts where completion is high but behavioural indicators show no improvement."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Tan proposed selecting a few business units as pilots for a more hands-on model—cohort sessions, digital champions and clear behavioural metrics—and then using their tangible success stories, such as halved reporting time, to motivate wider adoption. He suggested inviting pilot teams to present briefly to EXCO or the board to signal the importance of these behaviours."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "mixed_response",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Idris proposed reconciling compliance and behavioural objectives by defining clear outcome targets for digital training, such as reduced manual work, faster decision-making and lower operational error rates. She requested that management identify a small set of outcome measures for key staff segments and report, over the next year, how training, coaching and tools are moving those metrics, with completion treated as a necessary but not sufficient input."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "incremental",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Govind suggested refreshing internal branding for the digital programme—such as updated posters, intranet features and short colleague videos—to reposition it as an empowerment and growth initiative rather than a purely mandatory requirement."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "unpopular",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Huda reiterated that regulators and auditors primarily look at whether all staff have completed mandatory training and cautioned that over-emphasising additional outcome indicators could complicate the narrative on programme effectiveness. She recommended keeping completion rates as the central proof point, with usage and impact metrics treated as secondary information."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Ong argued that regulators increasingly expect evidence of impact beyond attendance and that pairing completion data with a few concrete usage and efficiency indicators would strengthen the bank’s credibility. He called for a simple framework that highlights where training is driving behavioural change and where additional intervention is needed."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Talent and Culture",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Tan proposed a concise business-unit-level effectiveness dashboard showing, side by side, completion rates, usage of two or three key tools and one or two outcome indicators such as reductions in manual reporting or process turnaround times. He noted that mismatches—high completion but low usage and no outcome shift—would signal where deeper, cohort-based support is required."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "incremental",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Govind recommended revising post-training surveys to include more situational questions on confidence in using specific tools or automating tasks and suggested testing shorter pulse surveys several weeks after completion to gain richer insight into actual application."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Talent and Culture"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Idris requested that the next update present, by major business, three elements together: completion rates for core modules; simple indicators of actual usage of key tools; and one or two outcome measures showing changes in how work is done, such as fewer manual handoffs, faster processing or fewer basic errors. She also asked for at least two concrete case studies from pilot units that have materially changed their operations as a result of the training."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Ong emphasised that case studies should focus on how training has reduced friction and risk—such as cutting rework, lowering key-person dependency or strengthening controls through better tool usage—rather than simply showcasing adoption of new applications."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "redundant",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "AI and Digital Transformation",
+      "Risk Management"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Idris closed the digital training item by confirming that the board’s focus is shifting from activity to impact. She stated that future updates should combine very high completion rates with clear evidence of behavioural change—improved use of core tools, fewer manual handoffs, shorter cycle times and fewer basic errors—supported by business-level indicators and case studies from pilot units."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Mr. Tan noted that successful digital upskilling should ultimately support the earlier themes of structural efficiency and operational resilience, with more digitally fluent teams experiencing lower error rates, less rework and better incident recovery. He asked that these linkages be drawn explicitly in the next management pack rather than treating digital capability as a standalone people initiative."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Update on staff digital training completion and engagement feedback",
+    "content": "Ms. Idris noted the request to connect digital capability with efficiency and risk outcomes and closed the discussion, moving the meeting to the final agenda item on regional capital adequacy developments and their implications for the bank’s balance sheet and strategic flexibility."
+  },
+    {
+    "speaker": "Farah Idris",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Idris opened the item by noting that proposed regional capital changes to credit and operational risk could increase risk-weighted assets by 4–7% and tighten capital headroom faster than current plans assume. She requested a clearer view of future binding capital constraints and which portfolios may need reshaping to avoid operating persistently at the edge of capital buffers, including implications for growth and dividend policy."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Huda highlighted that the headline RWA impact conceals important transition nuances and regulatory expectations that banks act early. She noted that more risk-sensitive treatment of specialised lending and certain off-balance-sheet exposures will affect the bank sooner given its footprint, and asked for a realistic assessment of how much of the 4–7% uplift can be absorbed through retained earnings and model refinements versus requiring changes to specific asset classes."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Tan cautioned against responding to the new standards simply by shrinking capital-intensive exposures, especially in strategic areas such as infrastructure and transition-related lending. He requested scenarios that protect growth in priority sectors while seeking capital relief in less strategic books or via active portfolio management, and asked that the impact on target dividends and buybacks be explicitly tested."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "neutralr",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Ong stressed that more expensive capital should translate into changes in pricing, product design and appetite for operational complexity, not just technical adjustments to risk weights and buffers. He urged the use of improved data and analytics to identify which products and portfolios remain genuinely capital-efficient once defaults, losses and operational incidents are considered, and requested concrete examples where products should be redesigned or exited under the new regime."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "topic_novel",
+    "focus": "tangent",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Govind noted that staff often interpret new capital rules as signals of pressure or cutbacks and reported feedback that ‘rules keep changing’ while expectations rise. She suggested that, alongside technical planning, management consider how to communicate the changes internally to avoid unnecessary anxiety about job security or the bank’s health."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Idris requested a detailed breakdown of the projected 4–7% RWA uplift by portfolio, product and exposure type. She emphasised that this decomposition is needed to assess whether risk–return trade-offs remain attractive under the new standards and to distinguish between pressure arising from specialised lending in specific markets versus the core corporate portfolio."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "topic_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Huda reminded the board that Pillar 2 capital add-ons for model risk, concentration and governance can materially affect total capital requirements even if Pillar 1 ratios are sound. She requested that forthcoming scenarios also show how planned remediation and model improvements could influence the Pillar 2 conversation, rather than assuming that portfolio shape and retained earnings are the only levers."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "incisive",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Ong observed that treating each new regulatory development as a separate project—capital, operational risk, ESG—adds complexity and argued for a more integrated target operating model and data architecture. He suggested that stronger underlying infrastructure would make future rule changes feel more like parameter updates than repeated upheavals."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Tan asked that the capital plan be framed as a small set of strategic choices rather than a list of technical adjustments. He proposed scenarios such as: protecting growth in priority sectors while making tougher calls in non-core books; preserving the current portfolio mix but accepting lower distributions; and shifting more decisively toward fee-based, capital-light activities, with each scenario showing both capital ratios and the associated risks and opportunities."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "high",
+    "expertise": "incisive",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Idris summarised the board’s expectations for management: a clear decomposition of the expected RWA uplift and buffer pressure by portfolio and product; a concise set of capital and portfolio scenarios, including dividend and buyback implications; and an assessment of how control and model enhancements could affect the Pillar 2 dialogue. She noted that seeing these elements together would allow the board to decide where to absorb pressure, where to reshape and how much strategic flexibility to retain."
+  },
+  {
+    "speaker": "Nurul Huda",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "domain_expert",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Regulatory Compliance",
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Huda stressed the importance of framing the bank’s position carefully in ongoing supervisory dialogue. She noted that regulators expect boards to consider buffer usability and to have credible plans for rebuilding capital in stress, and requested that management articulate how the proposed scenarios and portfolios would be explained to supervisors, not just how they appear internally."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "perspective_novel",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management",
+      "AI and Digital Transformation"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Ong encouraged management to treat the new standards as a catalyst to simplify and digitise capital-intensive, operationally complex and data-poor products rather than accepting higher charges as unavoidable. He called for analytics to identify the worst offenders and either redesign or exit them, arguing that this would both improve capital efficiency and strengthen the resilience of the franchise."
+  },
+  {
+    "speaker": "Sheila Govind",
+    "redundancy": "topic_novel",
+    "focus": "sidetracked",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Talent and Culture"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Govind suggested using part of the next strategy offsite to step back from technical details and discuss the desired balance sheet shape and culture over the next three to five years. She felt this could help senior leaders connect regulatory changes with the broader strategic story of the bank."
+  },
+  {
+    "speaker": "James Tan",
+    "redundancy": "perspective_novel",
+    "focus": "callback",
+    "importance": "high",
+    "expertise": "reasonable",
+    "response_valence_triggered": "popular",
+    "topics_discussed": [
+      "Risk Management",
+      "Sustainability and ESG"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Tan observed that the same strategic trade-offs recur across efficiency, operational risk, ESG lending, digital capability and capital, and suggested maintaining an integrated view over the next 12–18 months. He proposed that sector heatmaps, digital metrics and the capital scenarios requested earlier be treated as parts of a single narrative about where the bank will be bold and where it will be more conservative."
+  },
+  {
+    "speaker": "Farah Idris",
+    "redundancy": "incremental",
+    "focus": "on_topic",
+    "importance": "medium",
+    "expertise": "incisive",
+    "response_valence_triggered": "positive",
+    "topics_discussed": [
+      "Risk Management",
+      "Regulatory Compliance"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Ms. Idris closed the meeting by recapping the key asks across all agenda items: sharper variance bridges and scenarios that distinguish structural from short-term efficiency actions; scenario-based testing and clear red lines for operational risk appetite; sector heatmaps, visible transition analysis and disciplined exception handling in ESG lending; impact-focused digital metrics beyond training completion; and, on capital, a decomposition of RWA uplift, a small set of strategic scenarios including distribution policy, and a view of how control and model improvements affect Pillar 2. She requested concrete proposals along these lines over the next cycles to support informed board decisions."
+  },
+  {
+    "speaker": "Victor Ong",
+    "redundancy": "redundant",
+    "focus": "on_topic",
+    "importance": "ignored",
+    "expertise": "reasonable",
+    "response_valence_triggered": "neutral",
+    "topics_discussed": [
+      "Risk Management"
+    ],
+    "agenda": "Regulatory developments affecting regional capital adequacy standards",
+    "content": "Mr. Ong confirmed that the Chair’s summary reflected the board’s conclusions and had nothing further to add."
+  }
+
+  ]
+}
