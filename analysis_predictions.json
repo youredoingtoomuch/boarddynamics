@@ -1,0 +1,702 @@
+{
+  "source_file": "generated_transcripts\\transcript_revised.json",
+  "agenda_items": [
+    "Assessment of new digital credit platform performance and client adoption",
+    "Review of cybersecurity readiness and incident response improvements",
+    "Evaluation of AI-driven fraud detection pilot results",
+    "Discussion on aligning sustainability disclosures with global frameworks",
+    "Review of leadership succession and executive development plans"
+  ],
+  "predictions": {
+    "topics_discussed": {
+      "1": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "10": [
+        "Risk Management"
+      ],
+      "4": [
+        "AI and Digital Transformation",
+        "Talent and Culture"
+      ],
+      "5": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "2": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "6": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "8": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "3": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "9": [
+        "AI and Digital Transformation",
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "7": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "11": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "12": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "15": [
+        "Risk Management"
+      ],
+      "14": [
+        "Talent and Culture",
+        "Risk Management"
+      ],
+      "18": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "17": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "16": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "13": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "19": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "20": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "22": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "21": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "23": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "24": [
+        "Talent and Culture"
+      ],
+      "26": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "25": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "28": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "29": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "27": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "31": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "33": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "32": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "34": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "36": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "30": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "37": [
+        "Sustainability and ESG",
+        "Regulatory Compliance",
+        "AI and Digital Transformation"
+      ],
+      "35": [
+        "Sustainability and ESG"
+      ],
+      "38": [
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "39": [
+        "Sustainability and ESG",
+        "Regulatory Compliance"
+      ],
+      "40": [
+        "Sustainability and ESG",
+        "Regulatory Compliance"
+      ],
+      "41": [
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "42": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "45": [
+        "Talent and Culture"
+      ],
+      "43": [
+        "Sustainability and ESG",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "44": [
+        "Talent and Culture"
+      ],
+      "47": [
+        "Talent and Culture"
+      ],
+      "46": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "48": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "49": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "50": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "55": [
+        "Talent and Culture"
+      ],
+      "51": [
+        "Regulatory Compliance"
+      ],
+      "53": [
+        "AI and Digital Transformation",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "52": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "54": [
+        "Talent and Culture"
+      ],
+      "57": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "56": [
+        "Regulatory Compliance"
+      ],
+      "58": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "59": [
+        "AI and Digital Transformation",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "60": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "61": [
+        "Regulatory Compliance",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "63": [
+        "Talent and Culture"
+      ],
+      "67": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "62": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "66": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "65": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "64": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ]
+    },
+    "agenda": {
+      "1": "Assessment of new digital credit platform performance and client adoption",
+      "10": "Review of cybersecurity readiness and incident response improvements",
+      "4": "Assessment of new digital credit platform performance and client adoption",
+      "5": "Assessment of new digital credit platform performance and client adoption",
+      "2": "Assessment of new digital credit platform performance and client adoption",
+      "6": "Assessment of new digital credit platform performance and client adoption",
+      "8": "Assessment of new digital credit platform performance and client adoption",
+      "3": "Assessment of new digital credit platform performance and client adoption",
+      "9": "Assessment of new digital credit platform performance and client adoption",
+      "7": "Assessment of new digital credit platform performance and client adoption",
+      "11": "Review of cybersecurity readiness and incident response improvements",
+      "12": "Review of cybersecurity readiness and incident response improvements",
+      "15": "Review of cybersecurity readiness and incident response improvements",
+      "14": "Review of cybersecurity readiness and incident response improvements",
+      "18": "Review of cybersecurity readiness and incident response improvements",
+      "17": "Review of cybersecurity readiness and incident response improvements",
+      "16": "Review of cybersecurity readiness and incident response improvements",
+      "13": "Review of cybersecurity readiness and incident response improvements",
+      "19": "Review of cybersecurity readiness and incident response improvements",
+      "20": "Evaluation of AI-driven fraud detection pilot results",
+      "22": "Evaluation of AI-driven fraud detection pilot results",
+      "21": "Evaluation of AI-driven fraud detection pilot results",
+      "23": "Evaluation of AI-driven fraud detection pilot results",
+      "24": "Evaluation of AI-driven fraud detection pilot results",
+      "26": "Evaluation of AI-driven fraud detection pilot results",
+      "25": "Evaluation of AI-driven fraud detection pilot results",
+      "28": "Evaluation of AI-driven fraud detection pilot results",
+      "29": "Evaluation of AI-driven fraud detection pilot results",
+      "27": "Evaluation of AI-driven fraud detection pilot results",
+      "31": "Evaluation of AI-driven fraud detection pilot results",
+      "33": "Evaluation of AI-driven fraud detection pilot results",
+      "32": "Evaluation of AI-driven fraud detection pilot results",
+      "34": "Evaluation of AI-driven fraud detection pilot results",
+      "36": "Discussion on aligning sustainability disclosures with global frameworks",
+      "30": "Evaluation of AI-driven fraud detection pilot results",
+      "37": "Discussion on aligning sustainability disclosures with global frameworks",
+      "35": "Discussion on aligning sustainability disclosures with global frameworks",
+      "38": "Discussion on aligning sustainability disclosures with global frameworks",
+      "39": "Discussion on aligning sustainability disclosures with global frameworks",
+      "40": "Discussion on aligning sustainability disclosures with global frameworks",
+      "41": "Discussion on aligning sustainability disclosures with global frameworks",
+      "42": "Discussion on aligning sustainability disclosures with global frameworks",
+      "45": "Review of leadership succession and executive development plans",
+      "43": "Discussion on aligning sustainability disclosures with global frameworks",
+      "44": "Review of leadership succession and executive development plans",
+      "47": "Review of leadership succession and executive development plans",
+      "46": "Review of leadership succession and executive development plans",
+      "48": "Review of leadership succession and executive development plans",
+      "49": "Review of leadership succession and executive development plans",
+      "50": "Review of leadership succession and executive development plans",
+      "55": "Review of leadership succession and executive development plans",
+      "51": "Review of leadership succession and executive development plans",
+      "53": "Review of leadership succession and executive development plans",
+      "52": "Review of leadership succession and executive development plans",
+      "54": "Review of leadership succession and executive development plans",
+      "57": "Review of leadership succession and executive development plans",
+      "56": "Review of leadership succession and executive development plans",
+      "58": "Review of leadership succession and executive development plans",
+      "59": "Review of leadership succession and executive development plans",
+      "60": "Review of leadership succession and executive development plans",
+      "61": "Review of leadership succession and executive development plans",
+      "63": "Review of leadership succession and executive development plans",
+      "67": "Review of leadership succession and executive development plans",
+      "62": "Review of leadership succession and executive development plans",
+      "66": "Review of leadership succession and executive development plans",
+      "65": "Review of leadership succession and executive development plans",
+      "64": "Review of leadership succession and executive development plans"
+    },
+    "redundancy": {
+      "3": 3,
+      "12": 2,
+      "6": 1,
+      "7": 2,
+      "4": 1,
+      "8": 3,
+      "10": 0,
+      "5": 1,
+      "11": 1,
+      "9": 0,
+      "13": 3,
+      "14": 1,
+      "17": 1,
+      "16": 3,
+      "20": 0,
+      "19": 1,
+      "18": 2,
+      "15": 2,
+      "21": 1,
+      "22": 2,
+      "24": 1,
+      "23": 3,
+      "25": 0,
+      "26": 2,
+      "28": 4,
+      "27": 1,
+      "30": 5,
+      "31": 1,
+      "29": 2,
+      "33": 1,
+      "35": 0,
+      "34": 4,
+      "36": 1,
+      "38": 1,
+      "32": 1,
+      "39": 1,
+      "37": 1,
+      "40": 3,
+      "41": 3,
+      "42": 3,
+      "43": 4,
+      "44": 1,
+      "47": 2,
+      "45": 1,
+      "46": 1,
+      "49": 1,
+      "48": 1,
+      "50": 1,
+      "51": 3,
+      "52": 1,
+      "57": 1,
+      "53": 1,
+      "55": 4,
+      "54": 2,
+      "56": 3,
+      "59": 1,
+      "58": 2,
+      "60": 4,
+      "61": 4,
+      "62": 4,
+      "63": 0,
+      "65": 3,
+      "69": 4,
+      "64": 1,
+      "68": 0,
+      "67": 1,
+      "66": 1
+    },
+    "focus": {
+      "3": 5,
+      "12": 5,
+      "6": 5,
+      "7": 5,
+      "4": 5,
+      "8": 5,
+      "10": 5,
+      "5": 5,
+      "11": 5,
+      "9": 4,
+      "13": 5,
+      "14": 5,
+      "17": 5,
+      "16": 5,
+      "20": 5,
+      "19": 4,
+      "18": 5,
+      "15": 5,
+      "21": 5,
+      "22": 5,
+      "24": 5,
+      "23": 5,
+      "25": 5,
+      "26": 5,
+      "28": 5,
+      "27": 5,
+      "30": 5,
+      "31": 5,
+      "29": 5,
+      "33": 5,
+      "35": 5,
+      "34": 5,
+      "36": 5,
+      "38": 5,
+      "32": 5,
+      "39": 5,
+      "37": 5,
+      "40": 5,
+      "41": 5,
+      "42": 5,
+      "43": 5,
+      "44": 5,
+      "47": 5,
+      "45": 5,
+      "46": 5,
+      "49": 4,
+      "48": 5,
+      "50": 5,
+      "51": 5,
+      "52": 5,
+      "57": 5,
+      "53": 5,
+      "55": 5,
+      "54": 4,
+      "56": 5,
+      "59": 5,
+      "58": 5,
+      "60": 5,
+      "61": 5,
+      "62": 5,
+      "63": 5,
+      "65": 5,
+      "69": 5,
+      "64": 5,
+      "68": 5,
+      "67": 5,
+      "66": 5
+    },
+    "importance": {
+      "0": 5,
+      "9": 0,
+      "3": 4,
+      "4": 1,
+      "1": 5,
+      "5": 5,
+      "7": 4,
+      "2": 5,
+      "8": 2,
+      "6": 5,
+      "10": 5,
+      "11": 4,
+      "14": 3,
+      "13": 4,
+      "17": 4,
+      "16": 5,
+      "15": 5,
+      "12": 4,
+      "18": 5,
+      "19": 2,
+      "21": 4,
+      "20": 5,
+      "22": 5,
+      "23": 3,
+      "25": 5,
+      "24": 4,
+      "27": 5,
+      "28": 4,
+      "26": 5,
+      "30": 1,
+      "32": 4,
+      "31": 5,
+      "33": 5,
+      "35": 5,
+      "29": 2,
+      "36": 1,
+      "34": 1,
+      "37": 5,
+      "38": 5,
+      "39": 5,
+      "40": 5,
+      "41": 5,
+      "44": 2,
+      "42": 5,
+      "43": 3,
+      "46": 5,
+      "45": 5,
+      "47": 4,
+      "48": 5,
+      "49": 2,
+      "54": 3,
+      "50": 5,
+      "52": 4,
+      "51": 5,
+      "53": 4,
+      "56": 5,
+      "55": 1,
+      "57": 4,
+      "58": 5,
+      "59": 4,
+      "60": 5,
+      "62": 4,
+      "66": 4,
+      "61": 5,
+      "65": 5,
+      "64": 4,
+      "63": 2
+    },
+    "expertise": {
+      "0": 4,
+      "9": 3,
+      "3": 3,
+      "4": 3,
+      "1": 4,
+      "5": 5,
+      "7": 5,
+      "2": 4,
+      "8": 3,
+      "6": 5,
+      "10": 5,
+      "11": 5,
+      "14": 4,
+      "13": 3,
+      "17": 3,
+      "16": 4,
+      "15": 5,
+      "12": 4,
+      "18": 4,
+      "19": 3,
+      "21": 4,
+      "20": 5,
+      "22": 4,
+      "23": 3,
+      "25": 5,
+      "24": 3,
+      "27": 4,
+      "28": 3,
+      "26": 4,
+      "30": 3,
+      "32": 5,
+      "31": 4,
+      "33": 4,
+      "35": 4,
+      "29": 3,
+      "36": 3,
+      "34": 4,
+      "37": 4,
+      "38": 4,
+      "39": 4,
+      "40": 5,
+      "41": 5,
+      "44": 3,
+      "42": 4,
+      "43": 3,
+      "46": 4,
+      "45": 4,
+      "47": 4,
+      "48": 4,
+      "49": 4,
+      "54": 4,
+      "50": 4,
+      "52": 4,
+      "51": 3,
+      "53": 4,
+      "56": 4,
+      "55": 3,
+      "57": 3,
+      "58": 4,
+      "59": 4,
+      "60": 4,
+      "62": 3,
+      "66": 4,
+      "61": 4,
+      "65": 4,
+      "64": 4,
+      "63": 3
+    },
+    "triggered_sentiment": {
+      "0": 1,
+      "9": 0,
+      "3": 3,
+      "4": 1,
+      "1": 1,
+      "5": 1,
+      "7": 1,
+      "2": 3,
+      "8": 1,
+      "6": 1,
+      "10": 3,
+      "11": 3,
+      "14": 0,
+      "13": 1,
+      "17": 3,
+      "16": 3,
+      "15": 3,
+      "12": 1,
+      "18": 1,
+      "19": 1,
+      "21": 1,
+      "20": 1,
+      "22": 5,
+      "23": 1,
+      "25": 1,
+      "24": 3,
+      "27": 3,
+      "28": 3,
+      "26": 3,
+      "30": 1,
+      "32": -3,
+      "31": 3,
+      "33": 3,
+      "35": 1,
+      "29": 1,
+      "36": 1,
+      "34": 3,
+      "37": 3,
+      "38": -3,
+      "39": 3,
+      "40": 3,
+      "41": 3,
+      "44": 1,
+      "42": 3,
+      "43": 3,
+      "46": 3,
+      "45": -1,
+      "47": 3,
+      "48": 1,
+      "49": 1,
+      "54": 0,
+      "50": 3,
+      "52": 3,
+      "51": 3,
+      "53": 3,
+      "56": 3,
+      "55": 1,
+      "57": 3,
+      "58": -1,
+      "59": 3,
+      "60": 3,
+      "62": 3,
+      "66": 3,
+      "61": 3,
+      "65": 3,
+      "64": 3,
+      "63": 3
+    }
+  }
+}

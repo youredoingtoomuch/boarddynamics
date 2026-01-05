@@ -1,0 +1,10 @@
+[
+  {
+    "content": "I agree with your emphasis on speed, and I think the best way to achieve that is to narrow the scope for the first release. If we can demonstrate early wins, it will be much easier for the organisation to commit to the broader transformation.",
+    "target_sentiment": "positive"
+  },
+  {
+    "content": "I see where you’re coming from, but relying on manual oversight at this stage feels risky. We’ve seen too many near misses when volumes spike, and I don’t think the safeguard you outlined is robust enough yet.",
+    "target_sentiment": "negative"
+  }
+]

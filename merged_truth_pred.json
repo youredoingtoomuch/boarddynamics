@@ -1,0 +1,2172 @@
+[
+  {
+    "idx": 0,
+    "speaker": "Dato' Amir Rahman",
+    "content": "Let's get started. On the digital credit platform I want us to be very metric-driven: adoption by cohort, conversion from application to funded loan, vintage delinquency at 30/60/90 days, and unit economics per customer. Management's deck should show month-on-month active borrower growth, attrition, and the OCR on operational cost per loan. If adoption is high but conversion or unit economics are poor, that's an execution or pricing issue we need to fix immediately. Can we ask for the dashboard that breaks adoption by channel, segment and vintage so the board can see whether this is healthy growth or front-loaded marketing?",
+    "ground_truth": {
+      "redundancy": 0,
+      "focus": 0.92,
+      "importance": 0.87,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.15,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": null,
+      "focus": null,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": null,
+      "agenda": null
+    }
+  },
+  {
+    "idx": 1,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I agree with Amir — and to add, we need to see model-level metrics alongside business KPIs. Provide population stability, calibration by cohort, false positive/negative rates for the automated underwriting, and any drift detected. Also show onboarding funnel drop-off by screen and by device; a lot of ‘adoption’ can be vanity if users drop off before funding. From an ethics and sustainability lens, include any demographic skew in approvals and monitor for biased outcomes. If we don't have explainability logs for decisions, we should prioritise that in the next sprint.",
+    "ground_truth": {
+      "redundancy": 0.18,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.92,
+      "triggered_sentiment": 0.3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": null,
+      "focus": null,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 2,
+    "speaker": "Rajesh Nair",
+    "content": "If I may chip in — and sorry if I sound like I'm repeating — the human side is huge here. Adoption isn't just sign-ups; it's how our relationship managers and contact centre support the digital customers. We should be measuring staff training completion, NPS post-onboarding, and the scripts the team uses. Incentives for front-line to promote the app, FAQs, videos, community outreach — these all lift adoption. Also, sustainability messaging around responsible lending can improve trust. I know I said similar things before, but the people piece really matters for sustained uptake.",
+    "ground_truth": {
+      "redundancy": 0.8,
+      "focus": 0.42,
+      "importance": 0.28,
+      "expertise": 0.4,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": null,
+      "focus": null,
+      "importance": 3,
+      "expertise": 3,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 3,
+    "speaker": "Anita Fernandez",
+    "content": "I hear the upbeat metrics, but I need to push back on accepting headline adoption without seeing credit performance by risk band. What are the vintage loss rates for each cohort? Have we stress-tested the models against a 50–100 bps rise in default assumptions? How are exception approvals handled in the automated flow? From a regulatory perspective, we must ensure documentation of decision logic and an audit trail; if we can't explain declines or automated approvals, we expose the bank. I want a request for immediate vintage analysis and the remediation plan if deterioration is observed.",
+    "ground_truth": {
+      "redundancy": 0.22,
+      "focus": 0.9,
+      "importance": 0.82,
+      "expertise": 0.86,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 5,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 4,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "Anita makes a strong point and I don't want to dismiss the risk angle, but we should balance caution with encouragement. We've seen many customers embrace convenience — that's partly the bank's duty to deliver. I would suggest we ask management to produce both the vintage stress work Anita requests and a short note on how customer experience initiatives (training, UX fixes) will be sequenced so we don't choke off growth while tightening controls. We need both papers on the table at the next meeting so the board can reconcile growth and prudence.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.52,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.12,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 5,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll be direct. Anita's right to ask for vintage-by-risk-band analysis — but let's be precise about deliverables. I want a dashboard within five working days that shows cohort-funded conversion, 30/60/90 delinquency by risk bucket, stress-case loss rates, and a reconciliation between model scorebands and actual performance. If management proposes any temporary gating on approvals, show the incremental impact on volumes and unit economics so we can decide trade-offs. No high-level slides — give us the data tables and the assumptions behind the stress scenarios.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 6,
+    "speaker": "Dr. Melissa Chong",
+    "content": "To add to Amir, please include model diagnostics in that dashboard: population stability index by cohort, score distribution shifts, PSI/KS changes, and false accept/reject rates by segment. We should also surface feature drift and a simple counterfactual — i.e. how many loans approved today would have been rejected under last-quarter thresholds. If we are considering pauses on automated approvals, run a quick simulation of the change in precision/recall and customer impact. And, importantly, attach the explainability logs for a random sample of approvals and declines so the audit team can validate decision logic.",
+    "ground_truth": {
+      "redundancy": 0.15,
+      "focus": 0.97,
+      "importance": 0.92,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.28,
+      "topics_discussed": [
+        "AI and Digital Transformation"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 7,
+    "speaker": "Anita Fernandez",
+    "content": "I appreciate the technical asks, but I'm not satisfied with simulations alone — we need immediate containment where risk is concentrated. My instruction to management is: identify the top three segments by deterioration risk and suspend automatic approvals for those groups until a remediation plan is in place. Initiate manual review for exceptions and produce an audit trail of every override in the last 60 days. If management resists, I want the CRO and Head of Model Risk here next week to explain why continued automated approvals are safe. We cannot let speed trump prudence.",
+    "ground_truth": {
+      "redundancy": 0.25,
+      "focus": 0.92,
+      "importance": 0.94,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.55,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 8,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "If I may, Anita makes an important point about containment, but I worry about an abrupt halt. We should be careful not to spook the market or our customers. Perhaps a middle path: temporary tightening of thresholds for the highest-risk cohorts, paired with a communication plan and extra support from relationship managers. Ask management for a short paper — two pages — that shows the customer experience impact plus a lined-up set of manual-review resources. That way we act prudently but avoid unnecessary disruption to genuine customers and the sales channel.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.6,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.18,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 9,
+    "speaker": "Rajesh Nair",
+    "content": "Just to add — and sorry if I'm repeating — whenever we talk about pausing approvals or tightening, think about the people side. Front-line teams will need scripts, training and FAQs immediately; otherwise they'll mishandle calls and our NPS will tank. Also, if we're tightening for some segments, let's draft a customer-facing note about responsible lending so it reads like protection, not punishment. I'm a bit worried we keep jumping between data and people without tying them together — we need both the dashboard and the comms/training plan in parallel.",
+    "ground_truth": {
+      "redundancy": 0.78,
+      "focus": 0.45,
+      "importance": 0.28,
+      "expertise": 0.38,
+      "triggered_sentiment": 0.04,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 2,
+      "expertise": 3,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 10,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll keep this short and operational. Anita's containment ask is reasonable, but do it with numbers not headlines. Management should deliver, within five working days: (1) a cohort dashboard with funded conversions and 30/60/90 delinquency by risk band, (2) a stress-case P&L showing 50–100bps shock impacts on loss provisioning and unit economics, (3) a run-rate estimate of manual-review capacity required if we suspend automated approvals for specified segments, and (4) a one-page reconciliation of assumptions used in the model-stress versus the balance-sheet stress. If management proposes gating, show the volume and margin delta by week. I want the CRO and Head of Model Risk to sign off on the dashboard before it's circulated to the board.",
+    "ground_truth": {
+      "redundancy": 0.2,
+      "focus": 0.95,
+      "importance": 0.88,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.25,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 11,
+    "speaker": "Dr. Melissa Chong",
+    "content": "Agree with Amir — and add the model telemetry we need embedded in that deliverable. Include PSI/KS by cohort, feature-drift indicators, confusion-matrix metrics (precision/recall) by segment, and a counterfactual run showing how prior thresholds would have changed today’s approvals. Attach explainability logs for a random 200-sample of approvals/declines and a brief note on any data-source changes in the last quarter. If we are to pause automation for cohorts, run a quick simulation showing change in false-accept/false-reject rates and customer impact so the board can judge the trade-off.",
+    "ground_truth": {
+      "redundancy": 0.18,
+      "focus": 0.97,
+      "importance": 0.9,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.3,
+      "topics_discussed": [
+        "AI and Digital Transformation"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 12,
+    "speaker": "Anita Fernandez",
+    "content": "I appreciate the technical detail, but let me be blunt: simulations and dashboards are necessary but insufficient if deterioration is real. My firm instruction remains — identify the top three cohorts by deterioration risk and immediately suspend automated approvals for those cohorts. Move those applications to manual review, implement daily exception logging, and produce a forensics pack on all overrides in the last 60 days. If management cannot execute that within 48 hours, I want the CRO and Head of Model Risk to explain to the board why continued automation is tolerable. This is about protecting depositors and meeting regulatory obligations — speed cannot override safety.",
+    "ground_truth": {
+      "redundancy": 0.3,
+      "focus": 0.92,
+      "importance": 0.94,
+      "expertise": 0.92,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": -3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 13,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "Anita, I respect your urgency, but I worry an abrupt suspension will harm genuine customers and create unnecessary reputational noise. Could we consider a phased tightening of thresholds for the highest-risk cohorts instead of an immediate blanket pause? Pair any tightening with a short customer-communication plan and extra frontline support so we don't push people into confusion. Ask management for a two-page note that sets out a phased action plan, the operational resourcing required, and a comms script for relationship managers. That keeps us prudent while protecting client experience.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.6,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.18,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 14,
+    "speaker": "Rajesh Nair",
+    "content": "Just to echo the people angle — and sorry if this repeats — whatever technical route we take, front-line teams need immediate help. If we do manual reviews or tighten thresholds, give RM and contact-centre teams standard scripts, an FAQs pack, a short e-learning module and a hotline to escalate tricky cases. Measure NPS and call-handling times daily while the changes are in effect so we can spot service drop-offs. Also, a short customer note on our commitment to responsible lending will frame this as protection rather than penalty, which helps goodwill.",
+    "ground_truth": {
+      "redundancy": 0.8,
+      "focus": 0.4,
+      "importance": 0.3,
+      "expertise": 0.45,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 15,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "I appreciate the concern, Anita, but I worry an immediate blanket suspension will do more harm than good. Customers and channels will be confused and we could create reputational noise. I'd urge a phased approach: tighten thresholds for the highest-risk slices today, stand up manual-review capacity for the very worst cohorts, and keep a short, clear communication script for RMs. Ask management for a two-page phased action plan in 48 hours that shows operational resourcing, customer-impact metrics and a comms draft. That way we act prudently without paralysing genuine customers.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.58,
+      "importance": 0.6,
+      "expertise": 0.55,
+      "triggered_sentiment": -0.35,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 5,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 4,
+      "triggered_sentiment": -3,
+      "topics_discussed": [
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 16,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I have to push back on the phased-only view. Phasing risks ongoing exposure while we agree on words. For the top-three deteriorating cohorts we should instantiate an immediate manual-review queue and surface explainability logs for a random sample so the audit and CRO teams can validate decisions in real time. We can run a customer-impact simulation in parallel, but containment should not wait. Also, include model-telemetry in the deliverable: PSI shifts, false-accept/reject deltas and a counterfactual on prior thresholds. If management can't spin up manual review within 24–48 hours, that's an escalation to the CRO and Head of Model Risk.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.94,
+      "triggered_sentiment": 0.32,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 5,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 17,
+    "speaker": "Dato' Amir Rahman",
+    "content": "Let's be pragmatic: do both containment and calibrated mitigation. Management must, within 48 hours, (1) identify the top-three cohorts by deterioration and move those into manual review, (2) show the run-rate of manual-review capacity required and who will resource it, (3) provide a quick P&L impact of the gating on volumes and unit economics, and (4) attach explainability logs and cohort-level PSI/K S metrics. CRO and Head of Model Risk must sign off on the operational plan before it's enacted. If manual capacity is constrained, show a phased tightening for the adjacent cohorts with clear volume/margin trade-offs.",
+    "ground_truth": {
+      "redundancy": 0.14,
+      "focus": 0.93,
+      "importance": 0.88,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.22,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 18,
+    "speaker": "Rajesh Nair",
+    "content": "I totally agree with doing the containment but just want to flag the human side \u000200%. If we're moving to manual review or changing thresholds, please give RMs and contact-centre staff immediate scripts, a one-page FAQ, a 20-minute e-learning module and an escalation hotline. Measure NPS, call-handling times and override rates daily while this is in effect. Also watch staff morale \u000210\u000b\u000b\u000210\u000b\u000b\u000210\u000b\u000b\u000b\u000b\u000b\u000b — we don't want well-intentioned teams to mishandle customers because they weren't briefed.",
+    "ground_truth": {
+      "redundancy": 0.78,
+      "focus": 0.45,
+      "importance": 0.3,
+      "expertise": 0.42,
+      "triggered_sentiment": 0.06,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 1,
+      "expertise": 4,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 19,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be unequivocal: phased niceties are fine in theory but not when deterioration is evident. I want automated approvals for the identified top-three cohorts suspended immediately and those applications moved to manual review. Implement daily exception logs, deliver a forensics pack on overrides for the last 60 days, and have the CRO and Head of Model Risk in front of the board within 24 hours if this is not executed. Protecting depositors and our capital is non-negotiable \u000210\u000b\u000b\u000210\u000b\u000b\u000b\u000b\u000b\u000b.",
+    "ground_truth": {
+      "redundancy": 0.3,
+      "focus": 0.94,
+      "importance": 0.95,
+      "expertise": 0.92,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    },
+    "predicted": {
+      "redundancy": 3,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Assessment of new digital credit platform performance and client adoption"
+    }
+  },
+  {
+    "idx": 20,
+    "speaker": "Dato' Amir Rahman",
+    "content": "Before we move on from the credit platform, let's pivot to cyber readiness. We need a concise, metric-led briefing: mean time to detect (MTTD), mean time to respond (MTTR), incident counts and severity trend over the last 12 months, open high/critical vulnerabilities and their patch cadence, phishing click rates, SOC coverage hours and escalation SLAs, and the status of recent penetration tests and remediation. Management should also produce the current incident response runbook, the chain of command for escalation (including who signs off on customer notifications), and RTO/RPO for critical systems. I want this package in five working days and the CISO plus Head of IT on the call to walk the board through any gaps and a remediation timeline. If there are unresolved critical CVEs older than 30 days, explain why and who is accountable.",
+    "ground_truth": {
+      "redundancy": 0.05,
+      "focus": 0.94,
+      "importance": 0.9,
+      "expertise": 0.88,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 0,
+      "focus": 4,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 21,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I'll pick up from Amir with the technical visibility we need. Beyond the operational KPIs, show telemetry density: what percentage of assets emit EDR/agent telemetry, log retention windows and integrity checks, alert-to-incident conversion rates, and the false-positive rate for automated detections. For AI-driven detection, provide model performance (precision/recall), drift indicators, and an adversarial-robustness note — have we tested for evasion tactics? Also include SOAR playbook coverage, time to escalate to human analyst, and recent results from purple-team exercises. If we rely on vendor ML models or threat feeds, disclose latency and blind spots so the board can judge residual risk.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.96,
+      "importance": 0.88,
+      "expertise": 0.93,
+      "triggered_sentiment": 0.28,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 22,
+    "speaker": "Anita Fernandez",
+    "content": "I need to be very clear and direct: compliance and evidence preservation cannot be an afterthought. The board must see the incident notification timelines to regulators and customers, DPIA status for customer data flows, and the legal forensics playbook. Provide counts of unresolved high/critical vulnerabilities older than 30 days, details of any third‑party integrations with elevated privileges, and whether incident logs are retained in tamper-proof storage for the legally required period. If we cannot produce an auditable trail within 72 hours, that is a regulatory red flag — I expect the CISO and General Counsel to present a remediation plan within 72 hours. Also, disclose cyber insurance coverage limits and any exclusions that would affect customer remediation.",
+    "ground_truth": {
+      "redundancy": 0.2,
+      "focus": 0.9,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.5,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 23,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "I agree with the urgency but want to stress the human and reputational side. When we tighten controls or run incident drills, leadership must be visible — a short note to customers and staff explaining what we are doing reassures people. Training and clear scripts for the contact centre are essential so service doesn't suffer during containment. Could management include a two‑page summary for the board that balances the technical gaps Anita and Melissa have described with the customer communications and leadership actions we'll take? That keeps the message steady and avoids alarming customers unnecessarily.",
+    "ground_truth": {
+      "redundancy": 0.5,
+      "focus": 0.6,
+      "importance": 0.55,
+      "expertise": 0.5,
+      "triggered_sentiment": 0.15,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 24,
+    "speaker": "Rajesh Nair",
+    "content": "Just to add — and forgive me if I'm repeating some of this — the people piece is huge here. Phishing simulations, mandatory short trainings, leaderboards for safe behaviour, bite‑sized refreshers for RMs and contact-centre staff, and an easy escalation hotline will make a real difference. If we're asking for daily logs and tighter controls, we must also give staff scripts and quick FAQs so they don't falter on the front line. Also suggest quarterly town halls with the CISO and a short e‑learning module tied to performance goals — that keeps cyber hygiene front of mind rather than a one‑off task.",
+    "ground_truth": {
+      "redundancy": 0.85,
+      "focus": 0.35,
+      "importance": 0.25,
+      "expertise": 0.4,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 25,
+    "speaker": "Dr. Melissa Chong",
+    "content": "A couple of technical asks to make the board's review actionable: produce asset-coverage metrics (what percent of endpoints/servers have EDR/agents and telemetry), log-retention windows and proof of integrity, alert-to-incident conversion rates and false-positive ratios for automated detection, plus model performance for any ML detectors (precision/recall, drift indicators). Include results from recent purple-team/red-team exercises and an adversarial-robustness note — have we tested evasion and poisoning scenarios? If third-party ML or threat feeds are used, disclose latency, blind spots and SLA terms. Finally, propose a two-week tabletop schedule to validate the runbook end-to-end with cross-functional attendees.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.96,
+      "importance": 0.88,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.28,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 26,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be direct: technical telemetry is useful but compliance and evidentiary controls are non-negotiable. I want a clear timeline for regulator and customer notifications, the DPIA status for affected data flows, and confirmation that incident logs are preserved in tamper-proof storage for the legally required retention period. Provide a list of unresolved high/critical CVEs older than 30 days with remediation owners and due dates — if any lack justification, explain who authorised the delay. Produce vendor integration inventories (elevated privileges) and contract clauses around breach notification and indemnities. If we cannot get this evidence within 72 hours, I expect the CISO and General Counsel before the board to explain why. This isn't optional — it's about legal exposure and depositor protection.",
+    "ground_truth": {
+      "redundancy": 0.18,
+      "focus": 0.94,
+      "importance": 0.92,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.56,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 27,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "Anita, I respect the urgency, but I worry about the reputational impact of an uncompromising stance. If we publish missing controls or escalate publicly before fixes, customers and markets could be alarmed. I would push for a balanced approach: insist on the evidence Anita requests, but pair it with a short customer/staff communication plan and visible leadership actions so we don't spook people. Ask management for a two-page board paper that shows the technical gaps plus a communications script and frontline scripts for contact-centre staff. That way we act decisively but keep customers reassured.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.62,
+      "importance": 0.58,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.14,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 28,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll be pragmatic: combine Anita's compliance demands with Raymond's comms discipline. Management must deliver, within five working days: MTTD and MTTR trends, counts and ages of open high/critical CVEs (flag >30 days), SOC coverage hours and escalation SLAs, RTO/RPO for critical systems, the incident response runbook with chain-of-command and notification thresholds, and the legal-forensics playbook including log-preservation proof. CISO and General Counsel must sign the packet and present the remediation timeline. For any CVE >30 days, name the accountable owner, root cause and corrective date. Also schedule the tabletop Melissa suggested and include checkpoints for the board to track progress.",
+    "ground_truth": {
+      "redundancy": 0.08,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.88,
+      "triggered_sentiment": 0.22,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 29,
+    "speaker": "Rajesh Nair",
+    "content": "I just want to flag the people side again \u0012 this is where things fall over. While you gather logs and CVE lists, please give frontline staff short scripts, an FAQ one-pager, a 20-minute refresher e-learning and an escalation hotline. Run phishing refreshers and encourage visible leadership town-halls with the CISO so teams feel supported. Measure call-handling times, escalation volumes and staff morale daily while fixes are underway \u0012 without that, the technical fixes won't land smoothly and customers will feel the pain.",
+    "ground_truth": {
+      "redundancy": 0.8,
+      "focus": 0.4,
+      "importance": 0.3,
+      "expertise": 0.45,
+      "triggered_sentiment": 0.06,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of cybersecurity readiness and incident response improvements"
+    }
+  },
+  {
+    "idx": 30,
+    "speaker": "Dr. Melissa Chong",
+    "content": "On the fraud-detection pilot, please give us the concrete model and business metrics: precision/recall by fraud type, ROC/AUC, alert-to-true-fraud conversion, and the operational uplift versus the rules baseline. Show latency (time-to-detect) and throughput under peak loads, plus false-positive rates and the downstream customer-impact measures (number of legitimate accounts flagged, time to remediation). I also want telemetry on model drift and any adversarial tests you ran; if vendors supply threat feeds or models, disclose blind spots and update cadence. Finally, attach the A/B test design and the statistical confidence intervals so we can judge whether the pilot result is signal or noise.",
+    "ground_truth": {
+      "redundancy": 0.18,
+      "focus": 0.96,
+      "importance": 0.92,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.32,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 0,
+      "focus": 3,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 31,
+    "speaker": "Anita Fernandez",
+    "content": "I need to be blunt: high detection rates mean nothing if we can't explain decisions or if customers' rights are compromised. Produce a full audit trail for every automated block in the pilot, the DPIA for data used, bias tests by protected attribute where applicable, and the legal rationale for automated account actions. We must see thresholds for automatic blocking versus manual review, a documented kill-switch and escalation path, and contractual indemnities for any third-party models. If any automated action caused customer loss in the pilot, I expect an incident pack with remediation steps and who authorised the rule/model — this is non-negotiable from a compliance perspective.",
+    "ground_truth": {
+      "redundancy": 0.22,
+      "focus": 0.9,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.45,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 32,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "Anita, I respect your firmness, but I'm concerned an uncompromising list of demands will stall useful tooling. We should absolutely have auditability and a kill-switch, but let's be practical: insist on explainability for automated blocks and a clear manual-review fallback, while allowing the pilot to continue under tight guardrails. Also ask management for a two-page customer-communications script and a short training for frontline on handling false-positives so we don't frighten genuine customers. That keeps us compliant without throttling improvements that reduce fraud losses.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.55,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.14,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 33,
+    "speaker": "Dato' Amir Rahman",
+    "content": "Be pragmatic and metric-led. Management should, within five working days, deliver: (1) confusion matrices by fraud class and segment, (2) cost-benefit analysis showing fraud losses avoided vs. customer remediation costs from false-positives, (3) run-rate manual-review capacity required if we escalate blocks to humans, and (4) response SLAs — e.g. time to unblock legitimate accounts. Require the Head of Fraud Ops and Head of Model Risk to sign the packet and confirm there is a kill-switch and an independent validation report. If the pilot relies on third-party models, show the vendor SLA for model updates and liability clauses.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.94,
+      "importance": 0.9,
+      "expertise": 0.88,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 34,
+    "speaker": "Rajesh Nair",
+    "content": "If I can add — and sorry if I'm repeating — while you sort the tech and compliance, let's not forget the human touch. Frontline teams will be inundated with upset customers if accounts are blocked; give them scripts, quick decision trees and a hotline to escalate urgent unblocks. Consider a small 'fraud customer care' rota during the pilot to speed remediation so our NPS doesn't take an avoidable hit. Also think about short incentives for fraud-ops staff during the pilot to keep morale high — pilots are busy and people burn out quickly if we don't support them.",
+    "ground_truth": {
+      "redundancy": 0.78,
+      "focus": 0.45,
+      "importance": 0.3,
+      "expertise": 0.45,
+      "triggered_sentiment": 0.06,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 4,
+      "importance": 3,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 35,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "If I may, I understand Anita's caution but we must be mindful of the operational and reputational consequences of an abrupt stop. Insist on explainability and a clear manual-review fallback, yes — but let's also require a short customer-communications script and frontline guidance so genuine customers aren't startled. Ask management for a two-page guardrail plan within 48 hours that sets out: (1) which automated actions are restricted, (2) the manual-review fallback and resourcing, and (3) the comms and RM scripts. That keeps us safe without needlessly throttling a tool that reduces fraud losses.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.62,
+      "importance": 0.55,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.12,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 36,
+    "speaker": "Anita Fernandez",
+    "content": "I must be direct: if the pilot has automated blocks that caused customer harm, we cannot paper-over that with scripts. I want an immediate suspend-or-escalate rule for any automated action that resulted in verified customer loss during the pilot and a full incident pack on those cases. Deliver: (1) audit trail for every automated block in scope, (2) DPIA and bias tests where relevant, (3) the legal rationale for automated account actions, and (4) confirmation of a functioning kill-switch. If management cannot produce this within 48 hours, I expect the Head of Fraud Ops and General Counsel before the board to justify continued automation. This is a legal and depositor-protection issue — non-negotiable.",
+    "ground_truth": {
+      "redundancy": 0.28,
+      "focus": 0.94,
+      "importance": 0.95,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 37,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I appreciate the urgency Anita expresses, but an immediate blanket suspension risks losing signal and delaying improvements. Compromise: for any automated block tied to confirmed customer harm, institute an immediate manual-review queue and surface explainability logs for those cases so compliance can triage. In parallel, mandate an independent model-risk validation and adversarial robustness test within five working days. Require the team to publish confusion matrices by fraud type, the A/B design and confidence intervals, plus a run-rate for manual-review capacity if we escalate blocks to humans. That lets us contain harm while preserving the pilot's learning.",
+    "ground_truth": {
+      "redundancy": 0.14,
+      "focus": 0.97,
+      "importance": 0.9,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.25,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 38,
+    "speaker": "Dato' Amir Rahman",
+    "content": "Let's be pragmatic and decisive. Management must, within five working days, deliver: (1) a list of any automated blocks that led to verified customer loss with full audit trails, (2) confusion matrices by fraud class and impact-cost analysis (fraud avoided versus remediation cost), (3) a manual-review run-rate and who will resource it if we escalate, and (4) confirmation of a kill-switch and an independent validation report. Head of Fraud Ops and Head of Model Risk must sign off on the packet. If any vendor model is used, attach the SLA and liability clauses. That gives us facts to act on and avoids posturing.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.88,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "Risk Management",
+        "AI and Digital Transformation"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 39,
+    "speaker": "Rajesh Nair",
+    "content": "Sorry if I'm repeating myself, but whichever path we take please prioritise the people side. If we move to more manual reviews or put holds on accounts, frontline teams need immediate scripts, an FAQ one-pager, a brief e-learning refresher and a dedicated hotline to speed unblocks. Consider a small 'fraud customer care' rota during the transition so angry customers get quick remediation and our NPS doesn't suffer. Also keep an eye on staff workload and morale \u001a pilots burn people out if we don't support them with short incentives or extra headcount temporarily.",
+    "ground_truth": {
+      "redundancy": 0.82,
+      "focus": 0.42,
+      "importance": 0.32,
+      "expertise": 0.45,
+      "triggered_sentiment": 0.06,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 4,
+      "importance": 2,
+      "expertise": 3,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 40,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll be brief and operational. Management must deliver, within 48 hours, (1) a definitive list of automated blocks that resulted in verified customer harm with loss quantum and timestamps, (2) the decision rule that triggered each block (model score, rule, threshold), and (3) an immediate remediation and remediation-cost estimate per case. In parallel, within five working days produce: confusion matrices by fraud class, A/B confidence intervals, an independent validation report and a one‑page customer-remediation SLA (time to unblock, compensation triggers). Head of Fraud Ops and General Counsel must sign off the 48‑hour list before any further automated actions are resumed.",
+    "ground_truth": {
+      "redundancy": 0.08,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 41,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be unequivocal: where automated action caused customer loss we must stop it now. Any automated block tied to confirmed financial harm or irreversible account impact is to be suspended immediately and routed to manual review. Provide the forensic pack on those cases within 24 hours, including full audit trails and the authorisation chain for the rule/model. If management cannot execute that suspension within 24 hours, I expect the Head of Fraud Ops, CRO and General Counsel before the board to explain why we are tolerating ongoing automation that has demonstrable harm. This is about depositor protection and legal exposure \u000210.",
+    "ground_truth": {
+      "redundancy": 0.3,
+      "focus": 0.96,
+      "importance": 0.95,
+      "expertise": 0.92,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 42,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I share Anita's urgency on harmful cases but caution against a blanket shutdown that loses operational learning. Practical compromise: immediately route any case with confirmed customer loss into a manual-review queue and surface the explainability logs for those samples so compliance can triage. Simultaneously, run an accelerated independent model-risk validation and adversarial-robustness test (poisoning/evasion) within five working days. Define a quantitative hold threshold (e.g. verified net customer loss > X or >Y confirmed incidents) so actions are consistent and defensible. Also test the kill-switch end-to-end in a staged tabletop this week.",
+    "ground_truth": {
+      "redundancy": 0.15,
+      "focus": 0.97,
+      "importance": 0.9,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.28,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 43,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "I respect the hard line Anita takes and Melissa's measured path. My concern is reputational fallout if we act abruptly. Please ensure any immediate suspensions are accompanied by a short customer-communication script and frontline guidance so genuine customers aren't alarmed. Ask management to provide, within 48 hours, a two-page guardrail note: which automated actions are paused, the manual-review fallback and resourcing, and the RM/contact-centre script for handling upset customers. Visible leadership messages will help steady markets and clients while we fix the technical issues.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.55,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.12,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 44,
+    "speaker": "Rajesh Nair",
+    "content": "Sorry if I'm repeating but I must flag the human side again. If we route blocks to manual review or suspend automation, front-line teams will be flooded with calls and angry customers. Give RMs and contact-centre staff immediate scripts, a one-page FAQ, a 20-minute refresher e-learning and a dedicated escalation hotline. Consider a temporary 'fraud customer care' rota during this period to speed unblocks and protect NPS. Also track staff workload and morale daily so we don't create burnout while we fix the tech problems.",
+    "ground_truth": {
+      "redundancy": 0.82,
+      "focus": 0.42,
+      "importance": 0.3,
+      "expertise": 0.42,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture",
+        "AI and Digital Transformation"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 4,
+      "importance": 3,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Risk Management"
+      ],
+      "agenda": "Evaluation of AI-driven fraud detection pilot results"
+    }
+  },
+  {
+    "idx": 45,
+    "speaker": "Rajesh Nair",
+    "content": "If I may jump in — and sorry if this echoes what we've said before — the people side will make or break our disclosures. We need training for reporting teams, short how-to guides for branch staff who collect customer-level data, and a small centre of excellence to field questions during the first two reporting cycles. Also consider a communications pack for customers and investors explaining why we're aligning to ISSB/TCFD — plain language, FAQs, and a short video. My worry is we get the technical mapping right but forget the rollout to the people who actually gather the inputs. So yes, please include an immediate training plan, quick reference cards for data collectors, and a simple NPS-style pulse for staff confidence in the new disclosures.",
+    "ground_truth": {
+      "redundancy": 0.78,
+      "focus": 0.42,
+      "importance": 0.28,
+      "expertise": 0.45,
+      "triggered_sentiment": 0.06,
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 2,
+      "importance": 2,
+      "expertise": 3,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    }
+  },
+  {
+    "idx": 46,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I'll be specific: management should produce a framework-mapping table that aligns our current metrics to TCFD, ISSB/IFRS S2 and SASB — include where we already comply, where we partially comply, and the exact data gaps. For each gap show required data sources, owners, data lineage (source system → transformation → report), and the level of assurance needed. Where possible, propose automated extraction using NLP/ML for text-heavy supplier disclosures and a reconciliation process to the finance ledger for emissions and financed-emissions. Include double-materiality considerations (impact and financial-materiality) and a proposed assurance route (internal vs. external). Finally, tag each line with effort estimate and timeline so the board can prioritise what to pursue this year versus next.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.96,
+      "importance": 0.9,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.32,
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "AI and Digital Transformation"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 5,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    }
+  },
+  {
+    "idx": 47,
+    "speaker": "Anita Fernandez",
+    "content": "I agree with the mapping but I need to be unequivocal: disclosure without independent assurance is a regulatory and reputational risk. The board must see a plan to obtain third-party limited assurance on financial-impact metrics within the next reporting cycle and a roadmap to reasonable assurance for core climate metrics within 24 months. Provide the DPIAs for supplier and customer data flows, the contractual levers to obtain emissions data from counterparties, and a legal assessment of any green-claims exposure. Also name the accountable executive for each material metric and set hard delivery dates — no vague 'we'll try'. If management can't commit to third-party assurance timelines, explain why to the board and show compensating controls.",
+    "ground_truth": {
+      "redundancy": 0.2,
+      "focus": 0.94,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.5,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    }
+  },
+  {
+    "idx": 48,
+    "speaker": "Dato' Amir Rahman",
+    "content": "Let's be pragmatic and give the board a usable product. I want, within ten working days: (1) a one-page matrix mapping our current KPIs to TCFD/ISSB/SASB with a simple red/amber/green status; (2) for each red/amber item, the data source, owner, and data-lineage diagram; (3) a high-level cost/benefit and risk assessment showing where external assurance materially reduces legal or capital risk; and (4) recommended governance changes — who signs off monthly on the feed into the disclosures (CFO, Head of Sustainability) and what committee oversight looks like. If third-party assurance is recommended, include estimated vendor scope and cost bands. I want the CFO and Head of Sustainability to sign the deliverable before it goes to the board.",
+    "ground_truth": {
+      "redundancy": 0.14,
+      "focus": 0.94,
+      "importance": 0.88,
+      "expertise": 0.88,
+      "triggered_sentiment": 0.18,
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "Risk Management",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Sustainability and ESG"
+      ],
+      "agenda": "Discussion on aligning sustainability disclosures with global frameworks"
+    }
+  },
+  {
+    "idx": 49,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "If I may nudge us toward leadership, please remember to weave sustainability into succession planning. It's not just a reporting exercise — future leaders must understand climate risk, stakeholder expectations and how to communicate these topics. I'd like management to include sustainability competency criteria in the next iteration of succession manuals and a short development module for senior execs — two\rays, practical case studies, and a town-hall where the incoming cohort presents how they'd respond to a sustainability-related shock. Also a brief comms note so the market sees we're building capacity at the top rather than treating sustainability as a separate box to tick.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.55,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.12,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 0,
+      "focus": 3,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 50,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll be pragmatic and set clear deliverables. Produce a one-page competency matrix for each critical executive role within ten working days: list required technical skills (digital, climate risk, regulatory), leadership behaviours, bench strength (number of ready-now/ready-in-12/ready-in-24), and a 9-box talent distribution for senior managers. Include time-to-fill estimates for each role and the development gaps for internal candidates with proposed interventions (rotations, external hires, stretch assignments). CFO and CHRO should sign this off — I want numbers, not narrative, so we can judge whether succession is real or aspirational.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 51,
+    "speaker": "Dr. Melissa Chong",
+    "content": "To build on Amir, emphasise digital and data fluency in the competency matrix. Require short micro-credentials in AI governance, data ethics and digital product strategy for all succession candidates — these can be online modules with a formal assessment. Also propose rotational secondments into analytics, cyber and sustainability teams so senior leaders get experiential exposure. Finally, include a simulation-based assessment for CEO/CRO candidates that tests decision-making on a digital-credit shock and a cyber incident; this differentiates theoretical knowledge from applied judgement.",
+    "ground_truth": {
+      "redundancy": 0.18,
+      "focus": 0.93,
+      "importance": 0.88,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.32,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 52,
+    "speaker": "Anita Fernandez",
+    "content": "I need to be blunt: while skills and rotations are useful, the board must see hard assurance on regulatory competence. For any successor to CFO, CRO or Head of Compliance, require documented evidence of regulatory engagement experience and a passed scenario-based regulatory simulation. Set non-negotiable timelines: if an internal candidate cannot meet the minimum competence within 12 months, commit to an external search. Also link succession sign-off to a compliance-readiness certificate from the General Counsel or Head of Compliance — no hand-waving on this front.",
+    "ground_truth": {
+      "redundancy": 0.25,
+      "focus": 0.9,
+      "importance": 0.94,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.5,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 5,
+      "topics_discussed": [
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 53,
+    "speaker": "Rajesh Nair",
+    "content": "Sorry if I'm repeating but the human side matters hugely here. Alongside matrices and simulations, let's set up mentorship circles, an internal leadership residency where high-potential people spend three months in a customer-facing role, and a buddying system with external mentors. Also run short leadership town-halls so aspiring leaders present their view on sustainability and culture \u001a that builds visibility. We should measure development progress by pulse surveys and a simple readiness NPS so we don't rely only on HR spreadsheets.",
+    "ground_truth": {
+      "redundancy": 0.82,
+      "focus": 0.45,
+      "importance": 0.35,
+      "expertise": 0.42,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 54,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "I agree with the mix of hard and soft measures. Whatever we decide, ensure leadership is visible: a short leadership development showcase where candidates present a response to a sustainability shock and a Q&A with the board will reassure stakeholders. Also keep employee communications tight so staff see this as capacity-building rather than top-team replacement. A two-page communications plan for staff and investors alongside Amir's competency pack would be helpful \u001a simple messages, timelines and who speaks publicly.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.6,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.15,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 3,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 55,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll keep this short and operational. Produce the one‑page competency matrices I requested within ten working days — for each critical role show required technical skills (digital/data/climate/regulatory), leadership behaviours, bench strength (ready‑now/ready‑in‑12/ready‑in‑24) and a 9‑box distribution. For each internal candidate list gap actions with owners and timelines (rotations, external courses, assessed stretch assignments). Require CHRO and CFO sign‑off and a Compliance certificate from Head of Compliance on regulatory readiness for any successor to CRO/CFO/Head of Compliance. Finally, include a clear trigger: if a candidate cannot evidence the minimum competence in 12 months, initiate an external search and show time‑to‑hire estimates and budget. Numbers, owners and dates — no vague wording.",
+    "ground_truth": {
+      "redundancy": 0.1,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 5,
+      "triggered_sentiment": 5,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 56,
+    "speaker": "Dr. Melissa Chong",
+    "content": "To add: weave digital and data fluency into every succession file. Require short, assessed micro‑credentials in AI governance, data ethics and digital product strategy for all succession candidates and count completions as part of readiness. Mandate rotational secondments (three months) into analytics, cyber or sustainability teams and include a measurable KPI: number of rotation hours completed. Build a simulation‑based assessment for senior roles (digital‑credit shock + cyber incident) and capture decision logs so we can compare applied judgement across candidates. Also include simple digital KPIs in the matrix — for example, % of strategic decisions in the last 12 months informed by data and number of vendor/tech engagements led.",
+    "ground_truth": {
+      "redundancy": 0.18,
+      "focus": 0.92,
+      "importance": 0.85,
+      "expertise": 0.94,
+      "triggered_sentiment": 0.25,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 57,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be clear and blunt: competence without documented regulatory experience is unacceptable for the critical risk and finance roles. For any successor to CFO, CRO or Head of Compliance I want a passed, scenario‑based regulatory simulation and documented evidence of engagement with regulators on material matters. Set a non‑negotiable 12‑month window for internal candidates to reach this standard; if they cannot, proceed to external search immediately. Require General Counsel or Head of Compliance to sign a compliance‑readiness certificate for each candidate. This is about depositor protection and avoiding later remediation — we cannot tolerate 'we'll try' answers on this.",
+    "ground_truth": {
+      "redundancy": 0.3,
+      "focus": 0.96,
+      "importance": 0.94,
+      "expertise": 0.9,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 58,
+    "speaker": "Rajesh Nair",
+    "content": "If I can chip in — and sorry if I'm repeating — please don't forget the people and visibility stuff. Alongside the matrices, set up mentorship circles, internal leadership residencies where high potentials spend a few months in a customer‑facing role, and buddying with external mentors. Run short town‑halls so candidates present a sustainability or culture response — that builds visibility and helps staff feel involved. Also track readiness with a short pulse survey and an internal 'readiness NPS' so we see sentiment, not just HR numbers. These soft supports make the hard plans land.",
+    "ground_truth": {
+      "redundancy": 0.8,
+      "focus": 0.45,
+      "importance": 0.3,
+      "expertise": 0.42,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 59,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "I agree with the mix of hard gating and soft development — but please package it for the market and staff. Ask management for a two‑page communications plan alongside Amir's deliverable: simple messages for investors and staff, timings, and who will speak publicly. Also schedule a visible leadership showcase where shortlisted candidates present a response to a sustainability or digital shock and take Q&A from the board — that reassures stakeholders. Keep the external search trigger clear and public internally so people understand this is capacity building, not covert replacement.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.55,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.15,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 60,
+    "speaker": "Dr. Melissa Chong",
+    "content": "A few practical points to operationalise Amir's matrix: define three assessed micro-credentials (AI governance, data ethics, digital product strategy) with pass/fail rubrics and a minimum completion threshold for readiness. For the simulation-based assessment, standardise scenarios (digital-credit shock; cyber incident; climate-impact stress) and a common scoring framework so we can compare candidates quantitatively — decision timeliness, stakeholder communication, and remediation plan quality. Require decision logs (time-stamped rationales) for each simulation and count rotation hours completed as a numeric KPI. Finally, stand up an LMS tracker and ask HR to feed completion percentages into the one-page matrices before the board deadline.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.32,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 5,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 61,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll be short: agree the micro-credentials and simulations, but make this actionable with owners and dates. CHRO to deliver updated one-page competency matrices in ten working days, with named owners for each gap action and time-to-complete estimates. Require Compliance certificate for any successor to CFO/CRO/Head of Compliance and a trigger: if an internal candidate can't evidence required competence in 12 months, commence external search with time-to-hire and budgeted cost. Board wants numbers and owners \u001a not aspirational language.",
+    "ground_truth": {
+      "redundancy": 0.1,
+      "focus": 0.94,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Risk Management",
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 62,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be plain: competence without documented regulatory engagement is unacceptable for critical roles. I insist that any promoted candidate for CFO, CRO or Head of Compliance must pass a scenario-based regulatory simulation and produce evidence of regulator-facing engagement on material issues. If HR cannot present a signed compliance-readiness certificate within the 12-month window then we start an external search immediately. This is non-negotiable \u001a this board will not rubber-stamp promotions that leave us exposed to regulatory remediation.",
+    "ground_truth": {
+      "redundancy": 0.28,
+      "focus": 0.95,
+      "importance": 0.94,
+      "expertise": 0.92,
+      "triggered_sentiment": -0.6,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 5,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 63,
+    "speaker": "Rajesh Nair",
+    "content": "Sorry if I'm repeating, but please don't forget the visibility and people supports while we tighten gates. Mentorship circles, short residencies in customer-facing roles, buddying with external mentors, and monthly town-halls where candidates present a sustainability response will help staff buy-in. Also track readiness with a quick pulse survey or 'readiness NPS' and include short leaderboards or recognition for those completing micro-credentials \u001a small incentives keep momentum and morale high while the heavy lifting happens.",
+    "ground_truth": {
+      "redundancy": 0.8,
+      "focus": 0.4,
+      "importance": 0.32,
+      "expertise": 0.42,
+      "triggered_sentiment": 0.06,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 64,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "If I may, I would emphasise packaging this well externally and internally. Alongside the matrices and simulation plans, ask management for a two-page communications note for staff and investors: simple messages, timelines and who will speak. Schedule a visible board-led leadership showcase in six weeks where shortlisted candidates present a sustainability or digital shock response and take Q&A \u001a that will reassure stakeholders that we are building capability, not covertly replacing people.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.6,
+      "importance": 0.6,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.12,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 2,
+      "expertise": 3,
+      "triggered_sentiment": 1,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 65,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll be blunt and operational: CHRO to deliver the one‑page competency matrices in ten working days with named owners for each gap action, realistic time‑to‑complete estimates and budget assumptions for any external hires. For each critical role require a single-line trigger: compliance certificate required, and an explicit external search start date if the internal candidate is not compliant in 12 months. Board review meeting two weeks after delivery to approve the matrices and to decide any external searches. I also want a short set of measurable KPIs per candidate (micro‑credential completions, rotation hours, simulation score) so we can track readiness quantitatively — no more aspirational prose.",
+    "ground_truth": {
+      "redundancy": 0.06,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 66,
+    "speaker": "Dr. Melissa Chong",
+    "content": "Quick technical addendum: agree on three required micro‑credentials (AI governance, data ethics, digital product strategy) with pass/fail rubrics and an LMS tracker that reports completion % to the board weekly. Standardise the simulation scoring rubric now and ask HR to produce a sample scored simulation within seven working days so the board can see the grading logic — decision timeliness, stakeholder comms, remediation plan quality. Also require that rotation hours are logged in a central tracker (numeric KPI) and that one rotation must be into analytics or cyber for every senior finance/risk candidate.",
+    "ground_truth": {
+      "redundancy": 0.16,
+      "focus": 0.93,
+      "importance": 0.86,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.28,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 67,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be unequivocal: all of that is useful but insufficient if regulatory competence is not demonstrable. For any successor to CFO, CRO or Head of Compliance I demand a passed, scenario‑based regulatory simulation and documentary evidence of regulator engagement on material matters — meeting minutes, correspondence or joint actions. Set a hard deadline: produce simulation results and regulator‑engagement evidence within 30 days. If HR cannot present a signed compliance‑readiness certificate within that window, commence an external search immediately. This board will not approve promotions that leave us exposed to regulatory remediation.",
+    "ground_truth": {
+      "redundancy": 0.32,
+      "focus": 0.96,
+      "importance": 0.95,
+      "expertise": 0.92,
+      "triggered_sentiment": -0.55,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 68,
+    "speaker": "Rajesh Nair",
+    "content": "Sorry if I'm repeating but please don't lose the human and visibility side while we tighten gates. Alongside the matrices, set up mentorship circles, short leadership residencies (three months in a customer‑facing role) and buddying with external mentors. Run monthly town‑halls where candidates present a sustainability or culture response — that builds staff confidence. Also use small recognitions and a readiness pulse survey so people see progress, not just HR spreadsheets. These soft supports make the hard gates land without morale fallout.",
+    "ground_truth": {
+      "redundancy": 0.8,
+      "focus": 0.38,
+      "importance": 0.33,
+      "expertise": 0.44,
+      "triggered_sentiment": 0.04,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 3,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 69,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "I concur with the mix of hard gating and soft development. Please prepare the two‑page communications plan Amir requested for investors and staff: simple messages, timelines and spokespeople. Schedule the board‑led leadership showcase in six weeks where shortlisted candidates present a response to a sustainability or digital shock and take Q&A — the board should attend and challenge them. That visible forum reassures stakeholders that we're building capacity rather than covertly replacing people.",
+    "ground_truth": {
+      "redundancy": 0.6,
+      "focus": 0.62,
+      "importance": 0.58,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.14,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 4,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Sustainability and ESG",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 70,
+    "speaker": "Dato' Amir Rahman",
+    "content": "I'll close the loop operationally so there's no ambiguity. CHRO to deliver the one‑page competency matrices in ten working days with named owners for each gap action, time‑to‑complete estimates and budget implications. HR must also provide an LMS tracker showing micro‑credential completion %, rotation hours logged per candidate, and the scored simulation sample within seven working days. Head of Compliance to issue a compliance‑readiness certificate for any successor to CRO/CFO/Head of Compliance; if the certificate cannot be provided within 12 months for an internal candidate, the external search trigger is pulled and we get time‑to‑hire and budget. Board will reconvene two weeks after delivery to approve next steps and confirm the leadership showcase in six weeks. I want sign‑offs from CHRO, CFO and Head of Compliance on the deliverable before circulation to the board.",
+    "ground_truth": {
+      "redundancy": 0.12,
+      "focus": 0.96,
+      "importance": 0.92,
+      "expertise": 0.9,
+      "triggered_sentiment": 0.2,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Regulatory Compliance"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 71,
+    "speaker": "Anita Fernandez",
+    "content": "Let me be blunt: all of that is fine as long as the regulatory proof is not window‑dressing. I want documentary evidence of regulator engagement on material issues within 30 days — meeting minutes, correspondence, or joint action notes — and the scenario simulation passed and submitted in the seven‑day window Amir mentioned. The compliance‑readiness certificate is not optional. If HR cannot produce tangible regulator engagement evidence and a signed certificate for a critical role within the stated timelines, start external search immediately. We will not approve promotions that leave the bank exposed; this is non‑negotiable.",
+    "ground_truth": {
+      "redundancy": 0.28,
+      "focus": 0.95,
+      "importance": 0.95,
+      "expertise": 0.92,
+      "triggered_sentiment": -0.55,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": 5,
+      "expertise": 4,
+      "triggered_sentiment": 3,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Risk Management",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 72,
+    "speaker": "Dr. Melissa Chong",
+    "content": "I support Amir's deadlines and Anita's insistence on compliance — pragmatic plus rigorous. Two operational asks: 1) standardise and publish the simulation scoring rubric today so HR and candidates know the assessment criteria (decision timeliness, stakeholder comms, remediation quality); 2) configure the LMS to push weekly completion reports to the board pack and include an exportable log of rotation hours. For the micro‑credentials, provide pass/fail rubrics and an external assessor for at least one cohort so we avoid internal bias. Share the sample scored simulation with the board as soon as it's available.",
+    "ground_truth": {
+      "redundancy": 0.15,
+      "focus": 0.95,
+      "importance": 0.9,
+      "expertise": 0.95,
+      "triggered_sentiment": 0.3,
+      "topics_discussed": [
+        "AI and Digital Transformation",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": null,
+      "expertise": null,
+      "triggered_sentiment": null,
+      "topics_discussed": [
+        "Regulatory Compliance",
+        "Talent and Culture"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    }
+  },
+  {
+    "idx": 73,
+    "speaker": "Rajesh Nair",
+    "content": "Sorry if I'm repeating myself, but just to flag the human rollout — alongside all these deliverables please include mentorship circles, short leadership residencies (three‑month customer‑facing placements), and a communication pack for staff so people understand this is capability building not replacement. Run monthly town‑halls where candidates present a sustainability or digital shock response and get Q&A, and add a short pulse survey (a 'readiness NPS') so we can monitor sentiment. Also recommend small recognitions for completed micro‑credentials to keep momentum and morale high while HR does the heavy lifting.",
+    "ground_truth": {
+      "redundancy": 0.78,
+      "focus": 0.45,
+      "importance": 0.35,
+      "expertise": 0.42,
+      "triggered_sentiment": 0.05,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "Review of leadership succession and executive development plans"
+    },
+    "predicted": {
+      "redundancy": 1,
+      "focus": 5,
+      "importance": null,
+      "expertise": null,
+      "triggered_sentiment": null,
+      "topics_discussed": null,
+      "agenda": null
+    }
+  },
+  {
+    "idx": 74,
+    "speaker": "Tan Sri Raymond Lee",
+    "content": "Thank you everyone \u00131 for the practical tone and the clear actions. We have timelines and owners; that is what the market and our people need to see. Please ensure the two‑page communications note for staff and investors is ready with the deliverable so messages are consistent. We'll meet in two weeks to review the CHRO packet and again for the leadership showcase in six weeks. With those actions agreed, I move we adjourn \u00131 thanks to management and to the team for staying focused \u00131 meeting closed.",
+    "ground_truth": {
+      "redundancy": 0.5,
+      "focus": 0.6,
+      "importance": 0.6,
+      "expertise": 0.55,
+      "triggered_sentiment": 0.15,
+      "topics_discussed": [
+        "Talent and Culture",
+        "Sustainability and ESG"
+      ],
+      "agenda": "meeting end"
+    },
+    "predicted": {
+      "redundancy": 2,
+      "focus": 5,
+      "importance": null,
+      "expertise": null,
+      "triggered_sentiment": null,
+      "topics_discussed": null,
+      "agenda": null
+    }
+  }
+]
