@@ -1,0 +1,287 @@
+{
+  "boards": {
+    "board_1": [
+      {
+        "name": "Dato' Amir Rahman",
+        "importance_of_contributions": 0.85,
+
+        "focus": 0.9,
+        "redundancy": 0.15,
+        "expertise": 0.88,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.7,
+          "Risk Management": 0.8,
+          "Regulatory Compliance": 0.6,
+          "Sustainability and ESG": 0.5,
+          "Talent and Culture": 0.4
+        },
+        "description": "A former CEO with deep risk management and regulatory experience. Amir is concise and pragmatic, often steering discussions back to measurable outcomes. His interventions tend to anchor debates in operational realities and risk-return trade-offs."
+      },
+      {
+        "name": "Dr. Melissa Chong",
+        "importance_of_contributions": 0.9,
+
+        "focus": 0.7,
+        "redundancy": 0.1,
+        "expertise": 0.9,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.9,
+          "Risk Management": 0.6,
+          "Regulatory Compliance": 0.3,
+          "Sustainability and ESG": 0.7,
+          "Talent and Culture": 0.6
+        },
+        "description": "A technology strategist with a background in fintech and data governance. Melissa champions innovation and digital readiness, often introducing new perspectives on AI ethics and automation."
+      },
+      {
+        "name": "Tan Sri Raymond Lee",
+        "importance_of_contributions": 0.6,
+
+        "focus": 0.5,
+        "redundancy": 0.6,
+        "expertise": 0.55,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.3,
+          "Risk Management": 0.5,
+          "Regulatory Compliance": 0.8,
+          "Sustainability and ESG": 0.4,
+          "Talent and Culture": 0.9
+        },
+        "description": "A senior statesman and long-serving director who values harmony over confrontation. Raymond frequently reiterates points to reinforce group cohesion rather than add new insight."
+      },
+      {
+        "name": "Anita Fernandez",
+        "importance_of_contributions": 0.7,
+
+        "focus": 0.8,
+        "redundancy": 0.3,
+        "expertise": 0.84,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.5,
+          "Risk Management": 0.9,
+          "Regulatory Compliance": 0.7,
+          "Sustainability and ESG": 0.6,
+          "Talent and Culture": 0.2
+        },
+        "description": "A former regulator known for her sharp questioning and insistence on accountability. Anita often plays the devil’s advocate, especially on compliance and risk issues."
+      },
+      {
+        "name": "Rajesh Nair",
+        "importance_of_contributions": 0.4,
+
+        "focus": 0.4,
+        "redundancy": 0.8,
+        "expertise": 0.45,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.2,
+          "Risk Management": 0.4,
+          "Regulatory Compliance": 0.3,
+          "Sustainability and ESG": 0.7,
+          "Talent and Culture": 0.8
+        },
+        "description": "A human capital specialist who tends to speak at length without introducing much novelty. Rajesh is affable and optimistic, often returning discussions to people and culture."
+      }
+    ],
+    "board_2": [
+      {
+        "name": "Farah Idris",
+        "importance_of_contributions": 0.88,
+
+        "focus": 0.95,
+        "redundancy": 0.1,
+        "expertise": 0.9,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.8,
+          "Risk Management": 0.7,
+          "Regulatory Compliance": 0.6,
+          "Sustainability and ESG": 0.4,
+          "Talent and Culture": 0.3
+        },
+        "description": "A data-driven strategist and former Chief Risk Officer. Farah is incisive, structured, and occasionally impatient with vague discussions."
+      },
+      {
+        "name": "James Tan",
+        "importance_of_contributions": 0.75,
+
+        "focus": 0.7,
+        "redundancy": 0.3,
+        "expertise": 0.7,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.5,
+          "Risk Management": 0.6,
+          "Regulatory Compliance": 0.4,
+          "Sustainability and ESG": 0.8,
+          "Talent and Culture": 0.7
+        },
+        "description": "An investment banker turned ESG advocate. James promotes sustainability-linked financing and inclusive leadership. He is collegial and constructive, often building on others’ ideas."
+      },
+      {
+        "name": "Nurul Huda",
+        "importance_of_contributions": 0.5,
+
+        "focus": 0.6,
+        "redundancy": 0.7,
+        "expertise": 0.68,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.3,
+          "Risk Management": 0.5,
+          "Regulatory Compliance": 0.9,
+          "Sustainability and ESG": 0.4,
+          "Talent and Culture": 0.8
+        },
+        "description": "A compliance veteran who prioritizes alignment with regulatory standards above innovation. Nurul is warm and deferential, frequently reaffirming others’ comments."
+      },
+      {
+        "name": "Victor Ong",
+        "importance_of_contributions": 0.95,
+
+        "focus": 0.9,
+        "redundancy": 0.05,
+        "expertise": 0.92,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.9,
+          "Risk Management": 0.7,
+          "Regulatory Compliance": 0.4,
+          "Sustainability and ESG": 0.5,
+          "Talent and Culture": 0.3
+        },
+        "description": "A blunt, visionary tech entrepreneur appointed to modernize the board’s thinking. Victor is assertive and skeptical of bureaucracy, often pushing for automation and digital-first strategies."
+      },
+      {
+        "name": "Sheila Govind",
+        "importance_of_contributions": 0.65,
+
+        "focus": 0.5,
+        "redundancy": 0.6,
+        "expertise": 0.66,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.4,
+          "Risk Management": 0.8,
+          "Regulatory Compliance": 0.7,
+          "Sustainability and ESG": 0.3,
+          "Talent and Culture": 0.9
+        },
+        "description": "A long-time HR and governance expert. Sheila frequently relates issues back to leadership development, tone from the top, and corporate culture."
+      }
+    ],
+    "board_3": [
+      {
+        "name": "Elaine Wong",
+        "importance_of_contributions": 0.92,
+
+        "focus": 0.85,
+        "redundancy": 0.1,
+        "expertise": 0.93,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.8,
+          "Risk Management": 0.9,
+          "Regulatory Compliance": 0.7,
+          "Sustainability and ESG": 0.4,
+          "Talent and Culture": 0.3
+        },
+        "description": "A seasoned CFO known for her sharp analytical mind and insistence on financial discipline. Elaine’s comments are precise and high-impact."
+      },
+      {
+        "name": "Khalid Musa",
+        "importance_of_contributions": 0.65,
+
+        "focus": 0.6,
+        "redundancy": 0.5,
+        "expertise": 0.72,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.5,
+          "Risk Management": 0.7,
+          "Regulatory Compliance": 0.8,
+          "Sustainability and ESG": 0.5,
+          "Talent and Culture": 0.7
+        },
+        "description": "A soft-spoken former central banker who values prudence and regulatory stability. Khalid’s steady temperament helps maintain balance during tense discussions."
+      },
+      {
+        "name": "Sofia Lim",
+        "importance_of_contributions": 0.78,
+
+        "focus": 0.9,
+        "redundancy": 0.25,
+        "expertise": 0.87,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.9,
+          "Risk Management": 0.4,
+          "Regulatory Compliance": 0.3,
+          "Sustainability and ESG": 0.6,
+          "Talent and Culture": 0.8
+        },
+        "description": "A digital transformation leader who previously headed a major fintech venture. Sofia bridges business strategy and technology with pragmatic insight."
+      },
+      {
+        "name": "Harun Patel",
+        "importance_of_contributions": 0.55,
+
+        "focus": 0.4,
+        "redundancy": 0.7,
+        "expertise": 0.6,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.4,
+          "Risk Management": 0.6,
+          "Regulatory Compliance": 0.5,
+          "Sustainability and ESG": 0.8,
+          "Talent and Culture": 0.9
+        },
+        "description": "An academic-turned-board member with a passion for ethics and sustainability. Harun often draws on theoretical frameworks that can feel abstract to practitioners."
+      },
+      {
+        "name": "Catherine Lau",
+        "importance_of_contributions": 0.4,
+
+        "focus": 0.5,
+        "redundancy": 0.8,
+        "expertise": 0.5,
+        "propensity_to_speak": {
+          "AI and Digital Transformation": 0.3,
+          "Risk Management": 0.4,
+          "Regulatory Compliance": 0.7,
+          "Sustainability and ESG": 0.5,
+          "Talent and Culture": 0.6
+        },
+        "description": "A former HR director known for empathy and supportive leadership. Catherine emphasizes culture and trust, often reinforcing consensus."
+      }
+    ]
+  },
+  "agendas": [
+    [
+      "Assessment of new digital credit platform performance and client adoption",
+      "Review of cybersecurity readiness and incident response improvements",
+      "Evaluation of AI-driven fraud detection pilot results",
+      "Discussion on aligning sustainability disclosures with global frameworks",
+      "Review of leadership succession and executive development plans"
+    ],
+    [
+      "Quarterly financial performance and efficiency ratio analysis",
+      "Board oversight on emerging operational risks and risk appetite framework",
+      "Integration of ESG considerations into corporate lending policy",
+      "Update on staff digital training completion and engagement feedback",
+      "Regulatory developments affecting regional capital adequacy standards"
+    ],
+    [
+      "Progress on retail banking digital transformation roadmap",
+      "Implementation timeline for AI-based credit scoring enhancements",
+      "Review of whistleblowing cases and governance culture indicators",
+      "Discussion on climate finance opportunities and reputational positioning",
+      "Assessment of gender diversity targets in management succession pipeline"
+    ],
+    [
+      "Impact of interest rate changes on credit portfolio resilience",
+      "AI governance and transparency frameworks in internal operations",
+      "Talent mobility and cross-functional skill development programs",
+      "Evaluation of community investment and sustainability-linked outcomes",
+      "Regulatory feedback from latest compliance audit cycle"
+    ],
+    [
+      "Strategic review of market expansion and digital partnerships",
+      "Long-term data infrastructure and cybersecurity investment strategy",
+      "Update on AI ethics and model fairness initiatives",
+      "Evaluation of board composition and committee effectiveness",
+      "Sustainability roadmap and external stakeholder communication plan"
+    ]
+  ]
+}

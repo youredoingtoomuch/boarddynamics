@@ -1,0 +1,246 @@
+{
+  "total_sentences": 1273,
+  "total_labels": 48,
+  "label_statistics": [
+    {
+      "cluster": -1,
+      "count_sentences_with_label": 251,
+      "relative_frequency": 9.464257659073056
+    },
+    {
+      "cluster": 0,
+      "count_sentences_with_label": 17,
+      "relative_frequency": 0.6410054988216811
+    },
+    {
+      "cluster": 1,
+      "count_sentences_with_label": 7,
+      "relative_frequency": 0.26394344069128045
+    },
+    {
+      "cluster": 2,
+      "count_sentences_with_label": 22,
+      "relative_frequency": 0.8295365278868814
+    },
+    {
+      "cluster": 3,
+      "count_sentences_with_label": 45,
+      "relative_frequency": 1.696779261586803
+    },
+    {
+      "cluster": 4,
+      "count_sentences_with_label": 53,
+      "relative_frequency": 1.9984289080911235
+    },
+    {
+      "cluster": 5,
+      "count_sentences_with_label": 11,
+      "relative_frequency": 0.4147682639434407
+    },
+    {
+      "cluster": 6,
+      "count_sentences_with_label": 37,
+      "relative_frequency": 1.3951296150824823
+    },
+    {
+      "cluster": 7,
+      "count_sentences_with_label": 107,
+      "relative_frequency": 4.034564021995287
+    },
+    {
+      "cluster": 8,
+      "count_sentences_with_label": 93,
+      "relative_frequency": 3.506677140612726
+    },
+    {
+      "cluster": 9,
+      "count_sentences_with_label": 13,
+      "relative_frequency": 0.49018067556952083
+    },
+    {
+      "cluster": 10,
+      "count_sentences_with_label": 78,
+      "relative_frequency": 2.941084053417125
+    },
+    {
+      "cluster": 11,
+      "count_sentences_with_label": 9,
+      "relative_frequency": 0.3393558523173606
+    },
+    {
+      "cluster": 12,
+      "count_sentences_with_label": 12,
+      "relative_frequency": 0.45247446975648076
+    },
+    {
+      "cluster": 13,
+      "count_sentences_with_label": 17,
+      "relative_frequency": 0.6410054988216811
+    },
+    {
+      "cluster": 14,
+      "count_sentences_with_label": 23,
+      "relative_frequency": 0.8672427336999214
+    },
+    {
+      "cluster": 15,
+      "count_sentences_with_label": 8,
+      "relative_frequency": 0.3016496465043205
+    },
+    {
+      "cluster": 16,
+      "count_sentences_with_label": 48,
+      "relative_frequency": 1.809897879025923
+    },
+    {
+      "cluster": 17,
+      "count_sentences_with_label": 8,
+      "relative_frequency": 0.3016496465043205
+    },
+    {
+      "cluster": 18,
+      "count_sentences_with_label": 5,
+      "relative_frequency": 0.18853102906520033
+    },
+    {
+      "cluster": 19,
+      "count_sentences_with_label": 7,
+      "relative_frequency": 0.26394344069128045
+    },
+    {
+      "cluster": 20,
+      "count_sentences_with_label": 5,
+      "relative_frequency": 0.18853102906520033
+    },
+    {
+      "cluster": 21,
+      "count_sentences_with_label": 41,
+      "relative_frequency": 1.5459544383346426
+    },
+    {
+      "cluster": 22,
+      "count_sentences_with_label": 4,
+      "relative_frequency": 0.15082482325216026
+    },
+    {
+      "cluster": 23,
+      "count_sentences_with_label": 35,
+      "relative_frequency": 1.3197172034564022
+    },
+    {
+      "cluster": 24,
+      "count_sentences_with_label": 28,
+      "relative_frequency": 1.0557737627651218
+    },
+    {
+      "cluster": 25,
+      "count_sentences_with_label": 34,
+      "relative_frequency": 1.2820109976433622
+    },
+    {
+      "cluster": 26,
+      "count_sentences_with_label": 6,
+      "relative_frequency": 0.22623723487824038
+    },
+    {
+      "cluster": 27,
+      "count_sentences_with_label": 22,
+      "relative_frequency": 0.8295365278868814
+    },
+    {
+      "cluster": 28,
+      "count_sentences_with_label": 18,
+      "relative_frequency": 0.6787117046347212
+    },
+    {
+      "cluster": 29,
+      "count_sentences_with_label": 6,
+      "relative_frequency": 0.22623723487824038
+    },
+    {
+      "cluster": 30,
+      "count_sentences_with_label": 10,
+      "relative_frequency": 0.37706205813040067
+    },
+    {
+      "cluster": 31,
+      "count_sentences_with_label": 25,
+      "relative_frequency": 0.9426551453260016
+    },
+    {
+      "cluster": 32,
+      "count_sentences_with_label": 14,
+      "relative_frequency": 0.5278868813825609
+    },
+    {
+      "cluster": 33,
+      "count_sentences_with_label": 10,
+      "relative_frequency": 0.37706205813040067
+    },
+    {
+      "cluster": 34,
+      "count_sentences_with_label": 8,
+      "relative_frequency": 0.3016496465043205
+    },
+    {
+      "cluster": 35,
+      "count_sentences_with_label": 4,
+      "relative_frequency": 0.15082482325216026
+    },
+    {
+      "cluster": 36,
+      "count_sentences_with_label": 5,
+      "relative_frequency": 0.18853102906520033
+    },
+    {
+      "cluster": 37,
+      "count_sentences_with_label": 5,
+      "relative_frequency": 0.18853102906520033
+    },
+    {
+      "cluster": 38,
+      "count_sentences_with_label": 17,
+      "relative_frequency": 0.6410054988216811
+    },
+    {
+      "cluster": 39,
+      "count_sentences_with_label": 12,
+      "relative_frequency": 0.45247446975648076
+    },
+    {
+      "cluster": 40,
+      "count_sentences_with_label": 6,
+      "relative_frequency": 0.22623723487824038
+    },
+    {
+      "cluster": 41,
+      "count_sentences_with_label": 9,
+      "relative_frequency": 0.3393558523173606
+    },
+    {
+      "cluster": 42,
+      "count_sentences_with_label": 5,
+      "relative_frequency": 0.18853102906520033
+    },
+    {
+      "cluster": 43,
+      "count_sentences_with_label": 18,
+      "relative_frequency": 0.6787117046347212
+    },
+    {
+      "cluster": 44,
+      "count_sentences_with_label": 11,
+      "relative_frequency": 0.4147682639434407
+    },
+    {
+      "cluster": 45,
+      "count_sentences_with_label": 17,
+      "relative_frequency": 0.6410054988216811
+    },
+    {
+      "cluster": 46,
+      "count_sentences_with_label": 27,
+      "relative_frequency": 1.0180675569520818
+    }
+  ]
+}
